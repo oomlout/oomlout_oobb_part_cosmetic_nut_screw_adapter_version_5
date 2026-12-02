@@ -3,12 +3,19 @@
 import os
 import re
 import shutil
+import sys
 from pathlib import Path
 from filecmp import cmp
 
 from working_oomp_populate import PROJECT_ID, PROJECT_TITLE, assembly_steps, example_steps, get_mountings, get_usage
 
 NOTICE = "AI-generated CAD images and instructions. Errors possible."
+sys.path.insert(0, str(Path(__file__).resolve().parent / "components/print_profiles"))
+from print_project_readmes import render_part_print_summary
+
+
+def viewer_url(mounting):
+    return f"https://oomlout.github.io/{PROJECT_ID}/output/basic_set_{mounting}/assembly/assembly_instructions.html"
 
 
 def link(folder, target):
@@ -98,6 +105,10 @@ def main(**kwargs):
                 "",
                 f"[Print this {kind}](3dpr.stl) · [Matching {mate['taxonomy_4']}]({ref(root / 'parts' / mate['oomp_id'])}) · [40-piece print set]({ref(kit / 'working.3mf')})",
                 "",
+                "## Parts",
+                "",
+                render_part_print_summary(canonical, folder, root),
+                "",
                 "## Assembly",
                 "",
             ]
@@ -169,7 +180,7 @@ def main(**kwargs):
         root_lines.append(
             f"| [![{spec['title']} installation]({route}assembled.png)]({route}) **[{spec['title']}]({route})** "
             f"| {spec['description']} | [P1S plate]({route}working.3mf) · [Illustrated guide]({route}#assembly) · "
-            f"[Offline HTML]({route}assembly/assembly_instructions.html) · [PDF]({route}assembly/assembly_instructions.pdf) |"
+            f"[Viewer]({viewer_url(mounting)}) · [PDF]({route}assembly/assembly_instructions.pdf) |"
         )
         lines = [
             f"# {spec['title']} · basic set",
@@ -183,7 +194,7 @@ def main(**kwargs):
             "Left: M3 countersunk screw with a second black adapter holding the M3 nut behind the plate. Right: M6 nut seated in its adapter, with the bolt entering from below.",
             "",
             "[Open the 40-piece P1S project](working.3mf) · [Assembly booklet (PDF)](assembly/assembly_instructions.pdf) · "
-            "[Standalone HTML guide](assembly/assembly_instructions.html)",
+            f"[Open assembly viewer]({viewer_url(mounting)})",
             "",
             "The plate contains five adapters and five caps for each row below. To recolour one piece in Bambu Studio, open **Prepare → Objects**, select its numbered copy and choose a slot in the filament column. "
             "Diameters are 12 mm for the flange and 14 mm for the cap. "
@@ -250,38 +261,24 @@ def main(**kwargs):
         )
         write_page(kit / "README.md", lines)
 
-    root_lines.extend(
-        [
-            "",
-            "## Assembly",
-            "",
-            "1. Choose the fastener and mounting version. Centre the flat flange over the hole, or insert the M6 locating sleeve.",
-            "2. Seat the fastener. For a nut, align its flats and insert the mating screw from the reverse side. For a wood screw, provide a timber backing.",
-            "3. Tighten the joint and check the exposed height. Press the matching cap over the flange.",
-            "",
-            "![Exploded screw and bolt joints on a teal 3 × 3 plate](output/basic_set_to_m6/exploded.png)",
-            "",
-            f"The left joint uses an M3 countersunk screw and a [flat M3 nut adapter]({link(root, backing_folder)}) on the back of the plate. The right joint captures the M6 nut.",
-            "",
-            "### Using the M6 nut adapter for a bolt head",
-            "",
-            examples["m6", "nut"]["bolt_head_seat"],
-            "",
-            f"![Exploded and seated M6 bolt heads in the same adapter]({link(root, root/'parts'/pairs['to_flat', 'm6', 'nut']['adapter']['oomp_id']/'bolt_head.png')})",
-            "",
-            "[Browse individual printable parts by taxonomy](navigation_oobb/oobb/part/cosmetic/) · [Full-detail CAD sources](source_file/README.md)",
-            "",
-            "## Regeneration",
-            "",
-            "Install Python 3.10 or newer, OpenSCAD and Blender 5.2. Put both applications on PATH. From the project folder run:",
-            "",
-            "```powershell",
-            "python -m pip install -r requirements.txt",
-            "python action_make_all.py",
-            "```",
-            "",
-            "On Windows, `.\\make_all.bat` runs the same build. Edit the dimensions and assembly text in "
-            "[working_oomp_populate.py](working_oomp_populate.py). The P1S template, hardware meshes and plate geometry are included for offline regeneration.",
-        ]
-    )
+    root_lines.extend([
+        "",
+        "## 3D Print",
+        "",
+        "[Print summary](output/main/README.md) · [Combined 3MF files](output/main/)",
+        "",
+        "## Assembly",
+        "",
+        "Choose a mounting style for its complete illustrated guide.",
+        "",
+        "| Mounting | Assembly viewer | Booklet |",
+        "| --- | --- | --- |",
+    ])
+    for mounting, spec in mountings.items():
+        kit = root / "output" / f"basic_set_{mounting}"
+        root_lines.append(
+            f"| [{spec['title']}]({link(root, kit)}) | "
+            f"[Open viewer]({viewer_url(mounting)}) | "
+            f"[PDF]({link(root, kit / 'assembly/assembly_instructions.pdf')}) |"
+        )
     write_page(root / "README.md", root_lines)

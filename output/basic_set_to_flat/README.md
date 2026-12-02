@@ -8,7 +8,7 @@ A flat underside bears directly on the mounting surface. Centre the adapter by h
 
 Left: M3 countersunk screw with a second black adapter holding the M3 nut behind the plate. Right: M6 nut seated in its adapter, with the bolt entering from below.
 
-[Open the 40-piece P1S project](working.3mf) · [Assembly booklet (PDF)](assembly/assembly_instructions.pdf) · [Standalone HTML guide](assembly/assembly_instructions.html)
+[Open the 40-piece P1S project](working.3mf) · [Assembly booklet (PDF)](assembly/assembly_instructions.pdf) · [Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html)
 
 The plate contains five adapters and five caps for each row below. To recolour one piece in Bambu Studio, open **Prepare → Objects**, select its numbered copy and choose a slot in the filament column. Diameters are 12 mm for the flange and 14 mm for the cap. Adapter height includes any locating sleeve. Cap height includes the 1 mm roof.
 

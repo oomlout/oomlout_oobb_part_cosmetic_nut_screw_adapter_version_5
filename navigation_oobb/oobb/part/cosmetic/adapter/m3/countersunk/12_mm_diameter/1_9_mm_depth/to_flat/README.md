@@ -6,6 +6,20 @@ Outside diameter **12 mm** · overall height **1.9 mm**.
 
 [Print this adapter](3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/) · [40-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
 
+## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Adapter M3 Countersunk 12 Mm Diameter 1 9 Mm Depth To Flat | 1 | Print one copy in the production orientation. |
+
+[Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/plates.yaml)
+
 ## Assembly
 
 1. Choose the adapter and cap for the same fastener. Check the screw length against the plate, adapter and available thread or backing.

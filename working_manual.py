@@ -161,7 +161,6 @@ def book(**kwargs):
     )
     c.showPage()
 
-    header("M3 countersunk assembly", 3)
     steps = example_steps(mounting=mounting)
     screw_id = examples["m3", "countersunk"]["hardware"]
     additions = [
@@ -180,7 +179,6 @@ def book(**kwargs):
         y = 20 + (1 - i // 2) * (panel_h + 7)
         c.rect(x, y, panel_w, panel_h)
         type_line(str(i + 1), x + 11, y + panel_h - 25, "Helvetica-Bold", 20)
-        type_line(heading, x + 38, y + panel_h - 23, "Helvetica-Bold", 14)
         image(folder / f"step_{i+1}.png", x + 7, y + 48, panel_w - 85, panel_h - 80)
         for j, (thumb, identity) in enumerate(additions[i]):
             rail_x, rail_y = x + panel_w - 74, y + panel_h - 82 - j * 50
@@ -190,14 +188,13 @@ def book(**kwargs):
             type_line(label, rail_x, rail_y - 8, "Courier", 7.4)
             if purchased:
                 c.linkURL("https://" + label, (rail_x, rail_y - 10, rail_x + 65, rail_y))
-        paragraph(action, x + 10, y + 34, panel_w - 20, 10, 12)
     c.showPage()
 
     for page, category, choices in [
         (4, "Hex nut seats", [("m3", "nut"), ("m6", "nut")]),
         (6, "Countersunk seats", [("m3", "countersunk"), ("m3_5", "screw_wood")]),
     ]:
-        header(category, page)
+        header(category, page + 1)
         for i, key in enumerate(choices):
             example = examples[key]
             x = 29 + i * (width - 48) / 2
@@ -212,7 +209,7 @@ def book(**kwargs):
         c.showPage()
         if page == 4:
             example = examples["m6", "nut"]
-            header("Capture an M6 bolt head", 5)
+            header("Capture an M6 bolt head", 6)
             image(folders["m6", "nut", "adapter"] / "bolt_head.png", 30, 43, 415, height - 123)
             type_line("Bolt head in the pocket", 467, height - 126, "Helvetica-Bold", 19)
             y = paragraph(example["bolt_head_seat"], 467, height - 157, 325)
@@ -221,7 +218,7 @@ def book(**kwargs):
             c.linkURL(hardware_link(example["bolt_head_example"]), (467, y - 26, 590, y - 10))
             c.showPage()
 
-    header("Completed assembly", 7)
+    header("Completed assembly", 8)
     image(folder / "finished.png", 40, 75, width - 80, height - 160)
     paragraph(
         "The cap covers the screw head. The flat M3 nut adapter holds the nut on the reverse side.",
@@ -232,7 +229,7 @@ def book(**kwargs):
     )
     c.showPage()
 
-    header("One M3 countersunk joint", 8)
+    header("Parts", 3)
     inventory = []
 
     def item(label, identity, thumb, purchased):
@@ -279,9 +276,34 @@ def book(**kwargs):
                 type_line(label_url, x, y + 13, "Courier", 10)
                 c.linkURL("https://" + label_url, (x, y + 9, x + 105, y + 24))
     c.showPage()
-    cover_border()
+    c.setLineWidth(3)
+    c.rect(19, 19, width - 38, height - 38)
+    c.drawImage(badge, width / 2 - 60, height / 2 - 35, 120, 70, mask="auto")
     c.showPage()
     c.save()
+    # Reorder the original reader pages and pad the final signature with useful
+    # workshop sheets, retaining the specialised fastener reference pages.
+    with fitz.open(pdf) as original:
+        reordered = fitz.open()
+        for page_number in (0, 1, 7, 2, 3, 4, 5, 6):
+            reordered.insert_pdf(original, from_page=page_number, to_page=page_number)
+        for title_page in ("Build notes", "Sketches", "Build notes"):
+            page = reordered.new_page(width=width, height=height)
+            page.draw_rect(fitz.Rect(20, 20, width - 20, height - 20), color=(0, 0, 0), width=1.5)
+            page.insert_text((38, 52), title_page, fontsize=18, fontname="hebo")
+            page.insert_text((38, 72), "Date ____________________    Build revision ____________________", fontsize=9)
+            if title_page == "Sketches":
+                for x in range(42, int(width - 35), 14):
+                    for y in range(95, int(height - 35), 14):
+                        page.draw_circle((x, y), .35, color=(.7, .7, .7), fill=(.7, .7, .7))
+            else:
+                for y in range(100, int(height - 35), 26):
+                    page.draw_line((38, y), (width - 38, y), color=(.7, .7, .7), width=.4)
+        reordered.insert_pdf(original, from_page=8, to_page=8)
+        temporary = folder / "assembly_instructions.pending.pdf"
+        reordered.save(temporary, garbage=4, deflate=True)
+        reordered.close()
+    temporary.replace(pdf)
     with (folder / "parts.csv").open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=inventory[0].keys())
         writer.writeheader()
@@ -292,15 +314,18 @@ def book(**kwargs):
     labels = [
         "Cover",
         "Preparation",
+        "Parts",
         "Steps 1-4",
         "Hex nut seats",
         "M6 bolt head",
         "Countersunk seats",
         "Completed assembly",
-        "Parts list",
+        "Build notes",
+        "Sketches",
+        "Build notes",
         "Back cover",
     ]
-    kinds = ["cover", "details", "instructions", "details", "details", "details", "summary", "parts", "back"]
+    kinds = ["cover", "details", "parts", "instructions", "details", "details", "details", "summary", "spacer", "spacer", "spacer", "back"]
     with fitz.open(pdf) as doc:
         for i, page in enumerate(doc):
             key = f"page-{i+1:02d}"
@@ -325,21 +350,21 @@ def book(**kwargs):
                     "number": i + 1,
                     "image": key,
                     "kind": kinds[i],
-                    "steps": [1, 2, 3, 4] if i == 2 else [],
+                    "steps": [1, 2, 3, 4] if i == 3 else [],
                     "links": links,
                 }
             )
     payload = {
         "slides": slides,
         "images": images,
-        "start": "page-03",
+        "start": "page-01",
         "layout": "a4-landscape-four-step",
         "paper_mm": [297, 210],
         "step_count": 4,
     }
     template = (source / "assembly_page_viewer.html").read_text(encoding="utf-8")
     html = template.replace("__TITLE__", f"{title} | {PROJECT_TITLE}").replace(
-        "__PROJECT_URL__", "../README.md"
+        "__PROJECT_URL__", f"https://github.com/oomlout/{PROJECT_ID}"
     )
     (folder / "assembly_instructions.html").write_text(
         html.replace("__DATA__", json.dumps(payload)), encoding="utf-8"

@@ -6,9 +6,19 @@ Outside diameter **12 mm** · overall height **1.9 mm**.
 
 [Print this adapter](3dpr.stl) · [Matching cap](../oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/) · [40-piece print set](../../output/basic_set_to_flat/working.3mf)
 
-<!-- oobb-print-projects:start -->
-Editable Bambu Studio projects · [working.3mf](../../output/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat_main/working.3mf) · [Plate descriptions](../../output/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat_main/plates.yaml)
-<!-- oobb-print-projects:end -->
+## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Adapter M3 Countersunk 12 Mm Diameter 1 9 Mm Depth To Flat | 1 | Print one copy in the production orientation. |
+
+[Plate details (YAML)](plates.yaml)
 
 ## Assembly
 

@@ -82,11 +82,11 @@ def main(**kwargs):
             if any(dist(a[:2], b[:2]) <= a[2] + b[2] for a, b in combinations(placements, 2)):
                 raise ValueError(f"Overlapping print instances in {kit}")
         with fitz.open(kit / "assembly/assembly_instructions.pdf") as doc:
-            if len(doc) != 9 or any(
+            if len(doc) != 12 or any(
                 abs(page.rect.width - 841.89) > 1 or abs(page.rect.height - 595.28) > 1 for page in doc
             ):
                 raise ValueError(f"Invalid landscape A4 book in {kit}")
-            if PROJECT_ID not in doc[0].get_text() or "Capture an M6 bolt head" not in doc[4].get_text():
+            if PROJECT_ID not in doc[0].get_text() or "Parts" not in doc[2].get_text() or "Capture an M6 bolt head" not in doc[5].get_text():
                 raise ValueError(f"Incorrect cover or missing bolt-head guide in {kit}")
     for page in root.rglob("README.md"):
         for href in re.findall(r"\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
