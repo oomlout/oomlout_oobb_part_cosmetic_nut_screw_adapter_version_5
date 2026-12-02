@@ -1,0 +1,398 @@
+project: OOBB cosmetic nut and screw adapters
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 16
+files:
+- file: working.3mf
+  sha256: 2eedacbd4cb93a8cb0a5c00a6775387da8c02b7b158bf1a632c05dcefa126b05
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat
+    name: Adapter M3 5 Screw Wood 12 Mm Diameter 4 2 Mm Depth To Flat
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 958a0dca9ac0c60ff5c1a0d47a904a7a0bc2a74353452bdb91ad4a47d864869b
+    objects:
+    - name: Adapter M3 5 Screw Wood 12 Mm Diameter 4 2 Mm Depth To Flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6
+    name: Adapter M3 5 Screw Wood 12 Mm Diameter 7 2 Mm Depth To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - ec8d2c318c6a79c0ce12e3e6ba37105e0efff615075ee35cd8ac8a88afb84126
+    objects:
+    - name: Adapter M3 5 Screw Wood 12 Mm Diameter 7 2 Mm Depth To M6
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat
+    name: Adapter M3 Countersunk 12 Mm Diameter 1 9 Mm Depth To Flat
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 7332a8ab9c85116059ee63d58b6d392de444e8d2a9bd5c91b46f25d93a55984e
+    objects:
+    - name: Adapter M3 Countersunk 12 Mm Diameter 1 9 Mm Depth To Flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6
+    name: Adapter M3 Countersunk 12 Mm Diameter 4 9 Mm Depth To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 47c49ad20c9d99dfbbed05adbd6dc980f9c566eff43f09d43788dc70162b2b44
+    objects:
+    - name: Adapter M3 Countersunk 12 Mm Diameter 4 9 Mm Depth To M6
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat
+    name: Adapter M3 Nut 12 Mm Diameter 4 5 Mm Depth To Flat
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 9aa64a434a973e7f69147c8dd9c86c8d0b82ff3974f94f1a7fdb4de8c841177d
+    objects:
+    - name: Adapter M3 Nut 12 Mm Diameter 4 5 Mm Depth To Flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6
+    name: Adapter M3 Nut 12 Mm Diameter 6 Mm Depth To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 582be4bae8d2e5cbdf6bed89ae34ff2c55dd183686f5522de6b6c561ec5715d2
+    objects:
+    - name: Adapter M3 Nut 12 Mm Diameter 6 Mm Depth To M6
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat
+    name: Adapter M6 Nut 12 Mm Diameter 7 Mm Depth To Flat
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 235c83734db3ef80fda3e27a9ace8bb372206d255dd27973550560f92491f956
+    objects:
+    - name: Adapter M6 Nut 12 Mm Diameter 7 Mm Depth To Flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_m6
+    name: Adapter M6 Nut 12 Mm Diameter 7 Mm Depth To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 235c83734db3ef80fda3e27a9ace8bb372206d255dd27973550560f92491f956
+    objects:
+    - name: Adapter M6 Nut 12 Mm Diameter 7 Mm Depth To M6
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat
+    name: Cap M3 5 Screw Wood 14 Mm Diameter 5 2 Mm Depth To Flat
+    source_stls:
+    - parts/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 002bf0253b736c60e049ef5ff2725d7756832fc8b43c9f2fc978d228562be089
+    objects:
+    - name: Cap M3 5 Screw Wood 14 Mm Diameter 5 2 Mm Depth To Flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+- file: working_2.3mf
+  sha256: 6cc4cdb443faed86abee2200350d8259333c2b916b29864ae1728aaa3659886d
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6
+    name: Cap M3 5 Screw Wood 14 Mm Diameter 5 2 Mm Depth To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 002bf0253b736c60e049ef5ff2725d7756832fc8b43c9f2fc978d228562be089
+    objects:
+    - name: Cap M3 5 Screw Wood 14 Mm Diameter 5 2 Mm Depth To M6
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat
+    name: Cap M3 Countersunk 14 Mm Diameter 2 9 Mm Depth To Flat
+    source_stls:
+    - parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
+    objects:
+    - name: Cap M3 Countersunk 14 Mm Diameter 2 9 Mm Depth To Flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6
+    name: Cap M3 Countersunk 14 Mm Diameter 2 9 Mm Depth To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
+    objects:
+    - name: Cap M3 Countersunk 14 Mm Diameter 2 9 Mm Depth To M6
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat
+    name: Cap M3 Nut 14 Mm Diameter 5 5 Mm Depth To Flat
+    source_stls:
+    - parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - e8daed6bb08c749046b48e4dd9d82d9f4d89d238786e1ff17c58bdcfe0aff492
+    objects:
+    - name: Cap M3 Nut 14 Mm Diameter 5 5 Mm Depth To Flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_m6
+    name: Cap M3 Nut 14 Mm Diameter 5 5 Mm Depth To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - e8daed6bb08c749046b48e4dd9d82d9f4d89d238786e1ff17c58bdcfe0aff492
+    objects:
+    - name: Cap M3 Nut 14 Mm Diameter 5 5 Mm Depth To M6
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat
+    name: Cap M6 Nut 14 Mm Diameter 8 Mm Depth To Flat
+    source_stls:
+    - parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - af9b4d9d42a1f3281cee6b822277e66cfd4dcfada3bd3307ae1f0d29d9ad8884
+    objects:
+    - name: Cap M6 Nut 14 Mm Diameter 8 Mm Depth To Flat
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_m6
+    name: Cap M6 Nut 14 Mm Diameter 8 Mm Depth To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - af9b4d9d42a1f3281cee6b822277e66cfd4dcfada3bd3307ae1f0d29d9ad8884
+    objects:
+    - name: Cap M6 Nut 14 Mm Diameter 8 Mm Depth To M6
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+makerworld:
+  category: null
+  license: null
+  design_type: Original
+  design_credits: null
+  original_model_url: null
+  assembly: null
+  hardware: null
+  category_browser_url: https://makerworld.com/en/3d-models
+  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
+  field_inputs:
+    category: single_category_choice
+    license: license_permission_choices
+    design_type: upload_type_choice
+    design_credits: description_text
+    original_model_url: source_link_for_remix
+    printer: 3mf_profile
+    nozzle_diameter_mm: 3mf_profile
+    material: 3mf_profile
+    print_settings: 3mf_profile
+    profile_name: text
+    profile_description: text
+    assembly: description_text
+    hardware: description_text
+  model_name: OOBB cosmetic nut and screw adapters
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  material: PLA
+  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+  filament_colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  print_profiles:
+  - file: working.3mf
+    name: OOBB cosmetic nut and screw adapters · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB cosmetic nut and screw adapters · 10–16
+    description: Catalogue plates 10–16. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+description: OOBB cosmetic nut and screw adapters
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 2eedacbd4cb93a8cb0a5c00a6775387da8c02b7b158bf1a632c05dcefa126b05
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 116369
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 135443
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 78776
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 113099
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 130343
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 163024
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 171425
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 171426
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 141199
+    warnings: ''
+- file: working_2.3mf
+  sha256: 6cc4cdb443faed86abee2200350d8259333c2b916b29864ae1728aaa3659886d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 141199
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 97747
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 97747
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 143340
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 143340
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 194073
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 194073
+    warnings: ''

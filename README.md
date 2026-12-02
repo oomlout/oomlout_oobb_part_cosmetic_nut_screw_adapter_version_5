@@ -19,6 +19,10 @@ Each editable Bambu Studio project contains five of each of the four adapters an
 | [![To flat installation](output/basic_set_to_flat/assembled.png)](output/basic_set_to_flat/) **[To flat](output/basic_set_to_flat/)** | A flat underside bears directly on the mounting surface. Centre the adapter by hand before tightening the fastener. | [P1S plate](output/basic_set_to_flat/working.3mf) · [Illustrated guide](output/basic_set_to_flat/#assembly) · [Offline HTML](output/basic_set_to_flat/assembly/assembly_instructions.html) · [PDF](output/basic_set_to_flat/assembly/assembly_instructions.pdf) |
 | [![To M6 installation](output/basic_set_to_m6/assembled.png)](output/basic_set_to_m6/) **[To M6](output/basic_set_to_m6/)** | A 5.75 mm locating sleeve enters an M6 clearance hole. It projects 3 mm on the two screw adapters and 1.5 mm on the M3 nut adapter. The M6 nut adapter has a flat underside because its 6.5 mm bore is wider than the sleeve. | [P1S plate](output/basic_set_to_m6/working.3mf) · [Illustrated guide](output/basic_set_to_m6/#assembly) · [Offline HTML](output/basic_set_to_m6/assembly/assembly_instructions.html) · [PDF](output/basic_set_to_m6/assembly/assembly_instructions.pdf) |
 
+<!-- oobb-print-projects:start -->
+Editable Bambu Studio projects · [working.3mf](output/main/working.3mf) · [working_2.3mf](output/main/working_2.3mf) · [Plate descriptions](output/main/plates.yaml)
+<!-- oobb-print-projects:end -->
+
 ## Assembly
 
 1. Choose the fastener and mounting version. Centre the flat flange over the hole, or insert the M6 locating sleeve.

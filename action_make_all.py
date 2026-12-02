@@ -24,6 +24,8 @@ def main(**kwargs):
     working_manual.main(records=records, **kwargs)
     working_navigation.main(records=records, **kwargs)
     working_validate.main(records=records, **kwargs)
+    import working_3mf
+    working_3mf.main(filter=kwargs.get("filter", ""))
     print(f"Validated {len(records)} catalogue entries, both P1S plates and both assembly guides.")
 
 
