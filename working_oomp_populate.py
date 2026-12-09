@@ -80,7 +80,113 @@ def main(**kwargs):
                 "fit_taper": fit_taper,
             }
             parts.append(cap)
+    parts.extend(get_driven_parts(**kwargs))
     return parts
+
+
+def get_driven_parts(**kwargs):
+    diameter = kwargs.get("driven_diameter", 30)
+    adapter_diameter = kwargs.get("adapter_diameter", 12)
+    fit_taper = kwargs.get("fit_taper", 0.075)
+    cavity_depth = kwargs.get("driven_cavity_depth", 7.4)
+    grip_height = kwargs.get("driven_grip_height", 1.25)
+    grip_interference = kwargs.get("driven_grip_interference", 0.05)
+    button_height = kwargs.get("button_cap_height", 13)
+    socket_head_height = kwargs.get("socket_cap_height", 20)
+    socket_recess_depth = kwargs.get("socket_cap_recess_depth", 10)
+    button_recess_depth = kwargs.get("button_cap_recess_depth", 3.5)
+    driver_height = kwargs.get("driver_height", 50)
+    drive_clearance = kwargs.get("drive_clearance", 0.25)
+    insert_flats = kwargs.get("insert_flats", 17)
+    insert_clearance = kwargs.get("insert_clearance", 0.2)
+    socket_depth = kwargs.get("driver_socket_depth", 10)
+    insert_projection = kwargs.get("insert_projection", 2)
+    bridge_layer = kwargs.get("bridge_layer", 0.2)
+    overhang = kwargs.get("overhang", True)
+    m6_head_flats = kwargs.get("m6_head_flats", 10.35)
+    m6_head_depth = kwargs.get("m6_head_depth", 4.25)
+    m6_bore = kwargs.get("m6_bore", 6.5)
+
+    ddict_profiles = []
+    ddict_profiles.append({
+        "drive": "phillips",
+        "drive_label": "Phillips",
+        "head": "button_head",
+        "cap_height": button_height,
+        "recess_depth": button_recess_depth,
+        "cross_span": 20,
+        "cross_width": 5.2,
+    })
+    ddict_profiles.append({
+        "drive": "hex",
+        "drive_label": "Hex",
+        "head": "socket_head",
+        "cap_height": socket_head_height,
+        "recess_depth": socket_recess_depth,
+        "recess_flats": 17,
+        "edge_flutes": 48,
+        "flute_radius": 0.55,
+    })
+    ddict_profiles.append({
+        "drive": "septalobe",
+        "drive_label": "Septalobe",
+        "head": "button_head",
+        "cap_height": button_height,
+        "recess_depth": button_recess_depth,
+        "lobes": 7,
+        "lobe_pitch_radius": 7.2,
+        "lobe_radius": 2.4,
+        "lobe_core_radius": 7.7,
+    })
+
+    ddict_parts = []
+    for profile in ddict_profiles:
+        drive = profile["drive"]
+        ddict_parts.append({
+            **profile,
+            "oobb_type": "cap",
+            "size": "12_mm_adapter",
+            "fastener_type": drive,
+            "mounting": profile["head"],
+            "diameter": diameter,
+            "depth": profile["cap_height"],
+            "adapter_diameter": adapter_diameter,
+            "cavity_depth": cavity_depth,
+            "fit_taper": fit_taper,
+            "grip_height": grip_height,
+            "grip_interference": grip_interference,
+        })
+        ddict_parts.append({
+            **profile,
+            "oobb_type": "driver",
+            "size": "m10",
+            "fastener_type": drive,
+            "mounting": "hex_socket",
+            "diameter": diameter,
+            "depth": driver_height,
+            "tip_depth": profile["recess_depth"] - 0.5,
+            "drive_clearance": drive_clearance,
+            "socket_flats": insert_flats + 2 * insert_clearance,
+            "socket_depth": socket_depth,
+            "overhang": overhang,
+            "bridge_layer": bridge_layer,
+        })
+    ddict_parts.append({
+        "oobb_type": "driver_insert",
+        "size": "m10",
+        "fastener_type": "m6_bolt",
+        "mounting": "hex_socket",
+        "diameter": round(2 * insert_flats / 3**0.5, 4),
+        "depth": socket_depth + insert_projection,
+        "insert_flats": insert_flats,
+        "insert_projection": insert_projection,
+        "bolt_head_flats": m6_head_flats,
+        "bolt_head_depth": m6_head_depth,
+        "bolt_bore": m6_bore,
+        "overhang": overhang,
+        "bridge_layer": bridge_layer,
+    })
+    return ddict_parts
 
 
 def get_usage(**kwargs):

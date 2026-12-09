@@ -168,11 +168,17 @@ for part in job["parts"]:
     d = part["details"]
     folder = root / "parts" / part["id"]
     h = d["depth"]
-    finish = black if d["oobb_type"] == "adapter" else yellow
-    place(part["id"], finish, -8.5)
-    place(part["id"], finish, 8.5, h, True)
+    finish = {
+        "adapter": black,
+        "cap": yellow,
+        "driver": teal,
+        "driver_insert": black,
+    }[d["oobb_type"]]
+    spacing = max(8.5, d["diameter"] / 2 + 1.5)
+    place(part["id"], finish, -spacing)
+    place(part["id"], finish, spacing, h, True)
     render(folder / "studio.png", eye=(0.35, -1, 0.85), wide=True)
-    if d["oobb_type"] == "cap":
+    if d["oobb_type"] != "adapter":
         continue
     cap = next(p for p in job["parts"] if p["details"]["oobb_type"] == "cap" and
                all(p["details"][k] == d[k] for k in ("size", "mounting", "fastener_type")))
@@ -217,3 +223,32 @@ for identity in meshes:
         finish = plate_material if identity == "plate" else (gold if "_wood_" in identity else silver)
         place(identity, finish, turn=math.pi / 2 if identity == "plate" else 0)
         render(root / "source_file" / "previews" / (identity + ".png"))
+
+driven = {
+    (part["details"].get("drive"), part["details"]["oobb_type"]): part
+    for part in job["parts"]
+    if "drive" in part["details"] or part["details"]["oobb_type"] == "driver_insert"
+}
+driven_folder = root / "output" / "driven_caps"
+for x, style in ((-36, "phillips"), (0, "hex"), (36, "septalobe")):
+    place(driven[style, "cap"]["id"], yellow, x)
+render(driven_folder / "drive_profiles.png", eye=(0.06, -0.75, 1), wide=True)
+
+demo_adapter = next(
+    part for part in job["parts"]
+    if part["details"]["oobb_type"] == "adapter"
+    and part["details"]["fastener_type"] == "countersunk"
+    and part["details"]["mounting"] == "to_flat"
+)
+cap = driven["hex", "cap"]
+driver = driven["hex", "driver"]
+insert = driven[None, "driver_insert"]
+driver_socket_z = driver["details"]["depth"] + cap["details"]["depth"] + 38
+place("plate", teal, z=-3)
+adapter(demo_adapter, 0, 8)
+place(cap["id"], yellow, z=20)
+place(driver["id"], teal, z=driver_socket_z, flip=True)
+place("hardware_set_screw_m6_12_mm_length", silver, z=driver_socket_z + 26, flip=True)
+place(insert["id"], black, z=driver_socket_z + 38)
+# Tilt the tool stack enough to show the socket while preserving the exploded axis.
+render(driven_folder / "exploded.png", eye=(0.36, -1.4, 0.52), portrait=True)

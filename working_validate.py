@@ -2,7 +2,7 @@
 
 import json
 from itertools import combinations
-from math import dist
+from math import dist, sqrt
 from pathlib import Path
 import re
 from zipfile import ZipFile
@@ -27,10 +27,12 @@ def main(**kwargs):
         leaf = navigation.joinpath(*(record[f"taxonomy_{n}"] for n in range(1, 10)))
         expected_leaves.add(leaf)
         mesh = trimesh.load_mesh(folder / "3dpr.stl")
+        width = d["diameter"]
+        across_y = width * sqrt(3) / 2 if d["oobb_type"] in ("driver", "driver_insert") else width
         if (
             not mesh.is_volume
             or mesh.body_count != 1
-            or not np.allclose(mesh.extents, [d["diameter"], d["diameter"], d["depth"]])
+            or not np.allclose(mesh.extents, [width, across_y, d["depth"]], atol=0.0001)
         ):
             raise ValueError(f"Incorrect dimensions or disconnected mesh in {folder}")
         if (leaf / "3dpr.stl").read_bytes() != (folder / "3dpr.stl").read_bytes() or (

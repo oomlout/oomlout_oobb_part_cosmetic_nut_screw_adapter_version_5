@@ -43,6 +43,9 @@ def taxonomy_label(segment):
         "m3": "M3",
         "m3_5": "M3.5",
         "m6": "M6",
+        "m10": "M10",
+        "12_mm_adapter": "12 mm adapter",
+        "m6_bolt": "M6 bolt",
         "to_flat": "To flat",
         "to_m6": "To M6",
         "nut": "Hex nut",
@@ -54,6 +57,103 @@ def taxonomy_label(segment):
     return labels.get(segment, segment.replace("_", " ").capitalize())
 
 
+def driven_catalogue(**kwargs):
+    root = kwargs["root"]
+    parts = kwargs["parts"]
+    folder = root / "output" / "driven_caps"
+    insert = parts[None, "driver_insert"]
+    dimensions = parts["hex", "driver"]["oobb_details"]
+    insert_details = insert["oobb_details"]
+    cap_details = parts["hex", "cap"]["oobb_details"]
+    lines = [
+        "# Driven cosmetic caps",
+        "",
+        f"Press these {cap_details['diameter']:g} mm caps over a {cap_details['adapter_diameter']:g} mm adapter flange. "
+        "The recess turns the cap by hand with its matching printed bit. Use the fastener’s own tool for tightening the joint.",
+        "",
+        "![Phillips button head, fluted hex socket head and septalobe button head](drive_profiles.png)",
+        "",
+        "| Drive | Head | Cap | Driver |",
+        "| --- | --- | --- | --- |",
+    ]
+    for drive in ("phillips", "hex", "septalobe"):
+        cap = parts[drive, "cap"]
+        driver = parts[drive, "driver"]
+        d = cap["oobb_details"]
+        lines.append(
+            f"| {d['drive_label']} | {taxonomy_label(d['head'])}, {d['depth']:g} mm high | "
+            f"[Cap]({link(folder, root / 'parts' / cap['oomp_id'])}) | "
+            f"[Driver]({link(folder, root / 'parts' / driver['oomp_id'])}) |"
+        )
+    lines.extend([
+        "",
+        f"The hex cap has a {cap_details['recess_flats']:g} mm recess across the flats and "
+        f"{cap_details['edge_flutes']} fine axial flutes. The button heads have a rounded crown and a flat around the recess.",
+        "",
+        f"Each driver is {dimensions['depth']:g} mm tall, including the tip. Its hex body measures "
+        f"{dimensions['diameter']:g} mm across the corners. The top socket is {dimensions['socket_flats']:g} mm across the flats "
+        f"for the {insert_details['insert_flats']:g} mm DIN-style M10 head size. The "
+        f"[shared M6 bolt insert]({link(folder, root / 'parts' / insert['oomp_id'])}) fits all three drivers.",
+        "",
+        "## Assembly",
+        "",
+        "1. Fit the adapter and tighten its fastener. Check the fastener clears the cap cavity.",
+        "2. Press the cap over the adapter. Seat the matching bit in the recess. Turn it by hand while pressing or pulling on the cap.",
+        "3. To add a stud, feed an M6 hex-head bolt through the insert from the pocket side. Push the loaded insert into the driver with the bolt head toward the socket floor and the threads facing out.",
+        "",
+        "![Exploded hex driver, M6 hex-head bolt, insert, fluted cap and adapter on an OOBB plate](exploded.png)",
+        "",
+        "Print caps and drivers with their large openings on the bed. Print the insert with the M6 head pocket down. "
+        "Its stepped rectangular bridge closes the hex pocket in two layers before the circular bolt bore. Use the supplied 0.20 mm print profile.",
+        "",
+        NOTICE + " Physical fit has not been tested.",
+        "",
+        f"[Project catalogue]({link(folder, root)})",
+    ])
+    write_page(folder / "README.md", lines)
+
+
+def driven_part_page(**kwargs):
+    root = kwargs["root"]
+    folder = kwargs["folder"]
+    canonical = kwargs["canonical"]
+    record = kwargs["record"]
+    parts = kwargs["parts"]
+    d = record["oobb_details"]
+    kind = d["oobb_type"]
+    drive = d.get("drive")
+    title = f"{d['drive_label']} {kind}" if drive else "M6 bolt insert for the 17 mm driver socket"
+    lines = [
+        f"# {title}",
+        "",
+        f"![Both faces of the {kind.replace('_', ' ')}]({link(folder, canonical / 'studio.png')})",
+        "",
+        f"Overall height **{d['depth']:g} mm**.",
+        "",
+        "[Download STL](3dpr.stl) · "
+        f"[OpenSCAD source]({link(folder, canonical / '3dpr.scad')}) · "
+        f"[Driven cap guide]({link(folder, root / 'output' / 'driven_caps')})",
+        "",
+        "## Parts",
+        "",
+        render_part_print_summary(canonical, folder, root),
+        "",
+        "## Assembly",
+        "",
+    ]
+    if kind == "cap":
+        mate = root / "parts" / parts[drive, "driver"]["oomp_id"]
+        lines.append(f"Press the cap over a {d['adapter_diameter']:g} mm adapter. Use the [matching driver]({link(folder, mate)}) to turn it by hand.")
+    elif kind == "driver":
+        mate = root / "parts" / parts[drive, "cap"]["oomp_id"]
+        insert = root / "parts" / parts[None, "driver_insert"]["oomp_id"]
+        lines.append(f"Seat the tip in the [matching cap]({link(folder, mate)}). Fit the [M6 bolt insert]({link(folder, insert)}) into the top socket when a stud is needed.")
+    else:
+        lines.append(f"Feed the M6 bolt through the head pocket and seat its flats. Slide the loaded {d['insert_flats']:g} mm insert into any of the three drivers, threads facing out.")
+    lines.extend(["", NOTICE, "", f"OOMP ID `{record['oomp_id']}`"])
+    write_page(folder / "README.md", lines)
+
+
 def main(**kwargs):
     root = Path(kwargs.get("root", Path(__file__).parent))
     records = kwargs["records"]
@@ -63,8 +163,12 @@ def main(**kwargs):
 
     branches = {}
     pairs = {}
+    driven = {}
     for record in records:
         d = record["oobb_details"]
+        if "drive" in d or d["oobb_type"] == "driver_insert":
+            driven[d.get("drive"), d["oobb_type"]] = record
+            continue
         key = (d["mounting"], d["size"], d["fastener_type"])
         pairs.setdefault(key, {})[d["oobb_type"]] = record
     backing_folder = root / "parts" / pairs["to_flat", "m3", "nut"]["adapter"]["oomp_id"]
@@ -72,12 +176,6 @@ def main(**kwargs):
         d = record["oobb_details"]
         mounting = d["mounting"]
         kind = d["oobb_type"]
-        example = examples[d["size"], d["fastener_type"]]
-        pair = pairs[mounting, d["size"], d["fastener_type"]]
-        adapter = pair["adapter"]
-        cap = pair["cap"]
-        mate = pair["cap" if kind == "adapter" else "adapter"]
-        title = f"{example['label']} {kind} · {mountings[mounting]['title']}"
         canonical = root / "parts" / record["oomp_id"]
         kit = root / "output" / f"basic_set_{mounting}"
         leaf = navigation
@@ -88,8 +186,17 @@ def main(**kwargs):
         leaf.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(canonical / "3dpr.stl", leaf / "3dpr.stl")
         if not cmp(canonical / "3dpr.stl", leaf / "3dpr.stl", shallow=False):
-            raise OSError(f"Navigation STL differs for {title}")
+            raise OSError(f"Navigation STL differs for {record['oomp_id']}")
         write_page(leaf / "oomp_id.txt", [record["oomp_id"]])
+        if driven.get((d.get("drive"), kind)) == record:
+            for folder in (canonical, leaf):
+                driven_part_page(root=root, folder=folder, canonical=canonical, record=record, parts=driven)
+            continue
+        example = examples[d["size"], d["fastener_type"]]
+        pair = pairs[mounting, d["size"], d["fastener_type"]]
+        adapter = pair["adapter"]
+        mate = pair["cap" if kind == "adapter" else "adapter"]
+        title = f"{example['label']} {kind} · {mountings[mounting]['title']}"
         for folder in (canonical, leaf):
 
             def ref(path):
@@ -261,12 +368,43 @@ def main(**kwargs):
         )
         write_page(kit / "README.md", lines)
 
+    if driven:
+        driven_catalogue(root=root, parts=driven)
     root_lines.extend([
         "",
         "## 3D Print",
         "",
         "[Print summary](output/main/README.md) · [Combined 3MF files](output/main/)",
         "",
+    ])
+    if driven:
+        root_lines.extend([
+            "### Driven caps",
+            "",
+            "These 30 mm caps press onto the same 12 mm adapters. Each has a matching 50 mm driver.",
+            "",
+            "[![Phillips button head, fluted hex socket head and septalobe button head](output/driven_caps/drive_profiles.png)](output/driven_caps/)",
+            "",
+            "| Style | Cap | Matching driver |",
+            "| --- | --- | --- |",
+        ])
+        for drive in ("phillips", "hex", "septalobe"):
+            cap = driven[drive, "cap"]
+            driver = driven[drive, "driver"]
+            cap_folder = root / "parts" / cap["oomp_id"]
+            driver_folder = root / "parts" / driver["oomp_id"]
+            head = taxonomy_label(cap["oobb_details"]["head"]).lower()
+            root_lines.append(
+                f"| {cap['oobb_details']['drive_label']} {head} | "
+                f"[Cap files]({link(root, cap_folder)}) | [Driver files]({link(root, driver_folder)}) |"
+            )
+        insert_folder = root / "parts" / driven[None, "driver_insert"]["oomp_id"]
+        root_lines.extend([
+            "",
+            f"[Shared M6 bolt insert]({link(root, insert_folder)}) · [Illustrated driven cap guide](output/driven_caps/)",
+            "",
+        ])
+    root_lines.extend([
         "## Assembly",
         "",
         "Choose a mounting style for its complete illustrated guide.",

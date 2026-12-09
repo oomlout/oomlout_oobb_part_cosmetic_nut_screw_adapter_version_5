@@ -23,7 +23,10 @@ def main(**kwargs):
     hardware_files = sorted(source.glob("oomp_*/parts/*/three_d_model/model_full.glb"))
     plate = source / "oomlout_oobb_part_plate_version_5/parts/oobb_part_plate_basic_3_width_3_height_3_depth/3dpr_solidcraft.stl"
     assets = {}
-    expected = []
+    expected = [
+        root / "output" / "driven_caps" / "drive_profiles.png",
+        root / "output" / "driven_caps" / "exploded.png",
+    ]
     expected.append(source / "previews" / "plate.png")
     expected.extend(source / "previews" / (f.parent.parent.name + ".png") for f in hardware_files)
     for record in records:
@@ -74,7 +77,7 @@ def main(**kwargs):
         tasks = []
         for record in records:
             details = record["oobb_details"]
-            example = get_usage()[(details["size"], details["fastener_type"])]
+            example = get_usage().get((details["size"], details["fastener_type"]))
             task = {
                 "id": record["oomp_id"],
                 "details": details,

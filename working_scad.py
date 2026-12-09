@@ -5,6 +5,8 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 
+import working_driven
+
 
 def get_adapter(**kwargs):
     diameter = kwargs.get("diameter", 12)
@@ -72,10 +74,12 @@ def main(**kwargs):
     recipes = {
         "adapter": get_adapter,
         "cap": get_cap,
+        "driver": working_driven.get_driver,
+        "driver_insert": working_driven.get_insert,
     }
     for record in records:
         details = record["oobb_details"]
-        recipe = recipes[details["oobb_type"]]
+        recipe = working_driven.get_cap if details["oobb_type"] == "cap" and "drive" in details else recipes[details["oobb_type"]]
         folder = root / "parts" / record["oomp_id"]
         with TemporaryDirectory(dir=folder) as temporary:
             source = Path(temporary) / "3dpr.scad"

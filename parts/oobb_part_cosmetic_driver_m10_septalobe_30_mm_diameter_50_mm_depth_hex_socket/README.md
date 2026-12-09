@@ -1,0 +1,29 @@
+# Septalobe driver
+
+![Both faces of the driver](studio.png)
+
+Overall height **50 mm**.
+
+[Download STL](3dpr.stl) · [OpenSCAD source](3dpr.scad) · [Driven cap guide](../../output/driven_caps/)
+
+## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Driver M10 Septalobe 30 Mm Diameter 50 Mm Depth Hex Socket | 1 | Print one copy in the production orientation. |
+
+[Plate details (YAML)](plates.yaml)
+
+## Assembly
+
+Seat the tip in the [matching cap](../oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head/). Fit the [M6 bolt insert](../oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/) into the top socket when a stud is needed.
+
+AI-generated CAD images and instructions. Errors possible.
+
+OOMP ID `oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket`

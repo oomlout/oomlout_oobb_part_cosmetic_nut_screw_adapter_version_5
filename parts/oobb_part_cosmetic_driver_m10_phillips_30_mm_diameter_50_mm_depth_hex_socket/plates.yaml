@@ -1,0 +1,54 @@
+project: Driver M10 Phillips 30 Mm Diameter 50 Mm Depth Hex Socket
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 0ca1c7d45ba5c17f8e7ebfb8f3f75c3844ac4fabdca5edc0fe299dad852dda18
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_cosmetic_driver_m10_phillips_30_mm_diameter_50_mm_depth_hex_socket
+    name: Driver M10 Phillips 30 Mm Diameter 50 Mm Depth Hex Socket
+    source_stls:
+    - parts/oobb_part_cosmetic_driver_m10_phillips_30_mm_diameter_50_mm_depth_hex_socket/3dpr.stl
+    source_sha256:
+    - e275b01a33e09005110e891d7cec3db928fdadf49959817ce1c1d292a74e68e9
+    objects:
+    - name: Driver M10 Phillips 30 Mm Diameter 50 Mm Depth Hex Socket
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the production orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 0ca1c7d45ba5c17f8e7ebfb8f3f75c3844ac4fabdca5edc0fe299dad852dda18
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 925151
+    warnings: ''
