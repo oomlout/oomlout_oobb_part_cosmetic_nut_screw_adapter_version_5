@@ -153,6 +153,54 @@ def taxonomy_label(segment):
     return labels.get(segment, segment.replace("_", " ").capitalize())
 
 
+def basic_cap_gallery(**kwargs):
+    root = kwargs["root"]
+    pairs = kwargs["pairs"]
+    examples = kwargs["examples"]
+    mountings = kwargs["mountings"]
+    thumbnail_width = kwargs.get("thumbnail_width", 64)
+
+    lines = [
+        "### Basic caps",
+        "",
+        "Choose the fastener and mounting style. Select the black adapter or yellow cap to open its print files. "
+        "Cap sizes show outside diameter × height.",
+        "",
+        "| Fastener | " + " | ".join(spec["title"] for spec in mountings.values()) + " |",
+        "| --- |" + " :---: |" * len(mountings),
+    ]
+    for (size, fastener), example in examples.items():
+        label = "M6 hex nut or hex-head bolt" if "bolt_head_seat" in example else example["label"]
+        if "retailer" in example:
+            label += f"<br>[{example['screw_length']:g} mm long at Screwfix]({example['retailer']})"
+        dimensions = {}
+        for mounting in mountings:
+            cap = pairs[mounting, size, fastener]["cap"]["oobb_details"]
+            dimensions[mounting] = f"{cap['diameter']:g} × {cap['depth']:g} mm"
+        shared_size = len(set(dimensions.values())) == 1
+        if shared_size:
+            label += f"<br>Cap {next(iter(dimensions.values()))}"
+        columns = [label]
+        for mounting in mountings:
+            pair = pairs[mounting, size, fastener]
+            previews = []
+            downloads = []
+            for kind in ("adapter", "cap"):
+                part = pair[kind]
+                folder = root / "parts" / part["oomp_id"]
+                route = link(root, folder)
+                preview = link(root, folder / "part_1" / "3dpr.png")
+                previews.append(f'[<img src="{preview}" width="{thumbnail_width}" alt="{part["title"]}">]({route})')
+                downloads.append(f"[{kind.capitalize()}]({route})")
+            cell = " ".join(previews) + "<br>" + " · ".join(downloads)
+            if not shared_size:
+                cell += f"<br>Cap {dimensions[mounting]}"
+            columns.append(cell)
+        lines.append("| " + " | ".join(columns) + " |")
+    lines.append("")
+    return lines
+
+
 def driven_catalogue(**kwargs):
     root = kwargs["root"]
     parts = kwargs["parts"]
@@ -510,52 +558,34 @@ def main(**kwargs):
         "[Print summary](output/main/README.md) · [Combined 3MF files](output/main/)",
         "",
     ])
+    root_lines.extend(basic_cap_gallery(
+        root=root,
+        pairs=pairs,
+        examples=examples,
+        mountings=mountings,
+    ))
     fan_screw = ("m5", "self_tapping_countersunk")
     if fan_screw in examples:
         root_lines.extend([
-            "### M5 × 10 mm countersunk fan screw",
+            "The M5 × 10 mm self-tapping PC fan screw uses a 12 mm adapter and a 14 mm cap.",
             "",
-            "Both basic sets include this 12 mm adapter and its matching 14 mm cap for the self-tapping PC fan screw.",
-            "",
-            "| Mounting | Adapter | Cap |",
-            "| --- | --- | --- |",
         ])
         fan_parts = set()
-        for mounting, spec in mountings.items():
+        for mounting in mountings:
             pair = pairs[(mounting,) + fan_screw]
             fan_parts.update(record["oomp_id"] for record in pair.values())
-            adapter_folder = root / "parts" / pair["adapter"]["oomp_id"]
-            cap_folder = root / "parts" / pair["cap"]["oomp_id"]
-            root_lines.append(
-                f"| {spec['title']} | [Adapter files]({link(root, adapter_folder)}) | [Cap files]({link(root, cap_folder)}) |"
-            )
-        root_lines.append("")
         root_lines.extend(combined_print_links(
             root=root, part_ids=fan_parts, label="Open the P1S project with fan-screw parts",
         ))
-    root_lines.extend([
-        "### Screwfix Screw-Tite 2",
-        "",
-        "Both basic sets include the 5 mm and 6 mm double-countersunk wood screw pairs.",
-        "",
-        "| Example screw | To flat | To M6 |",
-        "| --- | --- | --- |",
-    ])
     screw_tite_parts = set()
     for size in ("m5", "m6"):
-        example = examples[size, "screw_wood"]
-        columns = [f"[{int(size[1:])} × {example['screw_length']:g} mm]({example['retailer']})"]
         for mounting in mountings:
             pair = pairs[mounting, size, "screw_wood"]
             screw_tite_parts.update(record["oomp_id"] for record in pair.values())
-            adapter = link(root, root / "parts" / pair["adapter"]["oomp_id"])
-            cap = link(root, root / "parts" / pair["cap"]["oomp_id"])
-            columns.append(f"[Adapter]({adapter}) · [Cap]({cap})")
-        root_lines.append("| " + " | ".join(columns) + " |")
-    root_lines.append("")
-    root_lines.extend(combined_print_links(
-        root=root, part_ids=screw_tite_parts, label="Open the P1S project with Screw-Tite parts",
-    ))
+    if screw_tite_parts:
+        root_lines.extend(combined_print_links(
+            root=root, part_ids=screw_tite_parts, label="Open the P1S project with Screw-Tite parts",
+        ))
     if driven:
         root_lines.extend([
             "### Driven caps",
