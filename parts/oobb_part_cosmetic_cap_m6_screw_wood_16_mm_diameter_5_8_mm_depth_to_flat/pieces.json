@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_flat",
+    "index": 1,
+    "role": "cap",
+    "name": "6 mm Screw-Tite 2 cap - To flat",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6rshcg_1",
+      "bip": "https://oom.lt/bip/pulse_jealous_anchor_wood_1",
+      "md5": "https://oom.lt/md5/ad8ef0_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_flat_1"
+    }
+  }
+]

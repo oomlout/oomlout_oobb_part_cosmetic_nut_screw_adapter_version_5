@@ -1,21 +1,21 @@
-project: Cap 12 Mm Adapter Hex 30 Mm Diameter 20 Mm Depth Socket Head
+project: Hex cap
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: ce01c077dd3ac4a9a59dc2348961422301d2ae54c65f73d5054912d84458cdcd
+  sha256: 1dc21c04ca7907b8bc106e2ea69993f5ee2a587b3d3800b6e9300ded35a059c6
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head
-    name: Cap 12 Mm Adapter Hex 30 Mm Diameter 20 Mm Depth Socket Head
+    name: Hex cap
     source_stls:
     - parts/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/3dpr.stl
     source_sha256:
     - 614216e00be0584b04b6e737ce4d2e7735d9bfde7139efa3ab9a3b9685a96472
     objects:
-    - name: Cap 12 Mm Adapter Hex 30 Mm Diameter 20 Mm Depth Socket Head
+    - name: Hex cap
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: ce01c077dd3ac4a9a59dc2348961422301d2ae54c65f73d5054912d84458cdcd
+  sha256: 1dc21c04ca7907b8bc106e2ea69993f5ee2a587b3d3800b6e9300ded35a059c6
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

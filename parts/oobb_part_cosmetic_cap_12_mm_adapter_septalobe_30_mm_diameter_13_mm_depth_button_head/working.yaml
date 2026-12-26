@@ -8,6 +8,7 @@ taxonomy_7: 30_mm_diameter
 taxonomy_8: 13_mm_depth
 taxonomy_9: button_head
 oomp_id: oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head
+title: Septalobe cap
 oobb_details:
   drive: septalobe
   drive_label: Septalobe
@@ -29,3 +30,16 @@ oobb_details:
   fit_taper: 0.075
   grip_height: 1.25
   grip_interference: 0.05
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: Septalobe cap
+id: oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head
+md5: c4035cdb461bbbba955947bb8025140f
+md5_6: c4035c
+md5_6_alpha: 7nbz0d
+bip_39_4_word_underscore: series_brain_cycle_method

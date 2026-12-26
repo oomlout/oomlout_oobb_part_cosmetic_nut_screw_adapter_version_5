@@ -8,6 +8,8 @@ taxonomy_7: 14_mm_diameter
 taxonomy_8: 5_5_mm_depth
 taxonomy_9: to_flat
 oomp_id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat
+title: M3 hex nut cap - To flat
+basic_set_order: 3
 oobb_details:
   size: m3
   fastener_type: nut
@@ -18,3 +20,16 @@ oobb_details:
   wall_thickness: 1
   roof_thickness: 1
   fit_taper: 0.075
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: M3 hex nut cap - To flat
+id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat
+md5: 5703ef2826626c8c031e6701f93c0f60
+md5_6: 5703ef
+md5_6_alpha: 3e86nm
+bip_39_4_word_underscore: finish_buyer_skate_error

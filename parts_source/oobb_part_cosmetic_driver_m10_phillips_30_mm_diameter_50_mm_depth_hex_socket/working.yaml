@@ -8,6 +8,7 @@ taxonomy_7: 30_mm_diameter
 taxonomy_8: 50_mm_depth
 taxonomy_9: hex_socket
 oomp_id: oobb_part_cosmetic_driver_m10_phillips_30_mm_diameter_50_mm_depth_hex_socket
+title: Phillips driver
 oobb_details:
   drive: phillips
   drive_label: Phillips
@@ -28,3 +29,16 @@ oobb_details:
   socket_depth: 10
   overhang: true
   bridge_layer: 0.2
+  printed_pieces:
+  - index: 1
+    role: driver
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: teal
+    name: Phillips driver
+id: oobb_part_cosmetic_driver_m10_phillips_30_mm_diameter_50_mm_depth_hex_socket
+md5: 8bc909dec3912b70ad06c0416d9def40
+md5_6: 8bc909
+md5_6_alpha: 5gcndc
+bip_39_4_word_underscore: mesh_embark_jeans_mango

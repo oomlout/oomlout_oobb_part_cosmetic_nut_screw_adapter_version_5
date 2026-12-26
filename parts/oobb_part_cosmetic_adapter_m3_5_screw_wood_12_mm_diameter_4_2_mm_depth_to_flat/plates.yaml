@@ -1,21 +1,21 @@
-project: Adapter M3 5 Screw Wood 12 Mm Diameter 4 2 Mm Depth To Flat
+project: 3.5 mm wood screw adapter - To flat
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 490168d941cc3431ce223b6a3547751465d048607d21a49abcf501a4f3686ad4
+  sha256: 8b21b90a9b00b049b626075ae13a44d4b72339eadca277a2bdcae843ffc68d70
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat
-    name: Adapter M3 5 Screw Wood 12 Mm Diameter 4 2 Mm Depth To Flat
+    name: 3.5 mm wood screw adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 958a0dca9ac0c60ff5c1a0d47a904a7a0bc2a74353452bdb91ad4a47d864869b
     objects:
-    - name: Adapter M3 5 Screw Wood 12 Mm Diameter 4 2 Mm Depth To Flat
+    - name: 3.5 mm wood screw adapter - To flat
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 490168d941cc3431ce223b6a3547751465d048607d21a49abcf501a4f3686ad4
+  sha256: 8b21b90a9b00b049b626075ae13a44d4b72339eadca277a2bdcae843ffc68d70
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

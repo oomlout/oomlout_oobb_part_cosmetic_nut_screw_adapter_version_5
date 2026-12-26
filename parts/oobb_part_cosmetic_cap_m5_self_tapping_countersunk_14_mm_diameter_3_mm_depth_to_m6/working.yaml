@@ -1,0 +1,36 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: cap
+taxonomy_5: m5
+taxonomy_6: self_tapping_countersunk
+taxonomy_7: 14_mm_diameter
+taxonomy_8: 3_mm_depth
+taxonomy_9: to_m6
+oomp_id: oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_m6
+title: "M5 \xD7 10 mm countersunk fan screw cap - To M6"
+basic_set_order: 9
+oobb_details:
+  size: m5
+  fastener_type: self_tapping_countersunk
+  mounting: to_m6
+  oobb_type: cap
+  diameter: 14
+  depth: 3.0
+  wall_thickness: 1
+  roof_thickness: 1
+  fit_taper: 0.075
+  catalogue_order: 1
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: "M5 \xD7 10 mm countersunk fan screw cap - To M6"
+id: oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_m6
+md5: a3e5d1c1996a281c75ba7bdf427b211e
+md5_6: a3e5d1
+md5_6_alpha: 6e7ypk
+bip_39_4_word_underscore: physical_company_idea_crazy

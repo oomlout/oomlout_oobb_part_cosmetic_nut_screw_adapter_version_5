@@ -8,6 +8,8 @@ taxonomy_7: 14_mm_diameter
 taxonomy_8: 8_mm_depth
 taxonomy_9: to_flat
 oomp_id: oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat
+title: M6 hex nut cap - To flat
+basic_set_order: 5
 oobb_details:
   size: m6
   fastener_type: nut
@@ -18,3 +20,16 @@ oobb_details:
   wall_thickness: 1
   roof_thickness: 1
   fit_taper: 0.075
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: M6 hex nut cap - To flat
+id: oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat
+md5: 2b084c1b728bea6b8af51681e042de1e
+md5_6: 2b084c
+md5_6_alpha: 1og24u
+bip_39_4_word_underscore: climb_draw_almost_topic

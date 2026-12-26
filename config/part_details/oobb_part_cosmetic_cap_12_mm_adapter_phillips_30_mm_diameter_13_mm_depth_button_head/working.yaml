@@ -1,0 +1,35 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: cap
+taxonomy_5: 12_mm_adapter
+taxonomy_6: phillips
+taxonomy_7: 30_mm_diameter
+taxonomy_8: 13_mm_depth
+taxonomy_9: button_head
+drive: phillips
+drive_label: Phillips
+head: button_head
+cap_height: 13
+recess_depth: 3.5
+cross_span: 20
+cross_width: 5.2
+oobb_type: cap
+size: 12_mm_adapter
+fastener_type: phillips
+mounting: button_head
+diameter: 30
+depth: 13
+adapter_diameter: 12
+cavity_depth: 7.4
+fit_taper: 0.075
+grip_height: 1.25
+grip_interference: 0.05
+title: Phillips cap
+printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow

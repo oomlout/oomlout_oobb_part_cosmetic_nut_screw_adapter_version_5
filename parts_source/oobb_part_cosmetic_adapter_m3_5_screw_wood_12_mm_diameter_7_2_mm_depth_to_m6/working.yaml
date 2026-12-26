@@ -8,6 +8,9 @@ taxonomy_7: 12_mm_diameter
 taxonomy_8: 7_2_mm_depth
 taxonomy_9: to_m6
 oomp_id: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6
+title: 3.5 mm wood screw adapter - To M6
+basic_set_order: 6
+mini_set_order: 7
 oobb_details:
   size: m3_5
   fastener_type: screw_wood
@@ -22,3 +25,16 @@ oobb_details:
   sleeve_depth: 3
   sleeve_diameter: 5.75
   depth: 7.2
+  printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black
+    name: 3.5 mm wood screw adapter - To M6
+id: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6
+md5: aeb5c90661d5a9dd54b258a54e383421
+md5_6: aeb5c9
+md5_6_alpha: 6teq1p
+bip_39_4_word_underscore: push_purity_dose_senior

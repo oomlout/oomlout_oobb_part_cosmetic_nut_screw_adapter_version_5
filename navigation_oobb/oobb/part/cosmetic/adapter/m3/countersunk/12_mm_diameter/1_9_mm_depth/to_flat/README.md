@@ -4,9 +4,13 @@
 
 Outside diameter **12 mm** · overall height **1.9 mm**.
 
-[Print this adapter](3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/) · [40-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
+[Print this adapter](3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
 
 ## Parts
+
+[<img src="../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1/3dpr.png" alt="M3 countersunk screw adapter - To flat" width="126">](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1/)
+
+**[M3 countersunk screw adapter - To flat](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1/)** · Plate 1 · [STL](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1/3dpr.stl) · [SCAD](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1/3dpr.scad) · [6qpuiy_1](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1/)
 
 ### Print plates
 
@@ -16,7 +20,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Adapter M3 Countersunk 12 Mm Diameter 1 9 Mm Depth To Flat | 1 | Print one copy in the production orientation. |
+| 1 | M3 countersunk screw adapter - To flat | 1 | Print one copy in the production orientation. |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/plates.yaml)
 

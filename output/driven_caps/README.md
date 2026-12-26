@@ -1,3 +1,4 @@
+<!-- oomp:readme:start -->
 # Driven cosmetic caps
 
 Press these 30 mm caps over a 12 mm adapter flange. The recess turns the cap by hand with its matching printed bit. Use the fastener’s own tool for tightening the joint.
@@ -27,3 +28,4 @@ Print caps and drivers with their large openings on the bed. Print the insert wi
 AI-generated CAD images and instructions. Errors possible. Physical fit has not been tested.
 
 [Project catalogue](../../)
+<!-- oomp:readme:end -->

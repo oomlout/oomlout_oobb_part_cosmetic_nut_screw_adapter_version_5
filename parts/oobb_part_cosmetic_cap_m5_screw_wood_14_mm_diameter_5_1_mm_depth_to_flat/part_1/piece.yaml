@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_flat
+index: 1
+role: cap
+name: 5 mm Screw-Tite 2 cap - To flat
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4bm6ei_1
+  bip: https://oom.lt/bip/human_else_ocean_nasty_1
+  md5: https://oom.lt/md5/6ec906_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_flat_1

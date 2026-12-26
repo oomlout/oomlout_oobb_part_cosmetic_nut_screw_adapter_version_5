@@ -1,21 +1,21 @@
-project: Cap M3 Countersunk 14 Mm Diameter 2 9 Mm Depth To M6
+project: M3 countersunk screw cap - To M6
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: ce3b4c3c237ffd5a45e832f6b221c0504282fdaa4fd2ad8f962155845c9cc3ff
+  sha256: da4cd78d153f3c4314a5658b54dc1a877aad327dec4931bda3cb54cf68316c50
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6
-    name: Cap M3 Countersunk 14 Mm Diameter 2 9 Mm Depth To M6
+    name: M3 countersunk screw cap - To M6
     source_stls:
     - parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
     objects:
-    - name: Cap M3 Countersunk 14 Mm Diameter 2 9 Mm Depth To M6
+    - name: M3 countersunk screw cap - To M6
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: ce3b4c3c237ffd5a45e832f6b221c0504282fdaa4fd2ad8f962155845c9cc3ff
+  sha256: da4cd78d153f3c4314a5658b54dc1a877aad327dec4931bda3cb54cf68316c50
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

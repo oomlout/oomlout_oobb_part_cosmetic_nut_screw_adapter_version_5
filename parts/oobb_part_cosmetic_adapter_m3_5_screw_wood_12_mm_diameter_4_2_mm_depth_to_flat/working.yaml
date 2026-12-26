@@ -8,6 +8,15 @@ taxonomy_7: 12_mm_diameter
 taxonomy_8: 4_2_mm_depth
 taxonomy_9: to_flat
 oomp_id: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat
+title: 3.5 mm wood screw adapter - To flat
+usage:
+  label: 3.5 mm wood screw
+  hardware: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_16_mm_length_screwtite_419fy
+  counterpart: null
+  seat: Align the plate with a pilot hole in the timber. Drive the wood screw through
+    the adapter into the timber until its head seats below the rim. Select the screw
+    length for your backing.
+basic_set_order: 6
 oobb_details:
   size: m3_5
   fastener_type: screw_wood
@@ -22,3 +31,16 @@ oobb_details:
   sleeve_depth: 0
   sleeve_diameter: 5.75
   depth: 4.2
+  printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black
+    name: 3.5 mm wood screw adapter - To flat
+id: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat
+md5: eeb41f7a520af4b34c78437dc894da47
+md5_6: eeb41f
+md5_6_alpha: 9baqnb
+bip_39_4_word_underscore: upgrade_path_teach_piano

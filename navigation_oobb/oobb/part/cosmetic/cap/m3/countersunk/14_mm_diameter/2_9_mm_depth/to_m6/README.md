@@ -4,9 +4,13 @@
 
 Outside diameter **14 mm** · overall height **2.9 mm**.
 
-[Print this cap](3dpr.stl) · [Matching adapter](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/) · [40-piece print set](../../../../../../../../../../output/basic_set_to_m6/working.3mf)
+[Print this cap](3dpr.stl) · [Matching adapter](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_m6/working.3mf)
 
 ## Parts
+
+[<img src="../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1/3dpr.png" alt="M3 countersunk screw cap - To M6" width="126">](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1/)
+
+**[M3 countersunk screw cap - To M6](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1/)** · Plate 1 · [STL](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1/3dpr.stl) · [SCAD](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1/3dpr.scad) · [2c4vkd_1](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1/)
 
 ### Print plates
 
@@ -16,7 +20,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Cap M3 Countersunk 14 Mm Diameter 2 9 Mm Depth To M6 | 1 | Print one copy in the production orientation. |
+| 1 | M3 countersunk screw cap - To M6 | 1 | Print one copy in the production orientation. |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/plates.yaml)
 

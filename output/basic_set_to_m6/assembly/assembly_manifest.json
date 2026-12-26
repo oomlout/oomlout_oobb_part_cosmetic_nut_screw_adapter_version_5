@@ -1,0 +1,400 @@
+{
+  "project": "oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5",
+  "mounting": "to_m6",
+  "parts_summary_page": 3,
+  "inventory": [
+    {
+      "name": "M3 countersunk adapter",
+      "quantity": 1,
+      "id": "oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/part_1",
+      "md5_6_alpha": "zw5rsx_1",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/part_1",
+      "alpha_url": "https://oom.lt/a/zw5rsx_1",
+      "bip39_url": "https://oom.lt/bip/book_hockey_then_angry_1",
+      "md5_url": "https://oom.lt/md5/198d8f_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6_1"
+    },
+    {
+      "name": "M3 countersunk cap",
+      "quantity": 1,
+      "id": "oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1",
+      "md5_6_alpha": "2c4vkd_1",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1",
+      "alpha_url": "https://oom.lt/a/2c4vkd_1",
+      "bip39_url": "https://oom.lt/bip/desk_collect_armed_sleep_1",
+      "md5_url": "https://oom.lt/md5/3be5b0_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6_1"
+    },
+    {
+      "name": "To flat M3 nut adapter",
+      "quantity": 1,
+      "id": "oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+      "md5_6_alpha": "8yvbyy_1",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+      "alpha_url": "https://oom.lt/a/8yvbyy_1",
+      "bip39_url": "https://oom.lt/bip/total_suggest_right_primary_1",
+      "md5_url": "https://oom.lt/md5/e5db1e_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat_1"
+    },
+    {
+      "name": "3 x 3 OOBB plate, 3 mm",
+      "quantity": 1,
+      "id": "oobb_part_plate_basic_3_width_3_height_3_depth",
+      "md5_6_alpha": "3bgq1c",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_3_depth",
+      "alpha_url": "https://oom.lt/a/3bgq1c",
+      "bip39_url": "https://oom.lt/bip/fence_globe_fury_bargain",
+      "md5_url": "https://oom.lt/md5/550c69",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_plate_basic_3_width_3_height_3_depth"
+    },
+    {
+      "name": "M3 x 10 mm countersunk PZ",
+      "quantity": 1,
+      "id": "hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+      "md5_6_alpha": "17itpp",
+      "source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+      "alpha_url": "https://oom.lt/a/17itpp",
+      "bip39_url": "https://oom.lt/bip/bus_there_gentle_only",
+      "md5_url": "https://oom.lt/md5/1efc0d",
+      "oomp_url": "https://oom.lt/oomp/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length"
+    },
+    {
+      "name": "M3 hex nut",
+      "quantity": 1,
+      "id": "hardware_nut_m3",
+      "md5_6_alpha": "3vb5bz",
+      "source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "alpha_url": "https://oom.lt/a/3vb5bz",
+      "bip39_url": "https://oom.lt/bip/glimpse_harvest_shrimp_twenty",
+      "md5_url": "https://oom.lt/md5/632d2f",
+      "oomp_url": "https://oom.lt/oomp/hardware_nut_m3"
+    }
+  ],
+  "introduced_by_step": [
+    [
+      "oobb_part_plate_basic_3_width_3_height_3_depth",
+      "oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+      "hardware_nut_m3"
+    ],
+    [
+      "oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/part_1"
+    ],
+    [
+      "hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length"
+    ],
+    [
+      "oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1"
+    ]
+  ],
+  "pages": [
+    {
+      "id": "page-01",
+      "label": "Cover",
+      "number": 1,
+      "image": "page-01",
+      "kind": "cover",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5",
+          "rect": [
+            0.047512158623269726,
+            0.887447061690073,
+            0.3848484848484848,
+            0.020158730158730157
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-02",
+      "label": "Preparation",
+      "number": 2,
+      "image": "page-02",
+      "kind": "details",
+      "steps": [],
+      "links": []
+    },
+    {
+      "id": "page-03",
+      "label": "Parts",
+      "number": 3,
+      "image": "page-03",
+      "kind": "parts",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/part_1",
+          "rect": [
+            0.047512158623269726,
+            0.465793622536634,
+            0.06794238320638568,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1",
+          "rect": [
+            0.27316212495346437,
+            0.465793622536634,
+            0.06794238320638568,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+          "rect": [
+            0.4988122000303599,
+            0.465793622536634,
+            0.06794240133083583,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_3_depth",
+          "rect": [
+            0.7244621844850048,
+            0.465793622536634,
+            0.05095681912257703,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+          "rect": [
+            0.047512158623269726,
+            0.8807274849704964,
+            0.050956791935901795,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+          "rect": [
+            0.4988122000303599,
+            0.8807274849704964,
+            0.05095681912257703,
+            0.021838624338624338
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-04",
+      "label": "Steps 1-4",
+      "number": 4,
+      "image": "page-04",
+      "kind": "instructions",
+      "steps": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_3_depth",
+          "rect": [
+            0.41685372640521967,
+            0.2503041815379309,
+            0.04169192644169925,
+            0.018478835978835977
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+          "rect": [
+            0.41685372640521967,
+            0.3342988905326399,
+            0.05558924733856577,
+            0.018478835978835977
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+          "rect": [
+            0.41685372640521967,
+            0.4182935995273489,
+            0.04169192644169925,
+            0.018478835978835977
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/part_1",
+          "rect": [
+            0.8883464352271995,
+            0.2503041815379309,
+            0.055589283587466086,
+            0.018478835978835977
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+          "rect": [
+            0.41685372640521967,
+            0.6831084002136553,
+            0.04169192644169925,
+            0.018478835978835977
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/part_1",
+          "rect": [
+            0.8883464352271995,
+            0.6831084002136553,
+            0.055589283587466086,
+            0.018478835978835977
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-05",
+      "label": "Completed assembly",
+      "number": 5,
+      "image": "page-05",
+      "kind": "summary",
+      "steps": [],
+      "links": []
+    },
+    {
+      "id": "page-06",
+      "label": "Hex nut seats",
+      "number": 6,
+      "image": "page-06",
+      "kind": "details",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+          "rect": [
+            0.03444631500187055,
+            0.9059258976689091,
+            0.1484754956977179,
+            0.028558201058201057
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+          "rect": [
+            0.5130658476173409,
+            0.9059258976689091,
+            0.1484754956977179,
+            0.028558201058201057
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-07",
+      "label": "M6 bolt head",
+      "number": 7,
+      "image": "page-07",
+      "kind": "details",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_12_mm_length",
+          "rect": [
+            0.5547044519266741,
+            0.5577248164585658,
+            0.14609988776655441,
+            0.026878306878306876
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-08",
+      "label": "Countersunk seats",
+      "number": 8,
+      "image": "page-08",
+      "kind": "details",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+          "rect": [
+            0.03444631500187055,
+            0.9059258976689091,
+            0.1484754956977179,
+            0.028558201058201057
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_16_mm_length_screwtite_419fy",
+          "rect": [
+            0.3535259913292173,
+            0.9059258976689091,
+            0.1484754956977179,
+            0.028558201058201057
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_computer_screw_self_tapping_countersunk_philips_black_m5_diameter_10_mm_length",
+          "rect": [
+            0.672605667656564,
+            0.9059258976689091,
+            0.1484754956977179,
+            0.028558201058201057
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-09",
+      "label": "Screw-Tite 2 wood screws",
+      "number": 9,
+      "image": "page-09",
+      "kind": "details",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://www.screwfix.com/p/screw-tite-2-pz-double-countersunk-thread-cutting-screws-5mm-x-50mm-200-pack/984fy",
+          "rect": [
+            0.03444631500187055,
+            0.9059258976689091,
+            0.12471941638608303,
+            0.028558201058201057
+          ]
+        },
+        {
+          "url": "https://www.screwfix.com/p/screw-tite-2-pz-double-countersunk-thread-cutting-screws-6mm-x-100mm-50-pack/101fy",
+          "rect": [
+            0.5059390238238504,
+            0.9059258976689091,
+            0.12471941638608303,
+            0.028558201058201057
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-10",
+      "label": "Build notes",
+      "number": 10,
+      "image": "page-10",
+      "kind": "spacer",
+      "steps": [],
+      "links": []
+    },
+    {
+      "id": "page-11",
+      "label": "Sketches",
+      "number": 11,
+      "image": "page-11",
+      "kind": "spacer",
+      "steps": [],
+      "links": []
+    },
+    {
+      "id": "page-12",
+      "label": "Back cover",
+      "number": 12,
+      "image": "page-12",
+      "kind": "back",
+      "steps": [],
+      "links": []
+    }
+  ]
+}

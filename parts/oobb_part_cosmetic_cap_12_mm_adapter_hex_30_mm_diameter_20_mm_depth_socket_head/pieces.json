@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head",
+    "index": 1,
+    "role": "cap",
+    "name": "Hex cap",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/72k8yf_1",
+      "bip": "https://oom.lt/bip/release_source_put_lock_1",
+      "md5": "https://oom.lt/md5/b53a02_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head_1"
+    }
+  }
+]

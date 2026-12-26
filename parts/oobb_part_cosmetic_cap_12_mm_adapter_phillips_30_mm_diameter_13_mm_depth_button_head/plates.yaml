@@ -1,21 +1,21 @@
-project: Cap 12 Mm Adapter Phillips 30 Mm Diameter 13 Mm Depth Button Head
+project: Phillips cap
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 35a83e11997cdeb9f8aec5d096ece569dd3594957776984702435851bd6dd790
+  sha256: 9fd5c6f6f37169e05bf7efb2c2f00b16ffc1f8c7b89e45ecbf7d368eb37f2c7e
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head
-    name: Cap 12 Mm Adapter Phillips 30 Mm Diameter 13 Mm Depth Button Head
+    name: Phillips cap
     source_stls:
     - parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/3dpr.stl
     source_sha256:
     - 9f667a81594c610d34c8c72cec768b3d36304bd7659c41f3e1b2dacc1225db57
     objects:
-    - name: Cap 12 Mm Adapter Phillips 30 Mm Diameter 13 Mm Depth Button Head
+    - name: Phillips cap
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 35a83e11997cdeb9f8aec5d096ece569dd3594957776984702435851bd6dd790
+  sha256: 9fd5c6f6f37169e05bf7efb2c2f00b16ffc1f8c7b89e45ecbf7d368eb37f2c7e
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

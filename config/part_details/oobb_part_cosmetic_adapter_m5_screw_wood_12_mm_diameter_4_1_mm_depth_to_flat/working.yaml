@@ -1,0 +1,50 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: adapter
+taxonomy_5: m5
+taxonomy_6: screw_wood
+taxonomy_7: 12_mm_diameter
+taxonomy_8: 4_1_mm_depth
+taxonomy_9: to_flat
+size: m5
+fastener_type: screw_wood
+mounting: to_flat
+oobb_type: adapter
+diameter: 12
+depth: 4.1
+bore_radius: 2.7
+seat_radius: 5.25
+seat_depth: 3.4
+seat_mouth_depth: 0.85
+body_depth: 4.1
+sleeve_depth: 0
+sleeve_diameter: 5.75
+catalogue_order: 2
+basic_set_order: 10
+title: 5 mm Screw-Tite 2 adapter - To flat
+usage:
+  label: 5 mm Screw-Tite 2
+  hardware: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m5_diameter_50_mm_length_screwtite_984fy
+  screw_length: 50
+  head_recess: 0.6
+  seat: Align the plate over the timber. Pass the Screw-Tite 2 screw through the adapter
+    and drive it into the timber. Check that the seated head clears the cap.
+  fit_note: Fit is based on the published head diameter and a modelled countersink.
+    Check the first print with your screw.
+  retailer: https://www.screwfix.com/p/screw-tite-2-pz-double-countersunk-thread-cutting-screws-5mm-x-50mm-200-pack/984fy
+  maximum_head_diameter_mm: 10.0
+  manufacturer: https://www.tite-fix.co.uk/product/screw-tite-multipurpose-screw/
+references:
+  retailer: https://www.screwfix.com/p/screw-tite-2-pz-double-countersunk-thread-cutting-screws-5mm-x-50mm-200-pack/984fy
+  manufacturer: https://www.tite-fix.co.uk/product/screw-tite-multipurpose-screw/
+  head_diameter_max_mm: 10.0
+  geometry: 90 degree lower seat and straight head relief are design assumptions.
+    Physical fit has not been checked.
+printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black

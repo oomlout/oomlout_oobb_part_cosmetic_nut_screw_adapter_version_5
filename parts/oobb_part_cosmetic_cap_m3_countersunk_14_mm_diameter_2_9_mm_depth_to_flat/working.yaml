@@ -8,6 +8,8 @@ taxonomy_7: 14_mm_diameter
 taxonomy_8: 2_9_mm_depth
 taxonomy_9: to_flat
 oomp_id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat
+title: M3 countersunk screw cap - To flat
+basic_set_order: 1
 oobb_details:
   size: m3
   fastener_type: countersunk
@@ -18,3 +20,16 @@ oobb_details:
   wall_thickness: 1
   roof_thickness: 1
   fit_taper: 0.075
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: M3 countersunk screw cap - To flat
+id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat
+md5: d009940b45d1687da948d077608f8dc6
+md5_6: d00994
+md5_6_alpha: 8480kg
+bip_39_4_word_underscore: source_erosion_actress_merry

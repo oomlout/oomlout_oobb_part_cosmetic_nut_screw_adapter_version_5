@@ -1,0 +1,46 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: adapter
+taxonomy_5: m5
+taxonomy_6: screw_wood
+taxonomy_7: 12_mm_diameter
+taxonomy_8: 4_1_mm_depth
+taxonomy_9: to_m6
+oomp_id: oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6
+title: 5 mm Screw-Tite 2 adapter - To M6
+references:
+  retailer: https://www.screwfix.com/p/screw-tite-2-pz-double-countersunk-thread-cutting-screws-5mm-x-50mm-200-pack/984fy
+  manufacturer: https://www.tite-fix.co.uk/product/screw-tite-multipurpose-screw/
+  head_diameter_max_mm: 10.0
+  geometry: 90 degree lower seat and straight head relief are design assumptions.
+    Physical fit has not been checked.
+basic_set_order: 10
+oobb_details:
+  size: m5
+  fastener_type: screw_wood
+  mounting: to_m6
+  oobb_type: adapter
+  diameter: 12
+  depth: 4.1
+  bore_radius: 2.7
+  seat_radius: 5.25
+  seat_depth: 3.4
+  seat_mouth_depth: 0.85
+  body_depth: 4.1
+  sleeve_depth: 0
+  sleeve_diameter: 5.75
+  catalogue_order: 2
+  printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black
+    name: 5 mm Screw-Tite 2 adapter - To M6
+id: oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6
+md5: 6f68f535d443b1cd0ca1e33da518b3ed
+md5_6: 6f68f5
+md5_6_alpha: 4chrpn
+bip_39_4_word_underscore: hunt_element_estate_possible

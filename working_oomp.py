@@ -3,37 +3,45 @@
 from pathlib import Path
 
 import yaml
+from oomp_labels import digest_for, printed_codes
+from working_oomp_populate import TAXONOMY
 
 
 def main(**kwargs):
     root = Path(kwargs.get("root", Path(__file__).parent))
     options = kwargs["options"]
 
-    records = []
+    metadata_keys = ("title", "usage", "references", "basic_set_order", "mini_set_order")
+    ddict_records = []
     for option in options:
-        diameter = format(option["diameter"], "g").replace(".", "_")
-        depth = format(option["depth"], "g").replace(".", "_")
-        taxonomy = {
-            "taxonomy_1": "oobb",
-            "taxonomy_2": "part",
-            "taxonomy_3": "cosmetic",
-            "taxonomy_4": option["oobb_type"],
-            "taxonomy_5": option["size"],
-            "taxonomy_6": option["fastener_type"],
-            "taxonomy_7": f"{diameter}_mm_diameter",
-            "taxonomy_8": f"{depth}_mm_depth",
-            "taxonomy_9": option["mounting"],
+        taxonomy = {key: option[key] for key in TAXONOMY}
+        metadata = {key: option[key] for key in metadata_keys if key in option}
+        details = {
+            key: value
+            for key, value in option.items()
+            if key not in taxonomy and key not in metadata and key != "oobb_details"
         }
+        details.update(option.get("oobb_details", {}))
+        if details["oobb_type"] == "adapter" and details["fastener_type"] == "nut":
+            if details.get("overhang") is not True or details.get("bridge_layer", 0) <= 0:
+                raise ValueError(f"Nut pocket requires overhang and a positive bridge layer in {option['title']}")
         record = {
             **taxonomy,
             "oomp_id": "_".join(taxonomy.values()),
-            "oobb_details": option,
+            **metadata,
+            "oobb_details": details,
         }
+        record["id"] = record["oomp_id"]
+        record["md5"] = digest_for(record["id"])
+        record["md5_6"] = record["md5"][:6]
+        record["md5_6_alpha"], record["bip_39_4_word_underscore"] = printed_codes(record)
+        for piece in details["printed_pieces"]:
+            piece.setdefault("name", record["title"])
         for directory in ("parts_source", "parts"):
             folder = root / directory / record["oomp_id"]
             folder.mkdir(parents=True, exist_ok=True)
             (folder / "working.yaml").write_text(
                 yaml.safe_dump(record, sort_keys=False), encoding="utf-8", newline="\n"
             )
-        records.append(record)
-    return records
+        ddict_records.append(record)
+    return ddict_records

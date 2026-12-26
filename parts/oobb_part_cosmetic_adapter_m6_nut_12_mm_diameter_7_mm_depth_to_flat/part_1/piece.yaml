@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat
+index: 1
+role: adapter
+name: M6 hex nut adapter - To flat
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6fu5gc_1
+  bip: https://oom.lt/bip/pink_glimpse_answer_pretty_1
+  md5: https://oom.lt/md5/a50c64_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat_1

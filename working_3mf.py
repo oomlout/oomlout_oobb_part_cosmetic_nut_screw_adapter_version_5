@@ -14,34 +14,48 @@ from project_summary import SummaryPlate
 TITLE = "OOBB cosmetic nut and screw adapters"
 
 
-def build_plates():
-    for source_metadata in sorted((ROOT / "parts_source").glob("*/working.yaml")):
+def build_plates(**kwargs):
+    root = Path(kwargs.get("root", ROOT))
+    sources = sorted((root / "parts_source").glob("*/working.yaml"))
+    # Append new families so their plates stay together and existing plates keep their order.
+    sources.sort(key=lambda path: yaml.safe_load(path.read_bytes())["oobb_details"].get("catalogue_order", 0))
+    for source_metadata in sources:
         identity = source_metadata.parent.name
-        source = ROOT / "parts" / identity / "3dpr.stl"
-        name = identity.removeprefix("oobb_part_cosmetic_").replace("_", " ").title()
+        source = root / "parts" / identity / "3dpr.stl"
+        record = yaml.safe_load(source_metadata.read_bytes())
+        piece, = record["oobb_details"]["printed_pieces"]
+        name = piece["name"]
         yield SummaryPlate(
-            identity, name, [(name, trimesh.load_mesh(source))],
-            [source.relative_to(ROOT).as_posix()], "Print one copy in the production orientation.",
+            part_id=identity,
+            name=name,
+            pieces=[(name, trimesh.load_mesh(source))],
+            source_stls=[source.relative_to(root).as_posix()],
+            notes="Print one copy in the production orientation.",
+            filaments=[piece["slot"]],
         )
 
 
 def main(**kwargs):
+    root = Path(kwargs.get("root", ROOT))
     kwargs.setdefault("filter", "")
     kwargs.setdefault("slice_profiles", False)
     kwargs.setdefault("publish_readme", True)
-    plates = [plate for plate in build_plates() if kwargs["filter"] in plate.part_id]
+    plates = [plate for plate in build_plates(root=root) if kwargs["filter"] in plate.part_id]
     indexes = publish_print_projects(
-        plates=plates, repo_root=ROOT, title=TITLE,
-        template=ROOT / "source_file/print_profiles/default.3mf",
+        plates=plates, repo_root=root, title=TITLE,
+        template=root / "source_file/print_profiles/default.3mf",
         full_catalogue=not kwargs["filter"],
     )
     if kwargs["slice_profiles"]:
+        if not kwargs["filter"]:
+            indexes = list(indexes)
+            for mounting in ("to_flat", "to_m6"):
+                indexes.append(root / "output" / f"basic_set_{mounting}" / "plates.yaml")
         slice_print_projects(indexes)
     if kwargs["publish_readme"]:
-        import working_navigation
+        import action_generate_readmes
 
-        records = [yaml.safe_load(path.read_bytes()) for path in sorted((ROOT / "parts_source").glob("*/working.yaml"))]
-        working_navigation.main(root=ROOT, records=records)
+        action_generate_readmes.main(root=root)
 
 
 if __name__ == "__main__":

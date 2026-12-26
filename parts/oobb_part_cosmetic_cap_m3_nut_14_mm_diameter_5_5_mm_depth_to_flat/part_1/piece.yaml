@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat
+index: 1
+role: cap
+name: M3 hex nut cap - To flat
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3e86nm_1
+  bip: https://oom.lt/bip/finish_buyer_skate_error_1
+  md5: https://oom.lt/md5/5703ef_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat_1

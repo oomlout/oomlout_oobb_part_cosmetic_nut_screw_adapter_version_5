@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat",
+    "index": 1,
+    "role": "adapter",
+    "name": "M3 hex nut adapter - To flat",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8yvbyy_1",
+      "bip": "https://oom.lt/bip/total_suggest_right_primary_1",
+      "md5": "https://oom.lt/md5/e5db1e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat_1"
+    }
+  }
+]

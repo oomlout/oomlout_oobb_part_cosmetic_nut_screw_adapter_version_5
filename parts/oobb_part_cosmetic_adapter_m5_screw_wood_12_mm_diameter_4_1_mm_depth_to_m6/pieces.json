@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6",
+    "index": 1,
+    "role": "adapter",
+    "name": "5 mm Screw-Tite 2 adapter - To M6",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4chrpn_1",
+      "bip": "https://oom.lt/bip/hunt_element_estate_possible_1",
+      "md5": "https://oom.lt/md5/6f68f5_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6_1"
+    }
+  }
+]

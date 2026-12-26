@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head",
+    "index": 1,
+    "role": "cap",
+    "name": "Septalobe cap",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7nbz0d_1",
+      "bip": "https://oom.lt/bip/series_brain_cycle_method_1",
+      "md5": "https://oom.lt/md5/c4035c_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head_1"
+    }
+  }
+]

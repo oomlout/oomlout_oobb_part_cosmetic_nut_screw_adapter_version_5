@@ -1,21 +1,21 @@
-project: Driver M10 Septalobe 30 Mm Diameter 50 Mm Depth Hex Socket
+project: Septalobe driver
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: ca0068da2d290585cd6ff596bc905ef5d3a8fb2691a7f29dc63f4419088b64ae
+  sha256: 7088db470928c1a29de49386f620020c62e3aa8c0c1a4c72d7409ae19a98c23e
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket
-    name: Driver M10 Septalobe 30 Mm Diameter 50 Mm Depth Hex Socket
+    name: Septalobe driver
     source_stls:
     - parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/3dpr.stl
     source_sha256:
     - 56c727380b5b6aa47fd91bea9f493aacaf4d3e15fc5468bed8aabb5f8609c36e
     objects:
-    - name: Driver M10 Septalobe 30 Mm Diameter 50 Mm Depth Hex Socket
+    - name: Septalobe driver
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: ca0068da2d290585cd6ff596bc905ef5d3a8fb2691a7f29dc63f4419088b64ae
+  sha256: 7088db470928c1a29de49386f620020c62e3aa8c0c1a4c72d7409ae19a98c23e
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

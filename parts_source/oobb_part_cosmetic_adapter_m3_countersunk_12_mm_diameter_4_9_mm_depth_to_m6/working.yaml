@@ -8,6 +8,9 @@ taxonomy_7: 12_mm_diameter
 taxonomy_8: 4_9_mm_depth
 taxonomy_9: to_m6
 oomp_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6
+title: M3 countersunk screw adapter - To M6
+basic_set_order: 0
+mini_set_order: 1
 oobb_details:
   size: m3
   fastener_type: countersunk
@@ -22,3 +25,16 @@ oobb_details:
   sleeve_depth: 3
   sleeve_diameter: 5.75
   depth: 4.9
+  printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black
+    name: M3 countersunk screw adapter - To M6
+id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6
+md5: 198d8f80847532fc577564cc8f62104c
+md5_6: 198d8f
+md5_6_alpha: zw5rsx
+bip_39_4_word_underscore: book_hockey_then_angry

@@ -8,6 +8,7 @@ taxonomy_7: 30_mm_diameter
 taxonomy_8: 20_mm_depth
 taxonomy_9: socket_head
 oomp_id: oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head
+title: Hex cap
 oobb_details:
   drive: hex
   drive_label: Hex
@@ -28,3 +29,16 @@ oobb_details:
   fit_taper: 0.075
   grip_height: 1.25
   grip_interference: 0.05
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: Hex cap
+id: oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head
+md5: b53a02bb41bdd0f7e3c792d3479aeab5
+md5_6: b53a02
+md5_6_alpha: 72k8yf
+bip_39_4_word_underscore: release_source_put_lock

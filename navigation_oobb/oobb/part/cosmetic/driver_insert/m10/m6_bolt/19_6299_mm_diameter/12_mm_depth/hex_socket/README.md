@@ -8,6 +8,10 @@ Overall height **12 mm**.
 
 ## Parts
 
+[<img src="../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1/3dpr.png" alt="M6 bolt insert for the 17 mm driver socket" width="126">](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1/)
+
+**[M6 bolt insert for the 17 mm driver socket](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1/)** · Plate 1 · [STL](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1/3dpr.stl) · [SCAD](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1/3dpr.scad) · [4qequm_1](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1/)
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -16,7 +20,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Driver Insert M10 M6 Bolt 19 6299 Mm Diameter 12 Mm Depth Hex Socket | 1 | Print one copy in the production orientation. |
+| 1 | M6 bolt insert for the 17 mm driver socket | 1 | Print one copy in the production orientation. |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/plates.yaml)
 

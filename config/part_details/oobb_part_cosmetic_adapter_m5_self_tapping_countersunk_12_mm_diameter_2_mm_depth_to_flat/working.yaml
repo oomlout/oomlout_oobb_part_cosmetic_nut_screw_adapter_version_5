@@ -1,0 +1,43 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: adapter
+taxonomy_5: m5
+taxonomy_6: self_tapping_countersunk
+taxonomy_7: 12_mm_diameter
+taxonomy_8: 2_mm_depth
+taxonomy_9: to_flat
+size: m5
+fastener_type: self_tapping_countersunk
+seat_depth: 1.5
+seat_radius: 4.2
+bore_radius: 2.7
+base_depth: 0.5
+catalogue_order: 1
+mounting: to_flat
+oobb_type: adapter
+diameter: 12
+body_depth: 2.0
+sleeve_depth: 0
+sleeve_diameter: 5.75
+depth: 2.0
+basic_set_order: 8
+title: M5 × 10 mm countersunk fan screw adapter - To flat
+usage:
+  label: M5 × 10 mm countersunk fan screw
+  hardware: hardware_computer_screw_self_tapping_countersunk_philips_black_m5_diameter_10_mm_length
+  screw_length: 10
+  head_recess: 0.2
+  finish: black_oxide
+  seat: Pass the screw through the adapter and plate. Drive it into the fan’s mounting
+    boss until the head sits below the adapter rim. Verify the head clears the cap
+    roof before pressing on the cap.
+  fit_note: The OOMP head and thread dimensions are estimates for the named M5 × 10
+    mm fan screw. Check the fit with your actual screw.
+printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black

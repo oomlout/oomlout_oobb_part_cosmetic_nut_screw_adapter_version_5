@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6
+index: 1
+role: adapter
+name: M3 countersunk screw adapter - To M6
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/zw5rsx_1
+  bip: https://oom.lt/bip/book_hockey_then_angry_1
+  md5: https://oom.lt/md5/198d8f_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6_1

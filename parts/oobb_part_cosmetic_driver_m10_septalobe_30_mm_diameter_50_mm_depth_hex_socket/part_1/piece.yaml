@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket
+index: 1
+role: driver
+name: Septalobe driver
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6517uv_1
+  bip: https://oom.lt/bip/outer_swap_maximum_rookie_1
+  md5: https://oom.lt/md5/9d5b6a_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket_1

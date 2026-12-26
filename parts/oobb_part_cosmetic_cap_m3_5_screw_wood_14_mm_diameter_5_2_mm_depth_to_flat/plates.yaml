@@ -1,21 +1,21 @@
-project: Cap M3 5 Screw Wood 14 Mm Diameter 5 2 Mm Depth To Flat
+project: 3.5 mm wood screw cap - To flat
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 7eaa7cd4b03b8b1777a1daab8352fcf83e4cdcba00b2506355a52236f8ced3bd
+  sha256: 285d088cf5406e0f7cf142b40c65a20aee8d1304f757276bd6ec6eca1e6202b9
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat
-    name: Cap M3 5 Screw Wood 14 Mm Diameter 5 2 Mm Depth To Flat
+    name: 3.5 mm wood screw cap - To flat
     source_stls:
     - parts/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 002bf0253b736c60e049ef5ff2725d7756832fc8b43c9f2fc978d228562be089
     objects:
-    - name: Cap M3 5 Screw Wood 14 Mm Diameter 5 2 Mm Depth To Flat
+    - name: 3.5 mm wood screw cap - To flat
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 7eaa7cd4b03b8b1777a1daab8352fcf83e4cdcba00b2506355a52236f8ced3bd
+  sha256: 285d088cf5406e0f7cf142b40c65a20aee8d1304f757276bd6ec6eca1e6202b9
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

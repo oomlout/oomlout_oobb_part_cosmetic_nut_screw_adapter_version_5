@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_flat",
+    "index": 1,
+    "role": "adapter",
+    "name": "M5 × 10 mm countersunk fan screw adapter - To flat",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3t71nc_1",
+      "bip": "https://oom.lt/bip/giant_gap_vivid_tilt_1",
+      "md5": "https://oom.lt/md5/61abeb_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_flat_1"
+    }
+  }
+]

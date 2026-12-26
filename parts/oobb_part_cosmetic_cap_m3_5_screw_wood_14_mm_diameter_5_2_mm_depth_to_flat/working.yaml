@@ -8,6 +8,8 @@ taxonomy_7: 14_mm_diameter
 taxonomy_8: 5_2_mm_depth
 taxonomy_9: to_flat
 oomp_id: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat
+title: 3.5 mm wood screw cap - To flat
+basic_set_order: 7
 oobb_details:
   size: m3_5
   fastener_type: screw_wood
@@ -18,3 +20,16 @@ oobb_details:
   wall_thickness: 1
   roof_thickness: 1
   fit_taper: 0.075
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: 3.5 mm wood screw cap - To flat
+id: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat
+md5: e00f1d049c7f7b5781471ef8c7df9d92
+md5_6: e00f1d
+md5_6_alpha: 8qq71y
+bip_39_4_word_underscore: theme_jump_donkey_decline

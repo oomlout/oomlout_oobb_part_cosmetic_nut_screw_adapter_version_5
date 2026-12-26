@@ -8,6 +8,9 @@ taxonomy_7: 14_mm_diameter
 taxonomy_8: 5_5_mm_depth
 taxonomy_9: to_m6
 oomp_id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_m6
+title: M3 hex nut cap - To M6
+basic_set_order: 3
+mini_set_order: 4
 oobb_details:
   size: m3
   fastener_type: nut
@@ -18,3 +21,16 @@ oobb_details:
   wall_thickness: 1
   roof_thickness: 1
   fit_taper: 0.075
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: M3 hex nut cap - To M6
+id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_m6
+md5: afa6668dcb0fb0a7575b6107f3f4569f
+md5_6: afa666
+md5_6_alpha: 6uq92f
+bip_39_4_word_underscore: quick_creek_pet_noodle

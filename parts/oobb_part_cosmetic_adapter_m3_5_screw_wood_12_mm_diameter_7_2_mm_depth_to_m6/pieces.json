@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6",
+    "index": 1,
+    "role": "adapter",
+    "name": "3.5 mm wood screw adapter - To M6",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6teq1p_1",
+      "bip": "https://oom.lt/bip/push_purity_dose_senior_1",
+      "md5": "https://oom.lt/md5/aeb5c9_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6_1"
+    }
+  }
+]

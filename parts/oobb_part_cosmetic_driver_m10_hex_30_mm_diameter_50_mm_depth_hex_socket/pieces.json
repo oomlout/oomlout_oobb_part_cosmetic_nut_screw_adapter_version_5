@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket",
+    "index": 1,
+    "role": "driver",
+    "name": "Hex driver",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7lk5hw_1",
+      "bip": "https://oom.lt/bip/security_acquire_green_tone_1",
+      "md5": "https://oom.lt/md5/c2c045_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket_1"
+    }
+  }
+]

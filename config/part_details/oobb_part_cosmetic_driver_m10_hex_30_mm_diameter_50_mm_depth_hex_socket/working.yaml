@@ -1,0 +1,37 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: driver
+taxonomy_5: m10
+taxonomy_6: hex
+taxonomy_7: 30_mm_diameter
+taxonomy_8: 50_mm_depth
+taxonomy_9: hex_socket
+drive: hex
+drive_label: Hex
+head: socket_head
+cap_height: 20
+recess_depth: 10
+recess_flats: 17
+edge_flutes: 48
+flute_radius: 0.55
+oobb_type: driver
+size: m10
+fastener_type: hex
+mounting: hex_socket
+diameter: 30
+depth: 50
+tip_depth: 9.5
+drive_clearance: 0.25
+socket_flats: 17.4
+socket_depth: 10
+overhang: true
+bridge_layer: 0.2
+title: Hex driver
+printed_pieces:
+  - index: 1
+    role: driver
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: teal

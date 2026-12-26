@@ -8,6 +8,15 @@ taxonomy_7: 12_mm_diameter
 taxonomy_8: 4_5_mm_depth
 taxonomy_9: to_flat
 oomp_id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat
+title: M3 hex nut adapter - To flat
+usage:
+  label: M3 hex nut
+  hardware: hardware_nut_m3
+  counterpart: hardware_set_screw_m3_8_mm_length
+  seat: Align the M3 nut with the hex pocket and seat it against the floor. Insert
+    the M3 screw from the other face of the plate and tighten. If you cap the nut
+    side, check the screw tip clears the roof.
+basic_set_order: 2
 oobb_details:
   size: m3
   fastener_type: nut
@@ -15,6 +24,8 @@ oobb_details:
   seat_radius: 3.462
   bore_radius: 1.8
   base_depth: 2
+  overhang: true
+  bridge_layer: 0.2
   mounting: to_flat
   oobb_type: adapter
   diameter: 12
@@ -22,3 +33,16 @@ oobb_details:
   sleeve_depth: 0
   sleeve_diameter: 5.75
   depth: 4.5
+  printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black
+    name: M3 hex nut adapter - To flat
+id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat
+md5: e5db1ee75555edb9f3cf79325e222bd2
+md5_6: e5db1e
+md5_6_alpha: 8yvbyy
+bip_39_4_word_underscore: total_suggest_right_primary

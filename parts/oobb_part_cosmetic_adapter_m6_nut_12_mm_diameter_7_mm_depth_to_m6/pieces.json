@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_m6",
+    "index": 1,
+    "role": "adapter",
+    "name": "M6 hex nut adapter - To M6",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3rg1fo_1",
+      "bip": "https://oom.lt/bip/gather_guide_seven_spice_1",
+      "md5": "https://oom.lt/md5/606cf3_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_m6_1"
+    }
+  }
+]

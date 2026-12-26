@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_driver_m10_phillips_30_mm_diameter_50_mm_depth_hex_socket
+index: 1
+role: driver
+name: Phillips driver
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5gcndc_1
+  bip: https://oom.lt/bip/mesh_embark_jeans_mango_1
+  md5: https://oom.lt/md5/8bc909_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_driver_m10_phillips_30_mm_diameter_50_mm_depth_hex_socket_1

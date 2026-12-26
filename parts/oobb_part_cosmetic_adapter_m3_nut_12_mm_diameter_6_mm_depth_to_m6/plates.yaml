@@ -1,21 +1,21 @@
-project: Adapter M3 Nut 12 Mm Diameter 6 Mm Depth To M6
+project: M3 hex nut adapter - To M6
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 5701459afa7ba56bbd1e9428754abfc147a307a1842898aed59cb782898166a9
+  sha256: 703164dcd5616b5b2cfae997d9689e67ff08b18e6e90e3022fc225bf370a24a2
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6
-    name: Adapter M3 Nut 12 Mm Diameter 6 Mm Depth To M6
+    name: M3 hex nut adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6/3dpr.stl
     source_sha256:
-    - 582be4bae8d2e5cbdf6bed89ae34ff2c55dd183686f5522de6b6c561ec5715d2
+    - 09486be7464ea15fd37cf20c99d41d818bab7200c7ad52d75c4dfe9dd7c2e405
     objects:
-    - name: Adapter M3 Nut 12 Mm Diameter 6 Mm Depth To M6
+    - name: M3 hex nut adapter - To M6
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 5701459afa7ba56bbd1e9428754abfc147a307a1842898aed59cb782898166a9
+  sha256: 703164dcd5616b5b2cfae997d9689e67ff08b18e6e90e3022fc225bf370a24a2
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -50,5 +50,5 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 163024
+    gcode_bytes: 155152
     warnings: ''

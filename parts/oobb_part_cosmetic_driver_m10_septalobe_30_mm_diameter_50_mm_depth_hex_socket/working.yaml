@@ -8,6 +8,7 @@ taxonomy_7: 30_mm_diameter
 taxonomy_8: 50_mm_depth
 taxonomy_9: hex_socket
 oomp_id: oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket
+title: Septalobe driver
 oobb_details:
   drive: septalobe
   drive_label: Septalobe
@@ -30,3 +31,16 @@ oobb_details:
   socket_depth: 10
   overhang: true
   bridge_layer: 0.2
+  printed_pieces:
+  - index: 1
+    role: driver
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: teal
+    name: Septalobe driver
+id: oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket
+md5: 9d5b6a25dde01db340eb7b46a3028bbf
+md5_6: 9d5b6a
+md5_6_alpha: 6517uv
+bip_39_4_word_underscore: outer_swap_maximum_rookie

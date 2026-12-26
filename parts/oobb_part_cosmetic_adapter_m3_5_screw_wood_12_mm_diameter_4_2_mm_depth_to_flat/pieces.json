@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat",
+    "index": 1,
+    "role": "adapter",
+    "name": "3.5 mm wood screw adapter - To flat",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9baqnb_1",
+      "bip": "https://oom.lt/bip/upgrade_path_teach_piano_1",
+      "md5": "https://oom.lt/md5/eeb41f_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat_1"
+    }
+  }
+]

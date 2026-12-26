@@ -1,21 +1,21 @@
-project: Adapter M3 Countersunk 12 Mm Diameter 1 9 Mm Depth To Flat
+project: M3 countersunk screw adapter - To flat
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: e730c1c73fbf49d1b7192b917870d021a06993dcc3cb3d9a3788bd0a9216d256
+  sha256: 144812b5778a2f2a29e62d04ff7b3fb592a5a1001e7b2d68e6bafacae7aa7c8f
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat
-    name: Adapter M3 Countersunk 12 Mm Diameter 1 9 Mm Depth To Flat
+    name: M3 countersunk screw adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 7332a8ab9c85116059ee63d58b6d392de444e8d2a9bd5c91b46f25d93a55984e
     objects:
-    - name: Adapter M3 Countersunk 12 Mm Diameter 1 9 Mm Depth To Flat
+    - name: M3 countersunk screw adapter - To flat
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: e730c1c73fbf49d1b7192b917870d021a06993dcc3cb3d9a3788bd0a9216d256
+  sha256: 144812b5778a2f2a29e62d04ff7b3fb592a5a1001e7b2d68e6bafacae7aa7c8f
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

@@ -1,0 +1,36 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: driver
+taxonomy_5: m10
+taxonomy_6: phillips
+taxonomy_7: 30_mm_diameter
+taxonomy_8: 50_mm_depth
+taxonomy_9: hex_socket
+drive: phillips
+drive_label: Phillips
+head: button_head
+cap_height: 13
+recess_depth: 3.5
+cross_span: 20
+cross_width: 5.2
+oobb_type: driver
+size: m10
+fastener_type: phillips
+mounting: hex_socket
+diameter: 30
+depth: 50
+tip_depth: 3.0
+drive_clearance: 0.25
+socket_flats: 17.4
+socket_depth: 10
+overhang: true
+bridge_layer: 0.2
+title: Phillips driver
+printed_pieces:
+  - index: 1
+    role: driver
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: teal

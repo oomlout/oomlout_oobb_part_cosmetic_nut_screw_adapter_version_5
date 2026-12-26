@@ -1,5 +1,6 @@
 """Build the printable mesh from each OOMP record. All dimensions are in mm."""
 
+from math import sqrt
 from pathlib import Path
 import shutil
 import subprocess
@@ -13,8 +14,11 @@ def get_adapter(**kwargs):
     depth = kwargs.get("depth", 1.9)
     seat_radius = kwargs.get("seat_radius", 3.6)
     seat_depth = kwargs.get("seat_depth", 1.9)
+    seat_mouth_depth = kwargs.get("seat_mouth_depth", 0)
     bore_radius = kwargs.get("bore_radius", 1.8)
     fastener_type = kwargs.get("fastener_type", "countersunk")
+    overhang = kwargs.get("overhang", True)
+    bridge_layer = kwargs.get("bridge_layer", 0.2)
 
     sleeve_depth = kwargs.get("sleeve_depth", 0)
     sleeve_diameter = kwargs.get("sleeve_diameter", 5.75)
@@ -22,17 +26,47 @@ def get_adapter(**kwargs):
 
     if fastener_type == "nut":
         seat = f"cylinder(h={seat_depth:g}, r={seat_radius:g}, $fn=6);"
+    elif seat_mouth_depth:
+        cone_depth = seat_depth - seat_mouth_depth
+        seat = f"""union() {{
+            cylinder(h={cone_depth:g}, r1={bore_radius:g}, r2={seat_radius:g});
+            translate([0, 0, {cone_depth - 0.01:g}])
+                cylinder(h={seat_mouth_depth + 0.02:g}, r={seat_radius:g});
+        }}"""
     else:
         seat = f"cylinder(h={seat_depth:g}, r1={bore_radius:g}, r2={seat_radius:g});"
-    if sleeve_depth:
-        # Print the broad flange on the bed and the locating sleeve upwards.
+    if sleeve_depth or (fastener_type == "nut" and overhang):
+        # Put the pocket on the bed and any locating sleeve above the flange.
+        sleeve = ""
+        if sleeve_depth:
+            sleeve = f"\n        translate([0, 0, {-sleeve_depth:g}]) cylinder(h={sleeve_depth:g}, d={sleeve_diameter:g});"
+        closing_steps = ""
+        if fastener_type == "nut" and overhang:
+            rectangles = working_driven.bridge(
+                z=seat_depth - body_depth,
+                across_flats=sqrt(3) * seat_radius,
+                width=2 * bore_radius + 0.4,
+                bridge_layer=bridge_layer,
+                overhang=overhang,
+            )
+            # The M6 pocket nearly fills a 12 mm flange. Trim the corners of
+            # the rectangular bridge cuts to prevent side holes in the wall.
+            if (2 * bore_radius + 0.4) ** 2 + 3 * seat_radius ** 2 >= diameter ** 2:
+                clip_z = seat_depth - body_depth - 0.02
+                rectangles = f"""
+    intersection() {{
+        translate([0, 0, {clip_z:g}])
+            cylinder(h={2 * bridge_layer + 0.04:g}, r={seat_radius:g}, $fn=6);
+        union() {{{rectangles}
+        }}
+    }}"""
+            closing_steps = f"\n    mirror([0, 0, 1]) union() {{{rectangles}\n    }}"
         return f"""translate([0, 0, {body_depth:g}]) rotate([180, 0, 0])
 difference() {{
     union() {{
-        cylinder(h={body_depth:g}, d={diameter:g});
-        translate([0, 0, {-sleeve_depth:g}]) cylinder(h={sleeve_depth:g}, d={sleeve_diameter:g});
+        cylinder(h={body_depth:g}, d={diameter:g});{sleeve}
     }}
-    translate([0, 0, {body_depth - seat_depth:g}]) {seat}
+    translate([0, 0, {body_depth - seat_depth:g}]) {seat}{closing_steps}
     translate([0, 0, {-sleeve_depth - 1:g}]) cylinder(h={depth + 2:g}, r={bore_radius:g});
 }}
 """

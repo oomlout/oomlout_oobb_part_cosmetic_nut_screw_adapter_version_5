@@ -4,9 +4,13 @@
 
 Outside diameter **12 mm** · overall height **7 mm**.
 
-[Print this adapter](3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat/) · [40-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
+[Print this adapter](3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
 
 ## Parts
+
+[<img src="../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/part_1/3dpr.png" alt="M6 hex nut adapter - To flat" width="126">](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/part_1/)
+
+**[M6 hex nut adapter - To flat](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/part_1/)** · Plate 1 · [STL](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/part_1/3dpr.stl) · [SCAD](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/part_1/3dpr.scad) · [6fu5gc_1](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/part_1/)
 
 ### Print plates
 
@@ -16,9 +20,11 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Adapter M6 Nut 12 Mm Diameter 7 Mm Depth To Flat | 1 | Print one copy in the production orientation. |
+| 1 | M6 hex nut adapter - To flat | 1 | Print one copy in the production orientation. |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/plates.yaml)
+
+Print with the nut pocket on the bed. Two bridge layers step the hex pocket down to the screw bore.
 
 ## Assembly
 

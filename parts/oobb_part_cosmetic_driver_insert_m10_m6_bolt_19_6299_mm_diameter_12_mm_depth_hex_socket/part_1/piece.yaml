@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket
+index: 1
+role: driver_insert
+name: M6 bolt insert for the 17 mm driver socket
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4qequm_1
+  bip: https://oom.lt/bip/junk_matrix_nothing_east_1
+  md5: https://oom.lt/md5/795126_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket_1

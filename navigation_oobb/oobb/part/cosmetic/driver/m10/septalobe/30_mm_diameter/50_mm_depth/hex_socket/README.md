@@ -8,6 +8,10 @@ Overall height **50 mm**.
 
 ## Parts
 
+[<img src="../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/part_1/3dpr.png" alt="Septalobe driver" width="126">](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/part_1/)
+
+**[Septalobe driver](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/part_1/)** · Plate 1 · [STL](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/part_1/3dpr.stl) · [SCAD](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/part_1/3dpr.scad) · [6517uv_1](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/part_1/)
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -16,7 +20,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Driver M10 Septalobe 30 Mm Diameter 50 Mm Depth Hex Socket | 1 | Print one copy in the production orientation. |
+| 1 | Septalobe driver | 1 | Print one copy in the production orientation. |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/plates.yaml)
 

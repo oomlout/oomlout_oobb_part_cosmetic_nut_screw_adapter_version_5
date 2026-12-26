@@ -8,6 +8,10 @@ Overall height **13 mm**.
 
 ## Parts
 
+[<img src="../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/part_1/3dpr.png" alt="Phillips cap" width="126">](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/part_1/)
+
+**[Phillips cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/part_1/)** · Plate 1 · [STL](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/part_1/3dpr.stl) · [SCAD](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/part_1/3dpr.scad) · [5h9myt_1](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/part_1/)
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -16,7 +20,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Cap 12 Mm Adapter Phillips 30 Mm Diameter 13 Mm Depth Button Head | 1 | Print one copy in the production orientation. |
+| 1 | Phillips cap | 1 | Print one copy in the production orientation. |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/plates.yaml)
 

@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6",
+    "index": 1,
+    "role": "cap",
+    "name": "M3 countersunk screw cap - To M6",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2c4vkd_1",
+      "bip": "https://oom.lt/bip/desk_collect_armed_sleep_1",
+      "md5": "https://oom.lt/md5/3be5b0_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6_1"
+    }
+  }
+]

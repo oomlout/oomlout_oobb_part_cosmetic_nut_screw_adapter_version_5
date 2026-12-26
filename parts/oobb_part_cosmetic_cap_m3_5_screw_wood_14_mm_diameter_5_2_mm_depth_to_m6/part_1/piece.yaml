@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6
+index: 1
+role: cap
+name: 3.5 mm wood screw cap - To M6
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/48aicz_1
+  bip: https://oom.lt/bip/adapt_blind_purse_replace_1
+  md5: https://oom.lt/md5/0302fa_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6_1

@@ -4,9 +4,13 @@
 
 Outside diameter **14 mm** · overall height **5.5 mm**.
 
-[Print this cap](3dpr.stl) · [Matching adapter](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/) · [40-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
+[Print this cap](3dpr.stl) · [Matching adapter](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
 
 ## Parts
+
+[<img src="../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/part_1/3dpr.png" alt="M3 hex nut cap - To flat" width="126">](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/part_1/)
+
+**[M3 hex nut cap - To flat](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/part_1/)** · Plate 1 · [STL](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/part_1/3dpr.stl) · [SCAD](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/part_1/3dpr.scad) · [3e86nm_1](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/part_1/)
 
 ### Print plates
 
@@ -16,7 +20,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Cap M3 Nut 14 Mm Diameter 5 5 Mm Depth To Flat | 1 | Print one copy in the production orientation. |
+| 1 | M3 hex nut cap - To flat | 1 | Print one copy in the production orientation. |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/plates.yaml)
 

@@ -1,0 +1,38 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: adapter
+taxonomy_5: m6
+taxonomy_6: screw_wood
+taxonomy_7: 14_mm_diameter
+taxonomy_8: 4_8_mm_depth
+taxonomy_9: to_m6
+size: m6
+fastener_type: screw_wood
+mounting: to_m6
+oobb_type: adapter
+diameter: 14
+depth: 4.8
+bore_radius: 3.2
+seat_radius: 6.25
+seat_depth: 4.0
+seat_mouth_depth: 0.95
+body_depth: 4.8
+sleeve_depth: 0
+sleeve_diameter: 5.75
+catalogue_order: 2
+basic_set_order: 12
+title: 6 mm Screw-Tite 2 adapter - To M6
+references:
+  retailer: https://www.screwfix.com/p/screw-tite-2-pz-double-countersunk-thread-cutting-screws-6mm-x-100mm-50-pack/101fy
+  manufacturer: https://www.tite-fix.co.uk/product/screw-tite-multipurpose-screw/
+  head_diameter_max_mm: 12.0
+  geometry: 90 degree lower seat and straight head relief are design assumptions.
+    Physical fit has not been checked.
+printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black

@@ -8,6 +8,16 @@ taxonomy_7: 12_mm_diameter
 taxonomy_8: 1_9_mm_depth
 taxonomy_9: to_flat
 oomp_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat
+title: M3 countersunk screw adapter - To flat
+usage:
+  label: M3 countersunk screw
+  hardware: hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length
+  counterpart: hardware_nut_m3
+  seat: "Seat an M3 nut in a To flat M3 nut adapter. Hold its flat underside against\
+    \ the back of the plate, pocket facing out. Pass the M3 \xD7 10 mm countersunk\
+    \ screw through the front adapter and plate into the nut. Tighten until the head\
+    \ sits below the rim."
+basic_set_order: 0
 oobb_details:
   size: m3
   fastener_type: countersunk
@@ -22,3 +32,16 @@ oobb_details:
   sleeve_depth: 0
   sleeve_diameter: 5.75
   depth: 1.9
+  printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black
+    name: M3 countersunk screw adapter - To flat
+id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat
+md5: accb5abf35ef93e776708c4c8c53c15c
+md5_6: accb5a
+md5_6_alpha: 6qpuiy
+bip_39_4_word_underscore: proud_food_quit_hint

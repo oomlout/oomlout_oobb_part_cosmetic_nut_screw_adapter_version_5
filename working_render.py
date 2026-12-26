@@ -45,7 +45,15 @@ def main(**kwargs):
         expected.extend(folder / "assembly" / f"step_{i}.png" for i in range(1, 5))
     digest = hashlib.sha256()
     for file in [Path(__file__), script, root / "working_oomp_populate.py", plate, *hardware_files, *map(Path, assets.values())]:
-        digest.update(file.read_bytes())
+        if file.suffix == ".py":
+            digest.update(file.read_text(encoding="utf-8").encode("utf-8"))
+        else:
+            digest.update(file.read_bytes())
+    # The mini set only selects copies for a separate printer project.
+    render_records = []
+    for record in records:
+        render_records.append({key: value for key, value in record.items() if key != "mini_set_order"})
+    digest.update(json.dumps(render_records, sort_keys=True).encode("utf-8"))
     key = digest.hexdigest()
     stamp = root / "output" / ".render.sha256"
     def check_images():
@@ -75,9 +83,10 @@ def main(**kwargs):
             assets[identity] = str(target)
         assets["plate"] = str(plate)
         tasks = []
+        examples = get_usage(**kwargs)
         for record in records:
             details = record["oobb_details"]
-            example = get_usage().get((details["size"], details["fastener_type"]))
+            example = examples.get((details["size"], details["fastener_type"]))
             task = {
                 "id": record["oomp_id"],
                 "details": details,

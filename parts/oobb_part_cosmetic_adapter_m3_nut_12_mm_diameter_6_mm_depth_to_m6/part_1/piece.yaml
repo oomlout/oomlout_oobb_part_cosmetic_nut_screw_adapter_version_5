@@ -1,0 +1,11 @@
+parent: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6
+index: 1
+role: adapter
+name: M3 hex nut adapter - To M6
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9ux85l_1
+  bip: https://oom.lt/bip/witness_grant_drama_inside_1
+  md5: https://oom.lt/md5/fcacb5_1
+  oomp: https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6_1

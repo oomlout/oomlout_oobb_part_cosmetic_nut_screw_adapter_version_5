@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat",
+    "index": 1,
+    "role": "cap",
+    "name": "3.5 mm wood screw cap - To flat",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8qq71y_1",
+      "bip": "https://oom.lt/bip/theme_jump_donkey_decline_1",
+      "md5": "https://oom.lt/md5/e00f1d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat_1"
+    }
+  }
+]

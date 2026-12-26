@@ -1,21 +1,21 @@
-project: Cap M3 Nut 14 Mm Diameter 5 5 Mm Depth To Flat
+project: M3 hex nut cap - To flat
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 3b38b67f7ee3661e888b6595fe0ad652586a323aa1e1cf57b7a91ab9488a9c23
+  sha256: f4cce47035c63c2029ca3ad255a64c37abe05ed3544141ec5e51c86b5b51602e
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat
-    name: Cap M3 Nut 14 Mm Diameter 5 5 Mm Depth To Flat
+    name: M3 hex nut cap - To flat
     source_stls:
     - parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - e8daed6bb08c749046b48e4dd9d82d9f4d89d238786e1ff17c58bdcfe0aff492
     objects:
-    - name: Cap M3 Nut 14 Mm Diameter 5 5 Mm Depth To Flat
+    - name: M3 hex nut cap - To flat
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 3b38b67f7ee3661e888b6595fe0ad652586a323aa1e1cf57b7a91ab9488a9c23
+  sha256: f4cce47035c63c2029ca3ad255a64c37abe05ed3544141ec5e51c86b5b51602e
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

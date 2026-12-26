@@ -55,6 +55,7 @@ black = material("Graphite PLA", (38, 41, 43))
 plate_material = teal
 yellow = material("Sunflower yellow PLA", (254, 198, 1))
 silver = material("Zinc plated steel", (185, 194, 201), 0.86, 0.26)
+black_oxide = material("Black oxide steel", (52, 56, 60), 0.8, 0.31)
 gold = material("Yellow plated steel", (193, 151, 73), 0.8, 0.31)
 wood = material("Timber backing", (184, 144, 100), 0, 0.63)
 paper = material("Warm white", (246, 244, 238))
@@ -119,10 +120,12 @@ def render(path, eye=(0.52, -1.15, 0.82), wide=False, portrait=False):
     objects.clear()
 
 
-def adapter(part, x, z):
+def adapter(part, x, z, backing=False):
     d = part["details"]
-    flipped = bool(d["sleeve_depth"])
-    place(part["id"], black, x, z + (d["body_depth"] if flipped else 0), flipped)
+    flipped = bool(d["sleeve_depth"] or d.get("overhang"))
+    if flipped:
+        z += -d["body_depth"] if backing else d["body_depth"]
+    place(part["id"], black, x, z, flipped != backing)
 
 
 backing_adapter = next(part for part in job["parts"] if all(
@@ -145,12 +148,15 @@ def joint(part, cap, x=0, stage=5, spread=False):
             place(example["hardware"], silver, x, h - d["seat_depth"] + (33 if spread else 0))
             place(example["counterpart"], silver, x, -24 if spread else 5, True)
         else:
-            screw_length = 16 if is_wood else 10
-            recess = 2.17 if is_wood else 0.84
-            place(example["hardware"], gold if is_wood else silver, x, h - recess - screw_length + (39 if spread else 0))
-    if not nut and not is_wood:
+            screw_length = example.get("screw_length", 16 if is_wood else 10)
+            recess = example.get("head_recess", 2.17 if is_wood else 0.84)
+            finish = black_oxide if example.get("finish") == "black_oxide" else (gold if is_wood else silver)
+            spread_lift = screw_length + 29 if screw_length > 16 else 39
+            lift = spread_lift if spread else 0
+            place(example["hardware"], finish, x, h - recess - screw_length + lift)
+    if d["fastener_type"] == "countersunk":
         show_backing = spread or stage == 1
-        place(backing_adapter["id"], black, x, -16 if show_backing else -3, flip=True)
+        adapter(backing_adapter, x, -16 if show_backing else -3, backing=True)
         place("hardware_nut_m3", silver, x, -30 if show_backing else -5, flip=True)
     if is_wood:
         bpy.ops.mesh.primitive_cube_add(size=1, location=(x, 0, -24 if spread else -11))
@@ -160,7 +166,7 @@ def joint(part, cap, x=0, stage=5, spread=False):
         objects.append(block)
     if stage >= 4:
         proud = 0.2 if d["size"] == "m6" else 0
-        lift = 53 if spread else (12 if stage == 4 else 0)
+        lift = max(53, example.get("screw_length", 0) + 43) if spread else (12 if stage == 4 else 0)
         place(cap["id"], yellow, x, cap["details"]["depth"] + lift + proud, True)
 
 
@@ -221,6 +227,8 @@ for part in job["parts"]:
 for identity in meshes:
     if identity.startswith("hardware_") or identity == "plate":
         finish = plate_material if identity == "plate" else (gold if "_wood_" in identity else silver)
+        if identity.startswith("hardware_computer_screw_") and "_black_" in identity:
+            finish = black_oxide
         place(identity, finish, turn=math.pi / 2 if identity == "plate" else 0)
         render(root / "source_file" / "previews" / (identity + ".png"))
 

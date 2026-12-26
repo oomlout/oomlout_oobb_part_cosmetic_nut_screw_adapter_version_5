@@ -1,21 +1,21 @@
-project: Driver Insert M10 M6 Bolt 19 6299 Mm Diameter 12 Mm Depth Hex Socket
+project: M6 bolt insert for the 17 mm driver socket
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 00da95d201dc20984b6ccad21fb8c4ee87e356bc82b0c1a7ced2c9ceccdd5dcc
+  sha256: 7e26c84b4e7ca2b2e2fe7b5031766169c50eb4e59219f49d9755b2ee0a19ea53
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket
-    name: Driver Insert M10 M6 Bolt 19 6299 Mm Diameter 12 Mm Depth Hex Socket
+    name: M6 bolt insert for the 17 mm driver socket
     source_stls:
     - parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/3dpr.stl
     source_sha256:
     - e65f7a14d3accd9ff518904f93f1a78cfb7bb48d7c685cc391551718c65332ad
     objects:
-    - name: Driver Insert M10 M6 Bolt 19 6299 Mm Diameter 12 Mm Depth Hex Socket
+    - name: M6 bolt insert for the 17 mm driver socket
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 00da95d201dc20984b6ccad21fb8c4ee87e356bc82b0c1a7ced2c9ceccdd5dcc
+  sha256: 7e26c84b4e7ca2b2e2fe7b5031766169c50eb4e59219f49d9755b2ee0a19ea53
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1

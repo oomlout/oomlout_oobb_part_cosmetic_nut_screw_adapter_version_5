@@ -1,0 +1,30 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: driver_insert
+taxonomy_5: m10
+taxonomy_6: m6_bolt
+taxonomy_7: 19_6299_mm_diameter
+taxonomy_8: 12_mm_depth
+taxonomy_9: hex_socket
+oobb_type: driver_insert
+size: m10
+fastener_type: m6_bolt
+mounting: hex_socket
+diameter: 19.6299
+depth: 12
+insert_flats: 17
+insert_projection: 2
+bolt_head_flats: 10.35
+bolt_head_depth: 4.25
+bolt_bore: 6.5
+overhang: true
+bridge_layer: 0.2
+title: M6 bolt insert for the 17 mm driver socket
+printed_pieces:
+  - index: 1
+    role: driver_insert
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black

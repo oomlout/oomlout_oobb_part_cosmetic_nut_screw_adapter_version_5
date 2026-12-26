@@ -8,6 +8,7 @@ taxonomy_7: 30_mm_diameter
 taxonomy_8: 50_mm_depth
 taxonomy_9: hex_socket
 oomp_id: oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket
+title: Hex driver
 oobb_details:
   drive: hex
   drive_label: Hex
@@ -29,3 +30,16 @@ oobb_details:
   socket_depth: 10
   overhang: true
   bridge_layer: 0.2
+  printed_pieces:
+  - index: 1
+    role: driver
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: teal
+    name: Hex driver
+id: oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket
+md5: c2c0459972280222350a583562af0b40
+md5_6: c2c045
+md5_6_alpha: 7lk5hw
+bip_39_4_word_underscore: security_acquire_green_tone

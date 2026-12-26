@@ -8,6 +8,9 @@ taxonomy_7: 14_mm_diameter
 taxonomy_8: 2_9_mm_depth
 taxonomy_9: to_m6
 oomp_id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6
+title: M3 countersunk screw cap - To M6
+basic_set_order: 1
+mini_set_order: 2
 oobb_details:
   size: m3
   fastener_type: countersunk
@@ -18,3 +21,16 @@ oobb_details:
   wall_thickness: 1
   roof_thickness: 1
   fit_taper: 0.075
+  printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: yellow
+    name: M3 countersunk screw cap - To M6
+id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6
+md5: 3be5b02f65909d7dfabbea423f7ffdb9
+md5_6: 3be5b0
+md5_6_alpha: 2c4vkd
+bip_39_4_word_underscore: desk_collect_armed_sleep

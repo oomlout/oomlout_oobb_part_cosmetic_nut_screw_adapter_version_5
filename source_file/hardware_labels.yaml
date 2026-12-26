@@ -1,0 +1,70 @@
+oobb_part_plate_basic_3_width_3_height_3_depth:
+  id: oobb_part_plate_basic_3_width_3_height_3_depth
+  md5: 550c697989530b348ff617584ea6d5ea
+  bip_39_4_word_underscore: fence_globe_fury_bargain
+  url: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_3_depth
+hardware_nut_m3:
+  id: hardware_nut_m3
+  md5: 632d2f1cf592d38bafebf6dcced02499
+  bip_39_4_word_underscore: glimpse_harvest_shrimp_twenty
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+hardware_nut_m6:
+  id: hardware_nut_m6
+  md5: 0c5aa07f0758332d210758db9c5a2270
+  bip_39_4_word_underscore: arrange_steak_cabin_attitude
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6
+hardware_set_screw_m3_8_mm_length:
+  id: hardware_set_screw_m3_8_mm_length
+  md5: a2f2c0a02875539fb35483ca15e47617
+  bip_39_4_word_underscore: pepper_noodle_chimney_extend
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m3_8_mm_length
+hardware_set_screw_m6_12_mm_length:
+  id: hardware_set_screw_m6_12_mm_length
+  md5: acc9c8336138201c1daf8f8a62c64e33
+  bip_39_4_word_underscore: proud_exact_art_second
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_12_mm_length
+hardware_set_screw_m6_8_mm_length:
+  id: hardware_set_screw_m6_8_mm_length
+  md5: 27f2d9333ae4f777a3c860d295b04556
+  bip_39_4_word_underscore: child_nothing_error_into
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_8_mm_length
+hardware_washer_m3:
+  id: hardware_washer_m3
+  md5: 723ab6c63a09d9a8c4eb81703da86eb6
+  bip_39_4_word_underscore: impulse_stick_ranch_inject
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_washer_m3
+hardware_washer_m3_penny:
+  id: hardware_washer_m3_penny
+  md5: 907fee65ae3dfcfbc74ed8be9e7de117
+  bip_39_4_word_underscore: motor_youth_offer_fragile
+  url: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_washer_m3_penny
+hardware_computer_screw_self_tapping_countersunk_philips_black_m5_diameter_10_mm_length:
+  id: hardware_computer_screw_self_tapping_countersunk_philips_black_m5_diameter_10_mm_length
+  md5: 4636201e1b3b3550eeb54c93eaf4b202
+  bip_39_4_word_underscore: economy_rain_always_cushion
+  url: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_computer_screw_self_tapping_countersunk_philips_black_m5_diameter_10_mm_length
+hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length:
+  id: hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length
+  md5: 1efc0d84cd87da6c57a639d6ee345757
+  bip_39_4_word_underscore: bus_there_gentle_only
+  url: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length
+hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_8_mm_length:
+  id: hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_8_mm_length
+  md5: 4cb78e3f806149f07dd43ae46854bd12
+  bip_39_4_word_underscore: erosion_round_morning_absorb
+  url: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_8_mm_length
+hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_16_mm_length_screwtite_419fy:
+  id: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_16_mm_length_screwtite_419FY
+  md5: 3a8a77afd6549e404360900c06dc473e
+  bip_39_4_word_underscore: dentist_father_typical_protect
+  url: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_16_mm_length_screwtite_419fy
+hardware_screw_wood_pozidriv_net_coat_yellow_plated_m5_diameter_50_mm_length_screwtite_984fy:
+  id: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m5_diameter_50_mm_length_screwtite_984FY
+  md5: 23ce17e4df69bd1ca41cc8ea8cffcab1
+  bip_39_4_word_underscore: cat_idle_weird_salute
+  url: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m5_diameter_50_mm_length_screwtite_984fy
+hardware_screw_wood_pozidriv_net_coat_yellow_plated_m6_diameter_100_mm_length_screwtite_101fy:
+  id: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m6_diameter_100_mm_length_screwtite_101FY
+  md5: a7e0eadaafeb012e161a165a9b6b270e
+  bip_39_4_word_underscore: pony_also_repeat_garlic
+  url: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m6_diameter_100_mm_length_screwtite_101fy

@@ -8,6 +8,9 @@ taxonomy_7: 12_mm_diameter
 taxonomy_8: 6_mm_depth
 taxonomy_9: to_m6
 oomp_id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6
+title: M3 hex nut adapter - To M6
+basic_set_order: 2
+mini_set_order: 3
 oobb_details:
   size: m3
   fastener_type: nut
@@ -15,6 +18,8 @@ oobb_details:
   seat_radius: 3.462
   bore_radius: 1.8
   base_depth: 2
+  overhang: true
+  bridge_layer: 0.2
   mounting: to_m6
   oobb_type: adapter
   diameter: 12
@@ -22,3 +27,16 @@ oobb_details:
   sleeve_depth: 1.5
   sleeve_diameter: 5.75
   depth: 6.0
+  printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 1
+    color: black
+    name: M3 hex nut adapter - To M6
+id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6
+md5: fcacb508ba9bb95c155ebba04fb08ef5
+md5_6: fcacb5
+md5_6_alpha: 9ux85l
+bip_39_4_word_underscore: witness_grant_drama_inside

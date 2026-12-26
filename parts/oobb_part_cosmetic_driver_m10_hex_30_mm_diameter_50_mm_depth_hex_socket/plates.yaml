@@ -1,21 +1,21 @@
-project: Driver M10 Hex 30 Mm Diameter 50 Mm Depth Hex Socket
+project: Hex driver
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: eb30282799db3931d909ed929a5f1ada7cd127e309d9387ebe4e7870548fb36d
+  sha256: 458d3af5ecfab5798990e984984695ed6ffb1fde71f96730b4bb47aabbea4a3c
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket
-    name: Driver M10 Hex 30 Mm Diameter 50 Mm Depth Hex Socket
+    name: Hex driver
     source_stls:
     - parts/oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket/3dpr.stl
     source_sha256:
     - caa48ead2fd0bf34d4a754309eb5d9bf0cba0732505af95c5408f3920b6ed417
     objects:
-    - name: Driver M10 Hex 30 Mm Diameter 50 Mm Depth Hex Socket
+    - name: Hex driver
       filament: 1
     printed_pieces: 1
     notes: Print one copy in the production orientation.
@@ -42,7 +42,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: eb30282799db3931d909ed929a5f1ada7cd127e309d9387ebe4e7870548fb36d
+  sha256: 458d3af5ecfab5798990e984984695ed6ffb1fde71f96730b4bb47aabbea4a3c
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
