@@ -1,8 +1,11 @@
 """Check printed pieces, kits, manuals, print projects and catalogue links."""
 
+import base64
 import csv
 import json
+import os
 from hashlib import sha256
+from io import BytesIO
 from itertools import combinations
 from math import dist, sqrt
 from pathlib import Path
@@ -64,14 +67,25 @@ def check_book(**kwargs):
         inventory = list(csv.DictReader(stream))
     for item in inventory:
         item["quantity"] = int(item["quantity"])
-    if inventory != manifest["inventory"] or len(inventory) != 6:
+    if inventory != manifest["inventory"] or len(inventory) != (9 if folder.parent.name == "driven_caps" else 6):
         raise ValueError(f"Inconsistent assembly list in {folder}")
     ids = sorted(item["id"] for item in inventory)
     if sorted(item for step in manifest["introduced_by_step"] for item in step) != ids:
         raise ValueError(f"Incorrect item quantities in {folder}")
     viewer = (folder / "assembly_instructions.html").read_text(encoding="utf-8")
-    if json.dumps(manifest["pages"]) not in viewer:
+    payload = json.loads(re.search(r'application/json">(.+?)</script>', viewer).group(1))
+    if payload["slides"] != manifest["pages"] or payload["start"] != "page-01":
         raise ValueError(f"Viewer page data differs from the assembly manifest in {folder}")
+    if [entry["name"] for entry in payload["downloads"]] != ["assembly_instructions.pdf", "parts.csv"]:
+        raise ValueError(f"Missing offline downloads in {folder}")
+    for entry in payload["downloads"]:
+        if base64.b64decode(entry["base64"]) != (folder / entry["name"]).read_bytes():
+            raise ValueError(f"Stale offline download in {folder}")
+    for page, slide in zip(doc, payload["slides"], strict=True):
+        if [item["url"] for item in slide["links"]] != [item["uri"] for item in page.get_links()]:
+            raise ValueError(f"Stale reader links in {folder}")
+        with Image.open(BytesIO(base64.b64decode(payload["images"][slide["image"]].split(",")[1]))) as picture:
+            picture.verify()
     for index in (2, 3):
         page = doc[index]
         urls = {link.get("uri") for link in page.get_links()}
@@ -106,6 +120,20 @@ def main(**kwargs):
                 raise ValueError(f"Missing nut pocket bridges in {folder}")
             if mesh.euler_number != 0:
                 raise ValueError(f"Nut adapter must have only its central through-hole in {folder}")
+            # Section the actual print close to the bed, through both bridge layers and above them.
+            def opening(z):
+                cross = mesh.section([0, 0, 1], [0, 0, z])
+                if cross is None or len(cross.discrete) != 2:
+                    raise ValueError(f"Unexpected nut section at Z={z:g} in {folder}")
+                return min((np.ptp(loop[:, :2], axis=0) for loop in cross.discrete), key=np.prod)
+
+            if not np.allclose(opening(.05), np.array([2, sqrt(3)]) * d["seat_radius"], atol=.01):
+                raise ValueError(f"Nut pocket must face the bed in {folder}")
+            bridge = d["bridge_layer"]
+            first, second, bore = [opening(d["seat_depth"] + n * bridge) for n in (.5, 1.5, 2.5)]
+            if not (np.all(first > second) and np.all(second > bore)
+                    and np.allclose(bore, 2 * d["bore_radius"], atol=.01)):
+                raise ValueError(f"Check both closing rectangles above the nut pocket in {folder}")
             for layer in (1, 2):
                 z = d["seat_depth"] + layer * d["bridge_layer"]
                 if not np.any(np.isclose(mesh.vertices[:, 2], z)):
@@ -202,6 +230,31 @@ def main(**kwargs):
                 raise ValueError(f"Invalid landscape A4 book in {kit}")
             if PROJECT_ID not in doc[0].get_text() or "Parts" not in doc[2].get_text() or "Capture an M6 bolt head" not in doc[6].get_text():
                 raise ValueError(f"Incorrect cover or missing bolt-head guide in {kit}")
+    driven = root / "output/driven_caps/assembly"
+    with fitz.open(driven / "assembly_instructions.pdf") as doc:
+        check_book(folder=driven, doc=doc)
+        if len(doc) != 8 or "Parts" not in doc[2].get_text():
+            raise ValueError("Check the driven cap booklet order")
+        choices = {item["uri"] for item in doc[1].get_links()}
+        expected_choices = set()
+        for record in records:
+            if "drive" in record["oobb_details"]:
+                expected_choices.add(f"https://github.com/oomlout/{PROJECT_ID}/tree/main/parts/{record['oomp_id']}/part_1")
+        if len(expected_choices) != 6 or choices != expected_choices:
+            raise ValueError("Missing cap or matching driver in the selection chart")
+    landing = (root / "README.md").read_text(encoding="utf-8").split("<img", 1)[0]
+    for record in records:
+        d = record["oobb_details"]
+        group = ("driven_caps" if "drive" in d or d["oobb_type"] == "driver_insert" else "basic_set_" + d["mounting"])
+        project = root / "output" / group
+        parent = root / "parts" / record["oomp_id"]
+        for directory in (project, parent):
+            top = (directory / "README.md").read_text(encoding="utf-8").split("![", 1)[0]
+            for name in ("assembly_instructions.html", "assembly_instructions.pdf", "parts.csv"):
+                path = project / "assembly" / name
+                if (f"({path.relative_to(root).as_posix()})" not in landing or
+                        f"({Path(os.path.relpath(path, directory)).as_posix()})" not in top):
+                    raise ValueError(f"Missing guide link to {path} from {directory}")
     for page in (*root.rglob("README.md"), *root.rglob("README_AI.md")):
         text = page.read_text(encoding="utf-8")
         for href in re.findall(r"\]\(([^)]+)\)", text) + re.findall(r'<img src="([^"]+)"', text):
@@ -219,4 +272,4 @@ if __name__ == "__main__":
         identity = "_".join(definition[key] for key in working_oomp_populate.TAXONOMY)
         records.append(yaml.safe_load((root / "parts_source" / identity / "working.yaml").read_bytes()))
     main(root=root, records=records, require_slices=True)
-    print(f"Verified {len(records)} designs, their slice reports, three mounting projects and both manuals.")
+    print(f"Verified {len(records)} designs, their slice reports, three mounting projects and all three manuals.")

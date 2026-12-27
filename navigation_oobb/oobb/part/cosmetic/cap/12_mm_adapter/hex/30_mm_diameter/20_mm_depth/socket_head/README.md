@@ -1,5 +1,7 @@
 # Hex cap
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/driven_caps/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../../../../../../../../../output/driven_caps/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../../../../../../../../../output/driven_caps/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../output/driven_caps/assembly/parts.csv)
+
 ![Both faces of the cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/studio.png)
 
 Overall height **20 mm**.

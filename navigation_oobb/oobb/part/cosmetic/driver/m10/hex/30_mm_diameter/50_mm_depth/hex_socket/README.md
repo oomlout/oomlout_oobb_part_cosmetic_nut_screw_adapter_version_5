@@ -1,5 +1,7 @@
 # Hex driver
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/driven_caps/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../../../../../../../../../output/driven_caps/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../../../../../../../../../output/driven_caps/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../output/driven_caps/assembly/parts.csv)
+
 ![Both faces of the driver](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket/studio.png)
 
 Overall height **50 mm**.

@@ -5,6 +5,12 @@ These printable adapters seat a countersunk screw, wood screw or hex nut on an O
 
 Adapted from the [original hardware screw and nut adapters](https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter) by [Oomlout](https://github.com/oomlout).
 
+**To flat** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](output/basic_set_to_flat/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Parts CSV](output/basic_set_to_flat/assembly/parts.csv)
+
+**To M6** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](output/basic_set_to_m6/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/basic_set_to_m6/assembly/assembly_instructions.pdf) · [Parts CSV](output/basic_set_to_m6/assembly/parts.csv)
+
+**Driven caps** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/driven_caps/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](output/driven_caps/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/driven_caps/assembly/assembly_instructions.pdf) · [Parts CSV](output/driven_caps/assembly/parts.csv)
+
 [<img src="output/basic_set_to_m6/exploded.png" width="410" alt="Exploded screw and bolt installations on a 3 × 3 plate">](output/basic_set_to_m6/)
 
 [Browse by part and size](navigation_oobb/) · [Print summary](output/main/) · [Hardware models](source_file/) · [AI notes and build workflow](README_AI.md) · [Part definitions](config/part_details/README.md)

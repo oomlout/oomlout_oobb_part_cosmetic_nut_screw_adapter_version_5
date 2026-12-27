@@ -3,6 +3,8 @@
 
 A 5.75 mm locating sleeve enters an M6 clearance hole on the M3 countersunk, M3 nut and M3.5 wood screw adapters. The larger fastener adapters have flat undersides and centre by hand.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+
 ![Covered joint, seated screw and M6 nut on a teal 3 × 3 OOBB plate](assembled.png)
 
 ![Exploded screw and bolt assemblies](exploded.png)

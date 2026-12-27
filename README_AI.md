@@ -4,6 +4,12 @@
 
 The project models printable fastener adapters, cosmetic caps and hand drivers. Use the full taxonomy ID to follow a design from its editable definition to its generated CAD and print projects.
 
+## Assembly guides
+
+The [flat](output/basic_set_to_flat/) and [M6](output/basic_set_to_m6/) sets each include a twelve-page guide. The [driven cap guide](output/driven_caps/) shows all three matched profiles and uses the hex driver for the assembly example. Its optional insert accepts a hex-head M6 bolt. The large cap needs a 12 mm adapter flange and room around the joint.
+
+Make-all renders the installation sequence from the production meshes with `working_render.py` and `render_studio.py`. The `working_manual.py` stage produces the illustrated PDFs, inventories and standalone viewers. Save the HTML locally to use **Save PDF** and **Parts CSV** offline. Run `python working_validate.py` to check the three books, part records, saved slice results and catalogue links.
+
 ## Edit and rebuild
 
 1. Edit `config/part_details/<oomp-id>/working.yaml`. Keep the taxonomy and IDs of existing parts stable. Record the source, uncertainty and units when changing a dimension.

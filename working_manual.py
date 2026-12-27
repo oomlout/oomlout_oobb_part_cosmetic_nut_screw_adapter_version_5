@@ -1,4 +1,4 @@
-"""Build the two assembly books and their offline page viewers from the same CAD."""
+"""Build the assembly books and their offline page viewers from the same CAD."""
 
 import base64
 import csv
@@ -98,6 +98,46 @@ def inventory_item(**kwargs):
     }
 
 
+def drawing_tools(c, source, title, width, height):
+    logo = ET.parse(source / "oomlout-LOGO-unshaded-vector.svg").getroot()
+    path = logo.find(".//{*}path").get("d")
+    symbol = "z".join(path.split("z", 3)[:3]) + "z"
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17.5 10" width="175" height="100"><path fill="black" fill-rule="evenodd" d="{symbol}"/></svg>'
+    with fitz.open(stream=svg.encode(), filetype="svg") as doc:
+        badge = ImageReader(BytesIO(doc[0].get_pixmap(alpha=True).tobytes("png")))
+
+    def image(file, x, y, w, h):
+        c.drawImage(str(file), x, y, w, h, preserveAspectRatio=True, anchor="c", mask="auto")
+
+    def type_line(text, x, y, font="Helvetica", size=13):
+        c.setFont(font, size)
+        c.drawString(x, y, text)
+
+    def piece_label(row, x, y, size):
+        code = row["md5_6_alpha"]
+        type_line(code, x, y, "Courier-Bold", size)
+        c.linkURL(row["source"], (x, y - 2, x + 0.65 * size * len(code), y + size))
+
+    def paragraph(text, x, y, w, size=13, leading=18):
+        for line in simpleSplit(text, "Helvetica", size, w):
+            type_line(line, x, y, size=size)
+            y -= leading
+        return y
+
+    def header(name, page):
+        c.setLineWidth(1)
+        c.line(28, height - 61, width - 28, height - 61)
+        type_line(name, 30, height - 47, "Helvetica-Bold", 24)
+        type_line(f"{title}  /  {page:02}", width - 120, height - 44, "Courier", 11)
+
+    def cover_border():
+        c.setLineWidth(3)
+        c.rect(19, 19, width - 38, height - 38)
+        c.drawImage(badge, 40, height - 77, 60, 35, mask="auto")
+
+    return image, type_line, piece_label, paragraph, header, cover_border, badge
+
+
 def book(**kwargs):
     root = kwargs["root"]
     records = kwargs["records"]
@@ -141,41 +181,7 @@ def book(**kwargs):
     screw_id = examples["m3", "countersunk"]["hardware"]
     add_external("M3 x 10 mm countersunk PZ", screw_id, screw_id)
     add_external("M3 hex nut", "hardware_nut_m3", "hardware_nut_m3")
-    logo = ET.parse(source / "oomlout-LOGO-unshaded-vector.svg").getroot()
-    path = logo.find(".//{*}path").get("d")
-    symbol = "z".join(path.split("z", 3)[:3]) + "z"
-    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17.5 10" width="175" height="100"><path fill="black" fill-rule="evenodd" d="{symbol}"/></svg>'
-    with fitz.open(stream=svg.encode(), filetype="svg") as doc:
-        badge = ImageReader(BytesIO(doc[0].get_pixmap(alpha=True).tobytes("png")))
-
-    def image(file, x, y, w, h):
-        c.drawImage(str(file), x, y, w, h, preserveAspectRatio=True, anchor="c", mask="auto")
-
-    def type_line(text, x, y, font="Helvetica", size=13):
-        c.setFont(font, size)
-        c.drawString(x, y, text)
-
-    def piece_label(row, x, y, size):
-        code = row["md5_6_alpha"]
-        type_line(code, x, y, "Courier-Bold", size)
-        c.linkURL(row["source"], (x, y - 2, x + 0.65 * size * len(code), y + size))
-
-    def paragraph(text, x, y, w, size=13, leading=18):
-        for line in simpleSplit(text, "Helvetica", size, w):
-            type_line(line, x, y, size=size)
-            y -= leading
-        return y
-
-    def header(name, page):
-        c.setLineWidth(1)
-        c.line(28, height - 61, width - 28, height - 61)
-        type_line(name, 30, height - 47, "Helvetica-Bold", 24)
-        type_line(f"{title}  /  {page:02}", width - 120, height - 44, "Courier", 11)
-
-    def cover_border():
-        c.setLineWidth(3)
-        c.rect(19, 19, width - 38, height - 38)
-        c.drawImage(badge, 40, height - 77, 60, 35, mask="auto")
+    image, type_line, piece_label, paragraph, header, cover_border, badge = drawing_tools(c, source, title, width, height)
 
     cover_border()
     type_line(PROJECT_TITLE, 39, height - 135, "Helvetica-Bold", 30)
@@ -319,9 +325,15 @@ def book(**kwargs):
             "kind": "details",
             "title": title_page,
         })
+    finish_book(pdf, plan, (0, 1, 8, 2, 6, 3, 4, 5, 7), 9)
+    publish_reader(folder, source, title, mounting, inventory, additions, plan)
+
+
+def finish_book(pdf, plan, page_order, back):
+    width, height = landscape(A4)
     with fitz.open(pdf) as original:
         reordered = fitz.open()
-        for page_number in (0, 1, 8, 2, 6, 3, 4, 5, 7):
+        for page_number in page_order:
             reordered.insert_pdf(original, from_page=page_number, to_page=page_number)
         for spacer in plan:
             if spacer["kind"] != "spacer":
@@ -341,13 +353,18 @@ def book(**kwargs):
             else:
                 for y in range(100, int(height - 35), 26):
                     page.draw_line((38, y), (width - 38, y), color=(.7, .7, .7), width=.4)
-        reordered.insert_pdf(original, from_page=9, to_page=9)
-        temporary = folder / "assembly_instructions.pending.pdf"
-        reordered.save(temporary, garbage=4, deflate=True)
+        reordered.insert_pdf(original, from_page=back, to_page=back)
+        temporary = pdf.with_suffix(".pending.pdf")
+        reordered.save(temporary, garbage=4, deflate=True, no_new_id=True)
         reordered.close()
     temporary.replace(pdf)
+
+
+def publish_reader(folder, source, title, mounting, inventory, additions, plan):
+    width, height = landscape(A4)
+    pdf = folder / "assembly_instructions.pdf"
     with (folder / "parts.csv").open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=inventory[0].keys())
+        writer = csv.DictWriter(stream, fieldnames=inventory[0].keys(), lineterminator="\n")
         writer.writeheader()
         writer.writerows(inventory)
 
@@ -400,7 +417,11 @@ def book(**kwargs):
     (folder / "assembly_manifest.json").write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n"
     )
+    downloads = []
+    for label, name in (("Save PDF", pdf.name), ("Parts CSV", "parts.csv")):
+        downloads.append(dict(label=label, name=name, base64=base64.b64encode((folder / name).read_bytes()).decode("ascii")))
     payload = {
+        "downloads": downloads,
         "slides": slides,
         "images": images,
         "start": "page-01",
@@ -413,8 +434,128 @@ def book(**kwargs):
         "__PROJECT_URL__", f"https://github.com/oomlout/{PROJECT_ID}"
     )
     (folder / "assembly_instructions.html").write_text(
-        html.replace("__DATA__", json.dumps(payload)), encoding="utf-8"
+        html.replace("__DATA__", json.dumps(payload)), encoding="utf-8", newline="\n"
     )
+
+
+def driven_book(**kwargs):
+    """Show one complete hex installation and the two interchangeable drive pairs."""
+    root = kwargs["root"]
+    records = kwargs["records"]
+    source = root / "source_file"
+    kit = root / "output/driven_caps"
+    folder = kit / "assembly"
+    folder.mkdir(parents=True, exist_ok=True)
+    pdf = folder / "assembly_instructions.pdf"
+    width, height = landscape(A4)
+    title = "Drives"
+    c = Canvas(str(pdf), pagesize=(width, height), invariant=True)
+    c.setTitle("Driven caps and hand drivers | OOBB")
+    c.setAuthor("Oomlout")
+    image, type_line, piece_label, paragraph, header, cover_border, badge = drawing_tools(c, source, title, width, height)
+    printed = {}
+    for record in records:
+        d = record["oobb_details"]
+        if "drive" in d or d["oobb_type"] == "driver_insert":
+            printed[d.get("drive"), d["oobb_type"]] = root / "parts" / record["oomp_id"]
+        elif d["mounting"] == "to_flat" and d["size"] == "m3" and d["oobb_type"] == "adapter":
+            printed[d["fastener_type"], "adapter"] = root / "parts" / record["oomp_id"]
+    hardware = yaml.safe_load((source / "hardware_labels.yaml").read_bytes())
+    inventory = []
+    thumbnails = []
+
+    def print_item(name, part):
+        inventory.append(inventory_item(label=name, identity=part.name, folder=part))
+        thumbnails.append(part / "part_1/3dpr.png")
+
+    def bought(name, identity, preview=None):
+        inventory.append(inventory_item(label=name, identity=identity, external=hardware[identity]))
+        thumbnails.append(source / "previews" / ((preview or identity) + ".png"))
+
+    print_item("M3 screw seat", printed["countersunk", "adapter"])
+    print_item("M3 nut seat", printed["nut", "adapter"])
+    bought("3 x 3 plate, 3 mm", "oobb_part_plate_basic_3_width_3_height_3_depth", "plate")
+    bought("M3 x 10 screw", get_usage(records=records)["m3", "countersunk"]["hardware"])
+    bought("M3 nut", "hardware_nut_m3")
+    print_item("Hex cap", printed["hex", "cap"])
+    print_item("Hex driver", printed["hex", "driver"])
+    print_item("M6 insert", printed[None, "driver_insert"])
+    bought("M6 x 12 bolt", "hardware_set_screw_m6_12_mm_length")
+    for i, item in enumerate(inventory):
+        item["use"] = "Optional stud" if i >= 7 else "Hex installation"
+    additions = ((0, 1, 2, 3, 4), (5,), (6,), (7, 8))
+    cover_border()
+    type_line("Driven caps and hand drivers", 40, 480, "Helvetica-Bold", 34)
+    type_line("OOBB   /   Phillips, hex and septalobe", 42, 448, size=18)
+    image(kit / "drive_profiles.png", 45, 98, width - 90, 318)
+    type_line(PROJECT_ID, 41, 62, "Courier", 11)
+    c.linkURL(f"https://github.com/oomlout/{PROJECT_ID}", (41, 59, 421, 77))
+    type_line("Hex installation with optional M6 stud", 41, 40, size=11)
+    c.showPage()
+
+    header("Choose a matching pair", 2)
+    paragraph("Use one column. The printed tip turns the cover by hand. Tighten the fastener with its own tool before fitting the cover.", 31, 508, 758, 14, 18)
+    for i, drive in enumerate(("phillips", "hex", "septalobe")):
+        x = 30 + i * 263
+        c.rect(x, 108, 253, 361)
+        type_line(drive.capitalize(), x + 12, 442, "Helvetica-Bold", 17)
+        for j, kind in enumerate(("cap", "driver")):
+            part = printed[drive, kind]
+            row = inventory_item(label=kind, identity=part.name, folder=part)
+            y = 285 - j * 163
+            image(part / "studio.png", x + 8, y + 22, 237, 128)
+            type_line(kind.capitalize(), x + 14, y + 5, "Helvetica-Bold", 12)
+            piece_label(row, x + 88, y + 5, 11)
+    paragraph("Print caps and drivers with the large opening down. Print the insert with the head pocket down. Clear the recesses and check the fit on a spare adapter first. The codes link to the printable pieces.", 31, 77, 768, 12, 16)
+    c.showPage()
+
+    header("Parts", 3)
+    for label, group, y in (("Mounting joint   /   one of each", range(5), 288),
+                             ("Hex pair   /   the insert and bolt are optional", range(5, 9), 52)):
+        c.rect(28, y, width - 56, 218)
+        type_line(label, 40, y + 192, "Helvetica-Bold", 15)
+        for j, index in enumerate(group):
+            cell = (width - 78) / len(group)
+            x = 40 + j * cell
+            image(thumbnails[index], x, y + 52, cell - 14, 125)
+            type_line(inventory[index]["name"], x, y + 32, "Helvetica-Bold", 12)
+            piece_label(inventory[index], x, y + 13, 10)
+    type_line("The Phillips and septalobe pairs on page 2 replace the hex pair. Use the same insert for any of the three drivers.", 30, 28, size=11)
+    c.showPage()
+
+    header("Fit the cap and driver", 4)
+    captions = (
+        ("Mount the adapter", "Capture the M3 nut behind the plate. Centre the flat screw seat and tighten the countersunk screw."),
+        ("Press on the cap", "Check that the head clears the cavity. Press the cap straight onto the 12 mm flange."),
+        ("Seat the matching tip", "Align the tip with the recess. Press gently and turn the cover by hand. Stop if the tip binds."),
+        ("Add the optional stud", "Feed the bolt through the insert from the pocket side. Push the loaded insert into the socket, threads out."),
+    )
+    for i, (heading, action) in enumerate(captions):
+        x = 28 + (i % 2) * 398
+        y = 282 - (i // 2) * 251
+        c.rect(x, y, 387, 241)
+        type_line(f"{i+1}   {heading}", x + 12, y + 215, "Helvetica-Bold", 15)
+        image(folder / f"step_{i+1}.png", x + 10, y + 62, 256, 142)
+        for j, index in enumerate(additions[i]):
+            piece_label(inventory[index], x + 279, y + 180 - 24 * j, 10)
+        paragraph(action, x + 12, y + 46, 360, 11.5, 14)
+    c.showPage()
+
+    header("Check the fit", 5)
+    image(folder / "finished.png", 32, 45, 352, 465)
+    image(kit / "exploded.png", 406, 165, 382, 348)
+    paragraph("The stud points out of the driver. Pull the driver straight off the cap. The cap should stay seated with its rim parallel to the plate.", 412, 137, 362, 13, 17)
+    paragraph("AI-generated illustrations. Physical fit and strength have not been tested.", 412, 61, 362, 11, 14)
+    c.showPage()
+    cover_border()
+    type_line("Workshop reference", 40, 425, "Helvetica-Bold", 24)
+    paragraph("The large caps fit the 12 mm adapter family. The 14 mm flange on the largest wood-screw adapter needs its own cap. Check clearance around adjacent holes before installation.", 40, 382, 530, 15, 21)
+    type_line(PROJECT_ID, 40, 53, "Courier", 11)
+    c.showPage()
+    c.save()
+    plan = page_plan(step_count=4)
+    finish_book(pdf, plan, (0, 1, 2, 3, 4), 5)
+    publish_reader(folder, source, "Driven caps", "driven_caps", inventory, additions, plan)
 
 
 def main(**kwargs):
@@ -422,3 +563,4 @@ def main(**kwargs):
     source_catalogue(root=root)
     for mounting in get_mountings():
         book(root=root, records=kwargs["records"], mounting=mounting)
+    driven_book(root=root, records=kwargs["records"])

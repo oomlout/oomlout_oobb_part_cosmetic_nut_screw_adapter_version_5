@@ -3,3 +3,6 @@
 *.3mf binary
 *.pdf binary
 *.png binary
+output/*/assembly/parts.csv text eol=lf
+output/*/assembly/assembly_instructions.html text eol=lf
+source_file/assembly_page_viewer.html text eol=lf

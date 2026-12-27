@@ -1,5 +1,7 @@
 # M5 × 10 mm countersunk fan screw cap · To flat
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../../../../../../../../../output/basic_set_to_flat/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../../../../../../../../../output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../output/basic_set_to_flat/assembly/parts.csv)
+
 ![Opposite faces of the printed part](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_flat/studio.png)
 
 Outside diameter **14 mm** · overall height **3 mm**.

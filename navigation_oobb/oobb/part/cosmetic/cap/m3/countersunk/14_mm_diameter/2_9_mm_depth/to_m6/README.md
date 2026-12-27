@@ -1,5 +1,7 @@
 # M3 countersunk screw cap · To M6
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../../../../../../../../../output/basic_set_to_m6/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../../../../../../../../../output/basic_set_to_m6/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../output/basic_set_to_m6/assembly/parts.csv)
+
 ![Opposite faces of the printed part](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/studio.png)
 
 Outside diameter **14 mm** · overall height **2.9 mm**.

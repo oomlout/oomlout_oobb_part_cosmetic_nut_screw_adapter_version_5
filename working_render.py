@@ -15,6 +15,7 @@ from working_oomp_populate import get_usage
 
 
 def main(**kwargs):
+    kwargs.setdefault("driven_only", False)
     root = Path(kwargs.get("root", Path(__file__).resolve().parent))
     records = kwargs["records"]
     blender = kwargs.get("blender") or shutil.which("blender")
@@ -43,6 +44,10 @@ def main(**kwargs):
         expected.append(folder / "exploded.png")
         expected.append(folder / "assembly" / "finished.png")
         expected.extend(folder / "assembly" / f"step_{i}.png" for i in range(1, 5))
+    guide = root / "output/driven_caps/assembly"
+    if kwargs["driven_only"]:
+        expected = []
+    expected.extend(guide / name for name in ("step_1.png", "step_2.png", "step_3.png", "step_4.png", "finished.png"))
     digest = hashlib.sha256()
     for file in [Path(__file__), script, root / "working_oomp_populate.py", plate, *hardware_files, *map(Path, assets.values())]:
         if file.suffix == ".py":
@@ -94,6 +99,7 @@ def main(**kwargs):
             }
             tasks.append(task)
         job = {
+            "driven_only": kwargs["driven_only"],
             "root": str(root),
             "assets": assets,
             "parts": tasks,
@@ -102,4 +108,5 @@ def main(**kwargs):
         manifest.write_text(json.dumps(job), encoding="utf-8")
         subprocess.run([blender, "-b", "--python-exit-code", "1", "-P", str(script), "--", str(manifest)], check=True)
     check_images()
-    stamp.write_text(key + "\n")
+    if not kwargs["driven_only"]:
+        stamp.write_text(key + "\n")

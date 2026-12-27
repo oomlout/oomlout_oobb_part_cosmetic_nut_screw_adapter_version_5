@@ -1,0 +1,442 @@
+{
+  "project": "oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5",
+  "mounting": "driven_caps",
+  "parts_summary_page": 3,
+  "inventory": [
+    {
+      "name": "M3 screw seat",
+      "quantity": 1,
+      "id": "oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1",
+      "md5_6_alpha": "6qpuiy_1",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1",
+      "alpha_url": "https://oom.lt/a/6qpuiy_1",
+      "bip39_url": "https://oom.lt/bip/proud_food_quit_hint_1",
+      "md5_url": "https://oom.lt/md5/accb5a_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat_1",
+      "use": "Hex installation"
+    },
+    {
+      "name": "M3 nut seat",
+      "quantity": 1,
+      "id": "oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+      "md5_6_alpha": "8yvbyy_1",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+      "alpha_url": "https://oom.lt/a/8yvbyy_1",
+      "bip39_url": "https://oom.lt/bip/total_suggest_right_primary_1",
+      "md5_url": "https://oom.lt/md5/e5db1e_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat_1",
+      "use": "Hex installation"
+    },
+    {
+      "name": "3 x 3 plate, 3 mm",
+      "quantity": 1,
+      "id": "oobb_part_plate_basic_3_width_3_height_3_depth",
+      "md5_6_alpha": "3bgq1c",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_3_depth",
+      "alpha_url": "https://oom.lt/a/3bgq1c",
+      "bip39_url": "https://oom.lt/bip/fence_globe_fury_bargain",
+      "md5_url": "https://oom.lt/md5/550c69",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_plate_basic_3_width_3_height_3_depth",
+      "use": "Hex installation"
+    },
+    {
+      "name": "M3 x 10 screw",
+      "quantity": 1,
+      "id": "hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+      "md5_6_alpha": "17itpp",
+      "source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+      "alpha_url": "https://oom.lt/a/17itpp",
+      "bip39_url": "https://oom.lt/bip/bus_there_gentle_only",
+      "md5_url": "https://oom.lt/md5/1efc0d",
+      "oomp_url": "https://oom.lt/oomp/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+      "use": "Hex installation"
+    },
+    {
+      "name": "M3 nut",
+      "quantity": 1,
+      "id": "hardware_nut_m3",
+      "md5_6_alpha": "3vb5bz",
+      "source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "alpha_url": "https://oom.lt/a/3vb5bz",
+      "bip39_url": "https://oom.lt/bip/glimpse_harvest_shrimp_twenty",
+      "md5_url": "https://oom.lt/md5/632d2f",
+      "oomp_url": "https://oom.lt/oomp/hardware_nut_m3",
+      "use": "Hex installation"
+    },
+    {
+      "name": "Hex cap",
+      "quantity": 1,
+      "id": "oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/part_1",
+      "md5_6_alpha": "72k8yf_1",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/part_1",
+      "alpha_url": "https://oom.lt/a/72k8yf_1",
+      "bip39_url": "https://oom.lt/bip/release_source_put_lock_1",
+      "md5_url": "https://oom.lt/md5/b53a02_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head_1",
+      "use": "Hex installation"
+    },
+    {
+      "name": "Hex driver",
+      "quantity": 1,
+      "id": "oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket/part_1",
+      "md5_6_alpha": "7lk5hw_1",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket/part_1",
+      "alpha_url": "https://oom.lt/a/7lk5hw_1",
+      "bip39_url": "https://oom.lt/bip/security_acquire_green_tone_1",
+      "md5_url": "https://oom.lt/md5/c2c045_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket_1",
+      "use": "Hex installation"
+    },
+    {
+      "name": "M6 insert",
+      "quantity": 1,
+      "id": "oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1",
+      "md5_6_alpha": "4qequm_1",
+      "source": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1",
+      "alpha_url": "https://oom.lt/a/4qequm_1",
+      "bip39_url": "https://oom.lt/bip/junk_matrix_nothing_east_1",
+      "md5_url": "https://oom.lt/md5/795126_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket_1",
+      "use": "Optional stud"
+    },
+    {
+      "name": "M6 x 12 bolt",
+      "quantity": 1,
+      "id": "hardware_set_screw_m6_12_mm_length",
+      "md5_6_alpha": "6qpjcd",
+      "source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_12_mm_length",
+      "alpha_url": "https://oom.lt/a/6qpjcd",
+      "bip39_url": "https://oom.lt/bip/proud_exact_art_second",
+      "md5_url": "https://oom.lt/md5/acc9c8",
+      "oomp_url": "https://oom.lt/oomp/hardware_set_screw_m6_12_mm_length",
+      "use": "Optional stud"
+    }
+  ],
+  "introduced_by_step": [
+    [
+      "oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1",
+      "oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+      "oobb_part_plate_basic_3_width_3_height_3_depth",
+      "hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+      "hardware_nut_m3"
+    ],
+    [
+      "oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/part_1"
+    ],
+    [
+      "oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket/part_1"
+    ],
+    [
+      "oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1",
+      "hardware_set_screw_m6_12_mm_length"
+    ]
+  ],
+  "pages": [
+    {
+      "id": "page-01",
+      "label": "Cover",
+      "number": 1,
+      "image": "page-01",
+      "kind": "cover",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5",
+          "rect": [
+            0.04869996258885147,
+            0.8706481198911313,
+            0.4513655069210624,
+            0.030238095238095234
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-02",
+      "label": "Preparation",
+      "number": 2,
+      "image": "page-02",
+      "kind": "details",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/part_1",
+          "rect": [
+            0.14016086793864568,
+            0.49435182359483504,
+            0.06794238320638568,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_m10_phillips_30_mm_diameter_50_mm_depth_hex_socket/part_1",
+          "rect": [
+            0.14016086793864568,
+            0.7681745749175863,
+            0.06794238320638568,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/part_1",
+          "rect": [
+            0.45255331088664413,
+            0.49435182359483504,
+            0.06794240133083583,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket/part_1",
+          "rect": [
+            0.45255331088664413,
+            0.7681745749175863,
+            0.06794240133083583,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head/part_1",
+          "rect": [
+            0.7649457538346426,
+            0.49435182359483504,
+            0.06794240133083583,
+            0.021838624338624338
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/part_1",
+          "rect": [
+            0.7649457538346426,
+            0.7681745749175863,
+            0.06794240133083583,
+            0.021838624338624338
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-03",
+      "label": "Parts",
+      "number": 3,
+      "image": "page-03",
+      "kind": "parts",
+      "steps": [],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1",
+          "rect": [
+            0.047512158623269726,
+            0.4775528817958932,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+          "rect": [
+            0.22898247273192168,
+            0.4775528817958932,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_3_depth",
+          "rect": [
+            0.4104526780938727,
+            0.4775528817958932,
+            0.046324354657687986,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+          "rect": [
+            0.5919229740780745,
+            0.4775528817958932,
+            0.0463243909065883,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+          "rect": [
+            0.7733931975644757,
+            0.4775528817958932,
+            0.046324354657687986,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/part_1",
+          "rect": [
+            0.047512158623269726,
+            0.8740079082509197,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket/part_1",
+          "rect": [
+            0.2743499289190461,
+            0.8740079082509197,
+            0.061765824334700806,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1",
+          "rect": [
+            0.5011878079615234,
+            0.8740079082509197,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_12_mm_length",
+          "rect": [
+            0.7280255963817499,
+            0.8740079082509197,
+            0.046324354657687986,
+            0.020158730158730157
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-04",
+      "label": "Steps 1-4",
+      "number": 4,
+      "image": "page-04",
+      "kind": "instructions",
+      "steps": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "links": [
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/part_1",
+          "rect": [
+            0.36465581743359515,
+            0.2070899188329303,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/part_1",
+          "rect": [
+            0.36465581743359515,
+            0.2474073791503906,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_3_width_3_height_3_depth",
+          "rect": [
+            0.36465581743359515,
+            0.28772483946785093,
+            0.046324354657687986,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m3_diameter_10_mm_length",
+          "rect": [
+            0.36465581743359515,
+            0.32804229978531124,
+            0.046324354657687986,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+          "rect": [
+            0.36465581743359515,
+            0.36835976010277155,
+            0.046324354657687986,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/part_1",
+          "rect": [
+            0.837401795735129,
+            0.2070899188329303,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_m10_hex_30_mm_diameter_50_mm_depth_hex_socket/part_1",
+          "rect": [
+            0.36465581743359515,
+            0.6287433579863694,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/main/parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/part_1",
+          "rect": [
+            0.837401795735129,
+            0.6287433579863694,
+            0.06176580621025064,
+            0.020158730158730157
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_12_mm_length",
+          "rect": [
+            0.837401795735129,
+            0.6690608183038297,
+            0.046324354657687986,
+            0.020158730158730157
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-05",
+      "label": "Completed assembly",
+      "number": 5,
+      "image": "page-05",
+      "kind": "summary",
+      "steps": [],
+      "links": []
+    },
+    {
+      "id": "page-06",
+      "label": "Build notes",
+      "number": 6,
+      "image": "page-06",
+      "kind": "spacer",
+      "steps": [],
+      "links": []
+    },
+    {
+      "id": "page-07",
+      "label": "Sketches",
+      "number": 7,
+      "image": "page-07",
+      "kind": "spacer",
+      "steps": [],
+      "links": []
+    },
+    {
+      "id": "page-08",
+      "label": "Back cover",
+      "number": 8,
+      "image": "page-08",
+      "kind": "back",
+      "steps": [],
+      "links": []
+    }
+  ]
+}

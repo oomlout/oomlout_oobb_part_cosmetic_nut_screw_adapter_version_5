@@ -98,6 +98,11 @@ def place(identity, finish, x=0, z=0, flip=False, turn=0):
 
 
 def render(path, eye=(0.52, -1.15, 0.82), wide=False, portrait=False):
+    if job.get("driven_only") and path.parent != root / "output/driven_caps/assembly":
+        for obj in objects:
+            bpy.data.objects.remove(obj, do_unlink=True)
+        objects.clear()
+        return
     bpy.context.view_layer.update()
     points = [obj.matrix_world @ Vector(v) for obj in objects for v in obj.bound_box]
     floor.location.z = min(p.z for p in points) - 0.045
@@ -260,3 +265,23 @@ place("hardware_set_screw_m6_12_mm_length", silver, z=driver_socket_z + 26, flip
 place(insert["id"], black, z=driver_socket_z + 38)
 # Tilt the tool stack enough to show the socket while preserving the exploded axis.
 render(driven_folder / "exploded.png", eye=(0.36, -1.4, 0.52), portrait=True)
+
+# Four assembly operations, followed by the seated optional stud.
+guide = driven_folder / "assembly"
+socket_top = cap["details"]["depth"] + driver["details"]["depth"] - driver["details"]["tip_depth"]
+insert_bottom = socket_top - driver["details"]["socket_depth"]
+bolt_id = "hardware_set_screw_m6_12_mm_length"
+for number in range(1, 6):
+    place("plate", plate_material, z=-3, turn=math.pi / 2)
+    joint(demo_adapter, cap, stage=3)
+    if number >= 2:
+        place(cap["id"], yellow, z=10 if number == 2 else 0)
+    if number >= 3:
+        place(driver["id"], teal, z=socket_top + (21 if number == 3 else 0), flip=True)
+    if number >= 4:
+        # M6 x 12 head seats against the roof of the insert's downward-facing pocket.
+        seat = insert_bottom + insert["details"]["bolt_head_depth"]
+        place(bolt_id, silver, z=seat + 12 + (23 if number == 4 else 0), flip=True)
+        place(insert["id"], black, z=insert_bottom + (42 if number == 4 else 0))
+    target = "finished.png" if number == 5 else f"step_{number}.png"
+    render(guide / target, eye=(0.44, -1.32, 0.64), portrait=number >= 3)

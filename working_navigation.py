@@ -23,6 +23,13 @@ def viewer_url(mounting):
     return f"https://oomlout.github.io/{PROJECT_ID}/output/basic_set_{mounting}/assembly/assembly_instructions.html"
 
 
+def assembly_files(folder, kit):
+    url = f"https://oomlout.github.io/{PROJECT_ID}/output/{kit.name}/assembly/assembly_instructions.html"
+    base = link(folder, kit / "assembly")
+    return (f"[Open guide]({url}) · [Offline assembly guide (HTML)]({base}assembly_instructions.html) · "
+            f"[Full assembly guide (PDF)]({base}assembly_instructions.pdf) · [Parts CSV]({base}parts.csv)")
+
+
 def link(folder, target):
     path = Path(os.path.relpath(target, folder)).as_posix()
     return path + "/" if target.is_dir() else path
@@ -215,6 +222,8 @@ def driven_catalogue(**kwargs):
         f"Press these {cap_details['diameter']:g} mm caps over a {cap_details['adapter_diameter']:g} mm adapter flange. "
         "The recess turns the cap by hand with its matching printed bit. Use the fastener’s own tool for tightening the joint.",
         "",
+        assembly_files(folder, folder),
+        "",
         "![Phillips button head, fluted hex socket head and septalobe button head](drive_profiles.png)",
         "",
         "| Drive | Head | Cap | Driver |",
@@ -245,6 +254,10 @@ def driven_catalogue(**kwargs):
         "2. Press the cap over the adapter. Seat the matching bit in the recess. Turn it by hand while pressing or pulling on the cap.",
         "3. To add a stud, feed an M6 hex-head bolt through the insert from the pocket side. Push the loaded insert into the driver with the bolt head toward the socket floor and the threads facing out.",
         "",
+        "The [worked example](assembly/assembly_instructions.pdf) uses the hex pair on a flat M3 countersunk adapter. "
+        "The 30 mm cap covers neighbouring grid holes. Check the clearance before pressing it into place. "
+        "The larger 14 mm flange on the 6 mm wood-screw adapter takes its own cap.",
+        "",
         "![Exploded hex driver, M6 hex-head bolt, insert, fluted cap and adapter on an OOBB plate](exploded.png)",
         "",
         "Print caps and drivers with their large openings on the bed. Print the insert with the M6 head pocket down. "
@@ -269,6 +282,8 @@ def driven_part_page(**kwargs):
     title = f"{d['drive_label']} {kind}" if drive else "M6 bolt insert for the 17 mm driver socket"
     lines = [
         f"# {title}",
+        "",
+        assembly_files(folder, root / "output/driven_caps"),
         "",
         f"![Both faces of the {kind.replace('_', ' ')}]({link(folder, canonical / 'studio.png')})",
         "",
@@ -358,6 +373,8 @@ def main(**kwargs):
             lines = [
                 f"# {title}",
                 "",
+                assembly_files(folder, kit),
+                "",
                 f"![Opposite faces of the printed part]({ref(canonical / 'studio.png')})",
                 "",
                 f"Outside diameter **{d['diameter']:g} mm** · overall height **{d['depth']:g} mm**.",
@@ -423,6 +440,12 @@ def main(**kwargs):
         "",
         "Adapted from the [original hardware screw and nut adapters](https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter) by [Oomlout](https://github.com/oomlout).",
         "",
+        "**To flat** · " + assembly_files(root, root / "output/basic_set_to_flat"),
+        "",
+        "**To M6** · " + assembly_files(root, root / "output/basic_set_to_m6"),
+        "",
+        "**Driven caps** · " + assembly_files(root, root / "output/driven_caps"),
+        "",
         "[<img src=\"output/basic_set_to_m6/exploded.png\" width=\"410\" alt=\"Exploded screw and bolt installations on a 3 × 3 plate\">](output/basic_set_to_m6/)",
         "",
         "[Browse by part and size](navigation_oobb/) · [Print summary](output/main/) · [Hardware models](source_file/) · "
@@ -453,6 +476,8 @@ def main(**kwargs):
             f"# {spec['title']} · basic set",
             "",
             spec["description"],
+            "",
+            assembly_files(kit, kit),
             "",
             f"![Covered joint, seated screw and M6 nut on a teal 3 × 3 OOBB plate](assembled.png)",
             "",

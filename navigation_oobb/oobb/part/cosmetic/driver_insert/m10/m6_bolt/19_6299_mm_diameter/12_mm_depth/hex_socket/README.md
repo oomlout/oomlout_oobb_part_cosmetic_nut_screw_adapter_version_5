@@ -1,5 +1,7 @@
 # M6 bolt insert for the 17 mm driver socket
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/driven_caps/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../../../../../../../../../output/driven_caps/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../../../../../../../../../output/driven_caps/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../output/driven_caps/assembly/parts.csv)
+
 ![Both faces of the driver insert](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/studio.png)
 
 Overall height **12 mm**.

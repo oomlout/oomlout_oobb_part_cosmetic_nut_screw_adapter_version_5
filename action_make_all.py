@@ -27,7 +27,7 @@ def main(**kwargs):
     working_3mf.main(root=kwargs["root"], filter=kwargs.get("filter", ""), publish_readme=False)
     working_navigation.main(records=records, **kwargs)
     working_validate.main(records=records, **kwargs)
-    print(f"Validated {len(records)} catalogue entries, all three mounting plates and both assembly guides.")
+    print(f"Validated {len(records)} catalogue entries, all three mounting plates and all three assembly guides.")
 
 
 if __name__ == "__main__":

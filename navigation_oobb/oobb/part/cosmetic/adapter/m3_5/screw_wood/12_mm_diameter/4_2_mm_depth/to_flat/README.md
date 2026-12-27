@@ -1,5 +1,7 @@
 # 3.5 mm wood screw adapter · To flat
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../../../../../../../../../output/basic_set_to_flat/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../../../../../../../../../output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../output/basic_set_to_flat/assembly/parts.csv)
+
 ![Opposite faces of the printed part](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat/studio.png)
 
 Outside diameter **12 mm** · overall height **4.2 mm**.

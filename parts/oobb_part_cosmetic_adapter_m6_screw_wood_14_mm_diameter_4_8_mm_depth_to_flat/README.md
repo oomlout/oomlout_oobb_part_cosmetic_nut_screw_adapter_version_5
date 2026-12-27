@@ -3,6 +3,8 @@
 
 [AI notes and source definition](README_AI.md)
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../output/basic_set_to_flat/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Parts CSV](../../output/basic_set_to_flat/assembly/parts.csv)
+
 ![Opposite faces of the printed part](studio.png)
 
 Outside diameter **14 mm** · overall height **4.8 mm**.
