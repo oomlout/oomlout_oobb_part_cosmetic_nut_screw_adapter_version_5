@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/
   title: OOBB cosmetic nut and screw adapters (Version 5)
   featured: oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat
   purpose: Match a cosmetic adapter to the fastener and the mounting face, then fit the corresponding cap over it.
@@ -9,8 +10,8 @@ project:
     alt: a covered M6 nut
     image: showcase/in-use.jpg
     file: showcase/workshop.blend
-    caption: From left to right the same joint shows the empty hex seat, the OOMP M6 nut and the cap pressed over
-      the adapter.
+    caption: Three stacked OOBB plates show the joint in stages. From left to right, the adapter is empty, fitted
+      with an M6 nut, then covered by the matching cap.
   check: The nut pocket is 5 mm deep. A 5.2 mm nut lifts the cap by 0.2 mm. Allow for that difference on the finished
     surface.
   links:
@@ -29,7 +30,7 @@ project:
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
-    - label: OOMP hardware sources
+    - label: Scene models and hardware
       path: showcase/SOURCES.md
   notice: AI-generated CAD illustration. Check physical fit before use.
 

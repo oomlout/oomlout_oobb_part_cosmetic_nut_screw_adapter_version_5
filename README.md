@@ -4,26 +4,26 @@
 <!-- workshop:start -->
 Match a cosmetic adapter to the fastener and the mounting face, then fit the corresponding cap over it.
 
-[Example design](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/) · [Print project](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/working.3mf) · [Print layout](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.stl) · [Offline guide](output/basic_set_to_flat/assembly/assembly_instructions.html) · [Assembly PDF](output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/) · [Print project](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/working.3mf) · [Print layout](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Assembly PDF](output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a covered M6 nut](showcase/in-use.jpg)](showcase/workshop.blend)
 
-*From left to right the same joint shows the empty hex seat, the OOMP M6 nut and the cap pressed over the adapter.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+*Three stacked OOBB plates show the joint in stages. From left to right, the adapter is empty, fitted with an M6 nut, then covered by the matching cap.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
 
 **Before you print** — The nut pocket is 5 mm deep. A 5.2 mm nut lifts the cap by 0.2 mm. Allow for that difference on the finished surface.
 
-[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Scene models and hardware](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
 <!-- workshop:end -->
 
 These printable adapters seat a countersunk screw, wood screw or hex nut on an OOBB part. Most adapters take a 14 mm cap that follows the width of a single OOBB strip. The larger Screw-Tite head takes a 16 mm cap.
 
 Adapted from the [original hardware screw and nut adapters](https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter) by [Oomlout](https://github.com/oomlout).
 
-**To flat** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](output/basic_set_to_flat/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Parts CSV](output/basic_set_to_flat/assembly/parts.csv)
+**To flat** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Parts CSV](output/basic_set_to_flat/assembly/parts.csv)
 
-**To M6** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](output/basic_set_to_m6/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/basic_set_to_m6/assembly/assembly_instructions.pdf) · [Parts CSV](output/basic_set_to_m6/assembly/parts.csv)
+**To M6** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/basic_set_to_m6/assembly/assembly_instructions.pdf) · [Parts CSV](output/basic_set_to_m6/assembly/parts.csv)
 
-**Driven caps** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/driven_caps/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](output/driven_caps/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/driven_caps/assembly/assembly_instructions.pdf) · [Parts CSV](output/driven_caps/assembly/parts.csv)
+**Driven caps** · [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/driven_caps/assembly/assembly_instructions.html) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/driven_caps/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](output/driven_caps/assembly/assembly_instructions.pdf) · [Parts CSV](output/driven_caps/assembly/parts.csv)
 
 [<img src="output/basic_set_to_m6/exploded.png" width="410" alt="Exploded screw and bolt installations on a 3 × 3 plate">](output/basic_set_to_m6/)
 
