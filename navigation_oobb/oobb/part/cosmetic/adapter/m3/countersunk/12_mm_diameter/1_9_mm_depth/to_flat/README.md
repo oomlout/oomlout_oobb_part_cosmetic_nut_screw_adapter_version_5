@@ -6,7 +6,7 @@
 
 Outside diameter **12 mm** · overall height **1.9 mm**.
 
-[Print this adapter](3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
+[Print this adapter](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
 
 ## Parts
 

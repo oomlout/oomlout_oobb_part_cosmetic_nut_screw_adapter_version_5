@@ -6,7 +6,7 @@
 
 Outside diameter **12 mm** · overall height **4.1 mm**.
 
-[Print this adapter](3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_m6/working.3mf)
+[Print this adapter](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6/3dpr.stl) · [Matching cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_m6/working.3mf)
 
 ## Parts
 

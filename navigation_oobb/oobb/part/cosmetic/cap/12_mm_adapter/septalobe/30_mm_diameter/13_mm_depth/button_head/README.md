@@ -6,7 +6,7 @@
 
 Overall height **13 mm**.
 
-[Download STL](3dpr.stl) · [OpenSCAD source](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head/3dpr.scad) · [Driven cap guide](../../../../../../../../../../output/driven_caps/)
+[Download STL](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head/3dpr.stl) · [OpenSCAD source](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head/3dpr.scad) · [Driven cap guide](../../../../../../../../../../output/driven_caps/)
 
 ## Parts
 

@@ -6,7 +6,7 @@
 
 Overall height **12 mm**.
 
-[Download STL](3dpr.stl) · [OpenSCAD source](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/3dpr.scad) · [Driven cap guide](../../../../../../../../../../output/driven_caps/)
+[Download STL](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/3dpr.stl) · [OpenSCAD source](../../../../../../../../../../parts/oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket/3dpr.scad) · [Driven cap guide](../../../../../../../../../../output/driven_caps/)
 
 ## Parts
 

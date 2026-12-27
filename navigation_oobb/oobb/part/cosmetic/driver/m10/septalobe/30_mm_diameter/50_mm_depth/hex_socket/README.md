@@ -6,7 +6,7 @@
 
 Overall height **50 mm**.
 
-[Download STL](3dpr.stl) · [OpenSCAD source](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/3dpr.scad) · [Driven cap guide](../../../../../../../../../../output/driven_caps/)
+[Download STL](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/3dpr.stl) · [OpenSCAD source](../../../../../../../../../../parts/oobb_part_cosmetic_driver_m10_septalobe_30_mm_diameter_50_mm_depth_hex_socket/3dpr.scad) · [Driven cap guide](../../../../../../../../../../output/driven_caps/)
 
 ## Parts
 
