@@ -1,6 +1,20 @@
 <!-- oomp:readme:start -->
 # OOBB cosmetic nut and screw adapters (Version 5)
 
+<!-- workshop:start -->
+Match a cosmetic adapter to the fastener and the mounting face, then fit the corresponding cap over it.
+
+[Example design](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/) · [Print project](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/working.3mf) · [Print layout](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.stl) · [Offline guide](output/basic_set_to_flat/assembly/assembly_instructions.html) · [Assembly PDF](output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a covered M6 nut](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*From left to right the same joint shows the empty hex seat, the OOMP M6 nut and the cap pressed over the adapter.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — The nut pocket is 5 mm deep. A 5.2 mm nut lifts the cap by 0.2 mm. Allow for that difference on the finished surface.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 These printable adapters seat a countersunk screw, wood screw or hex nut on an OOBB part. Most adapters take a 14 mm cap that follows the width of a single OOBB strip. The larger Screw-Tite head takes a 16 mm cap.
 
 Adapted from the [original hardware screw and nut adapters](https://github.com/oomlout/oomlout_oobb_hardware_screw_nut_adapter) by [Oomlout](https://github.com/oomlout).

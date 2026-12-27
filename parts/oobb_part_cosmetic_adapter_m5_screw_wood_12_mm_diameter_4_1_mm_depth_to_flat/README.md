@@ -1,6 +1,10 @@
 <!-- oomp:readme:start -->
 # 5 mm Screw-Tite 2 adapter · To flat
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [AI notes and source definition](README_AI.md)
 
 [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_flat/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../output/basic_set_to_flat/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../output/basic_set_to_flat/assembly/assembly_instructions.pdf) · [Parts CSV](../../output/basic_set_to_flat/assembly/parts.csv)

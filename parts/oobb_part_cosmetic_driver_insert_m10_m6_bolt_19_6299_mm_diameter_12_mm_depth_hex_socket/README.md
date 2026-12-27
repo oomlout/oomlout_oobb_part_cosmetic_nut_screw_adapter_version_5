@@ -1,6 +1,10 @@
 <!-- oomp:readme:start -->
 # M6 bolt insert for the 17 mm driver socket
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [AI notes and source definition](README_AI.md)
 
 [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/driven_caps/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../output/driven_caps/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../output/driven_caps/assembly/assembly_instructions.pdf) · [Parts CSV](../../output/driven_caps/assembly/parts.csv)

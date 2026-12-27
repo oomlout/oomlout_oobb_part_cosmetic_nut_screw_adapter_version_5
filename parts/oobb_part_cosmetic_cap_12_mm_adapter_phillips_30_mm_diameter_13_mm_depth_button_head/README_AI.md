@@ -1,6 +1,58 @@
 <!-- oomp:readme:start -->
 # Phillips cap · AI notes
 
+<!-- workshop:start -->
+## Recreate this design
+
+[Design](README.md) · [Edit inputs](../../config/part_details/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/working.yaml) · [Resolved record](working.yaml) · [Populated record](../../parts_source/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/working.yaml) · [Project workflow](../../README_AI.md)
+
+Full ID `oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head`
+
+Input | Value
+---|---
+`drive` | `phillips`
+`drive_label` | `Phillips`
+`head` | `button_head`
+`cap_height` | `13`
+`recess_depth` | `3.5`
+`cross_span` | `20`
+`cross_width` | `5.2`
+`size` | `12_mm_adapter`
+`fastener_type` | `phillips`
+`mounting` | `button_head`
+`diameter` | `30`
+`depth` | `13`
+`adapter_diameter` | `12`
+`cavity_depth` | `7.4`
+
+Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+
+```python
+from pathlib import Path
+import subprocess
+import shutil
+
+part = Path("parts") / "oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head"
+output = Path("build") / "recreate" / part.name
+output.mkdir(parents=True, exist_ok=True)
+cad = shutil.which("openscad")
+if not cad:
+    raise FileNotFoundError("OpenSCAD")
+files = ['3dpr.scad', 'part_1/3dpr.scad']
+for name in files:
+    dst = output / Path(name).with_suffix(".stl")
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([cad, "-o", str(dst), str(part / name)], check=True)
+    assert dst.stat().st_size > 84, dst
+```
+
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. See [the build entry point](../../action_make_all.py) for downstream stages. The project publisher also updates related records.
+
+**Check the result** — Check the head or nut profile, mounting face and cap fit. Keep the driven inserts and plain covers with their matching families.
+
+[Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [First of 1 indexed pieces](part_1/)
+<!-- workshop:end -->
+
 Part ID `oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head`
 
 [Printed piece](part_1/) · [Piece index](pieces.json) · Alpha `5h9myt` · BIP39 `midnight leopard mention thumb`

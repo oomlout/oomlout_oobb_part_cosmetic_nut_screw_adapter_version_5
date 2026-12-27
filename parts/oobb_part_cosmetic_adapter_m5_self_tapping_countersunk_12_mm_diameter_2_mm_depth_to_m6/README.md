@@ -1,6 +1,10 @@
 <!-- oomp:readme:start -->
 # M5 × 10 mm countersunk fan screw adapter · To M6
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [AI notes and source definition](README_AI.md)
 
 [Open guide](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](../../output/basic_set_to_m6/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](../../output/basic_set_to_m6/assembly/assembly_instructions.pdf) · [Parts CSV](../../output/basic_set_to_m6/assembly/parts.csv)

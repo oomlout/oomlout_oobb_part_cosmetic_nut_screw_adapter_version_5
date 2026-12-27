@@ -1,5 +1,61 @@
 # Cosmetic adapters · AI guide
 
+<!-- workshop:start -->
+## Recreate the featured design
+
+[Design](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/README.md) · [Part notes](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/README_AI.md) · [Edit inputs](config/part_details/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/working.yaml) · [Resolved record](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/working.yaml) · [Populated record](parts_source/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/working.yaml)
+
+Full ID `oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat`
+
+Input | Value
+---|---
+`size` | `m6`
+`fastener_type` | `nut`
+`seat_depth` | `5`
+`seat_radius` | `5.91425`
+`bore_radius` | `3.25`
+`base_depth` | `2`
+`overhang` | `True`
+`bridge_layer` | `0.2`
+`mounting` | `to_flat`
+`diameter` | `12`
+`body_depth` | `7`
+`sleeve_depth` | `0`
+`sleeve_diameter` | `5.75`
+`depth` | `7`
+
+Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+
+```python
+from pathlib import Path
+import subprocess
+import shutil
+
+part = Path("parts") / "oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat"
+output = Path("build") / "recreate" / part.name
+output.mkdir(parents=True, exist_ok=True)
+cad = shutil.which("openscad")
+if not cad:
+    raise FileNotFoundError("OpenSCAD")
+files = ['3dpr.scad', 'part_1/3dpr.scad']
+for name in files:
+    dst = output / Path(name).with_suffix(".stl")
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([cad, "-o", str(dst), str(part / name)], check=True)
+    assert dst.stat().st_size > 84, dst
+```
+
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. See [the build entry point](action_make_all.py) for downstream stages. The project publisher also updates related records.
+
+**Check the result** — Check the head or nut profile, mounting face and cap fit. Keep the driven inserts and plain covers with their matching families.
+
+[Layout SCAD](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.scad) · [Layout STL](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.stl) · [Printer project](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/working.3mf) · [Plate assignments](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/plates.yaml) · [First of 1 indexed pieces](parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/part_1/)
+
+## Rebuild the documentation
+
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+<!-- workshop:end -->
+
 [Project overview](README.md) · [Part definitions](config/part_details/README.md) · [Hardware and asset provenance](source_file/README.md)
 
 The project models printable fastener adapters, cosmetic caps and hand drivers. Use the full taxonomy ID to follow a design from its editable definition to its generated CAD and print projects.
