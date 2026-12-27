@@ -1,44 +1,6 @@
 {
   "home": "README.md",
-  "id": "oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat",
-  "example": "a covered M6 nut",
-  "purpose": "Match a cosmetic adapter to the fastener and the mounting face, then fit the corresponding cap over it.",
-  "caption": "From left to right the same joint shows the empty hex seat, the OOMP M6 nut and the cap pressed over the adapter.",
-  "check": "The nut pocket is 5 mm deep. A 5.2 mm nut lifts the cap by 0.2 mm. Allow for that difference on the finished surface.",
-  "verify": "Check the head or nut profile, mounting face and cap fit. Keep the driven inserts and plain covers with their matching families.",
-  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
-  "source": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. See [the build entry point]({root}action_make_all.py) for downstream stages. The project publisher also updates related records.",
-  "photo": "",
-  "photo_path": null,
-  "links": [
-    [
-      "parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/",
-      "Example design"
-    ],
-    [
-      "parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/working.3mf",
-      "Print project"
-    ],
-    [
-      "parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.stl",
-      "Print layout"
-    ],
-    [
-      "output/basic_set_to_flat/assembly/assembly_instructions.html",
-      "Offline guide"
-    ],
-    [
-      "output/basic_set_to_flat/assembly/assembly_instructions.pdf",
-      "Assembly PDF"
-    ],
-    [
-      "navigation_oobb/",
-      "Browse sizes"
-    ]
-  ],
   "mode": "design",
-  "image": "showcase/in-use.jpg",
-  "scene": "showcase/workshop.blend",
   "render": [
     "blender",
     "-b",
@@ -51,7 +13,6 @@
     "-P",
     "showcase/studio.py"
   ],
-  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
   "extra": [],
   "exclude": []
 }
