@@ -9,6 +9,7 @@ taxonomy_8: 20_mm_depth
 taxonomy_9: socket_head
 oomp_id: oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head
 title: Hex cap
+print_adapter_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat
 oobb_details:
   drive: hex
   drive_label: Hex
@@ -34,7 +35,7 @@ oobb_details:
     role: cap
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: yellow
     name: Hex cap
 id: oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head

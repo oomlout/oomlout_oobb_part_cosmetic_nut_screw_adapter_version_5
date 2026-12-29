@@ -4,7 +4,7 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 26b61593a016b1b6f5ede8166ed5205486ad9bba1ddcaa7aeae1030d59e727ce
+  sha256: 5b83eb5d766ae109af014f1732329a8e967900d5a26990490875d42bbc9de66f
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -12,21 +12,25 @@ files:
     name: M6 hex nut adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - 4aa1a51b0b18e45f1a908c2ca6b45705ed277d82f19d26faf7200804ac81b195
+    - af9b4d9d42a1f3281cee6b822277e66cfd4dcfada3bd3307ae1f0d29d9ad8884
     objects:
     - name: M6 hex nut adapter - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M6 hex nut cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
 print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
   filaments:
-  - slot: 1
+  - slot: 3
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-    colour: '#000000'
+    colour: '#FEC600'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -42,13 +46,13 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 26b61593a016b1b6f5ede8166ed5205486ad9bba1ddcaa7aeae1030d59e727ce
+  sha256: 5b83eb5d766ae109af014f1732329a8e967900d5a26990490875d42bbc9de66f
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 188743
+    - 3
+    gcode_bytes: 331689
     warnings: ''

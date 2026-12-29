@@ -4,29 +4,33 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 0fefceea8f820d6f32c124c7aa7992b455c5a0ae9c7852c638f53fffd02772ed
+  sha256: 83cad7139d9ef4fa0a4215cf083b21e9e5f756395be35b58ecae82479ccecdc6
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6
     name: 5 mm Screw-Tite 2 cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - 9845c55a730e7605816f61ffa6611013ab0beb98832188c2127de317d9e95121
     - 72f71a093ad98adeed5fb16b72beaaea28c6cf2c0b9cdb9b280403bb4006370e
     objects:
+    - name: 5 mm Screw-Tite 2 adapter - To M6
+      filament: 3
     - name: 5 mm Screw-Tite 2 cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
 print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
   filaments:
-  - slot: 1
+  - slot: 3
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-    colour: '#000000'
+    colour: '#FEC600'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -42,13 +46,13 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 0fefceea8f820d6f32c124c7aa7992b455c5a0ae9c7852c638f53fffd02772ed
+  sha256: 83cad7139d9ef4fa0a4215cf083b21e9e5f756395be35b58ecae82479ccecdc6
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 137837
+    - 3
+    gcode_bytes: 195820
     warnings: ''

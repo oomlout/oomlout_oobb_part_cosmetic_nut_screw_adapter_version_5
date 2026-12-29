@@ -26,7 +26,7 @@ oobb_details:
     role: cap
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: yellow
     name: "M5 \xD7 10 mm countersunk fan screw cap - To flat"
 id: oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_flat

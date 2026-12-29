@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat",
+    "index": 1,
+    "role": "cap",
+    "name": "M7 Confirmat cap - To flat",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1np2cb_1",
+      "bip": "https://oom.lt/bip/clerk_wood_demand_hour_1",
+      "md5": "https://oom.lt/md5/2a7fa4_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat_1"
+    }
+  }
+]

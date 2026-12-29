@@ -343,7 +343,7 @@
     },
     {
       "id": "page-09",
-      "label": "Screw-Tite 2 wood screws",
+      "label": "Wood screws and Confirmat connectors",
       "number": 9,
       "image": "page-09",
       "kind": "details",
@@ -353,18 +353,27 @@
           "url": "https://www.screwfix.com/p/screw-tite-2-pz-double-countersunk-thread-cutting-screws-5mm-x-50mm-200-pack/984fy",
           "rect": [
             0.03444631500187055,
-            0.9059258976689091,
-            0.12471941638608303,
-            0.028558201058201057
+            0.9227248394678509,
+            0.16629255518144404,
+            0.023518518518518515
           ]
         },
         {
           "url": "https://www.screwfix.com/p/screw-tite-2-pz-double-countersunk-thread-cutting-screws-6mm-x-100mm-50-pack/101fy",
           "rect": [
-            0.5059390238238504,
-            0.9059258976689091,
-            0.12471941638608303,
-            0.028558201058201057
+            0.3527341703506966,
+            0.9227248394678509,
+            0.16629255518144404,
+            0.023518518518518515
+          ]
+        },
+        {
+          "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length",
+          "rect": [
+            0.671021953201722,
+            0.9227248394678509,
+            0.16629255518144404,
+            0.023518518518518515
           ]
         }
       ]

@@ -7,6 +7,7 @@ Template SHA-256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d
 from io import BytesIO
 from hashlib import sha256
 
+import json
 import yaml
 from pathlib import Path
 from math import ceil
@@ -58,7 +59,7 @@ def main(**kwargs):
     mounting = kwargs["mounting"]
     mini = kwargs.get("mini", False)
     records = select_records(records=records, mounting=mounting, mini=mini)
-    filament = kwargs.get("mini_filament", 3) if mini else 1
+    filament = kwargs.get("mini_filament") if mini else None
     file = "working_mini.3mf" if mini else "working.3mf"
     copies = kwargs.get("basic_set_copies", 5)
     gap = kwargs.get("mini_gap", 5) if mini else kwargs.get("basic_set_gap", 4)
@@ -79,6 +80,7 @@ def main(**kwargs):
 
     destination.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(template) as source, TemporaryDirectory(dir=destination.parent) as temporary:
+        colours = json.loads(source.read("Metadata/project_settings.config"))["filament_colour"]
         settings = ET.fromstring(source.read("Metadata/model_settings.config"))
         plate = settings.find("plate")
         plate.find("metadata[@key='plater_name']").set("value", plate_name)
@@ -100,6 +102,8 @@ def main(**kwargs):
 
         for row, record in enumerate(records):
             details = record["oobb_details"]
+            piece, = details["printed_pieces"]
+            slot = piece["slot"] if filament is None else filament
             size = details["size"].upper().replace("_", ".")
             fastener = details["fastener_type"].replace("screw_wood", "wood screw").replace("_", " ")
             name = f"{size} {fastener} {details['oobb_type']}"
@@ -121,7 +125,7 @@ def main(**kwargs):
                 object_name = f"{name} ({copy_index + 1} of {copies})"
                 objects.append({
                     "name": object_name,
-                    "filament": filament,
+                    "filament": slot,
                 })
                 add_printable_copy(
                     serial=row * copies + copy_index + 1,
@@ -132,11 +136,11 @@ def main(**kwargs):
                     settings=settings,
                     plate=plate,
                     transform=transform,
-                    filament=filament,
+                    filament=slot,
                 )
                 for triangle in top_faces:
                     points = [(round(3 * (x + vx)), round(3 * (256 - y - vy))) for vx, vy, _ in triangle]
-                    draw.polygon(points, fill="#FEC600" if mini else "#242424")
+                    draw.polygon(points, fill=colours[slot - 1][:7])
 
         archive = Path(temporary) / destination.name
         with ZipFile(archive, "w", ZIP_DEFLATED) as output:

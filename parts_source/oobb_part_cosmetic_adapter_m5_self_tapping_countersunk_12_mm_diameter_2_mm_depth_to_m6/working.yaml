@@ -30,7 +30,7 @@ oobb_details:
     role: adapter
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: black
     name: "M5 \xD7 10 mm countersunk fan screw adapter - To M6"
 id: oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_m6

@@ -20,15 +20,17 @@ import yaml
 from PIL import Image
 
 from working_printed_pieces import describe
+from working_3mf import print_groups
 
 from components.print_profiles.p1s_print_kit import validate_editable_copies
 from working_basic_set import select_records
-from working_oomp_populate import PROJECT_ID, PROJECT_TITLE
+from working_oomp_populate import PROJECT_ID, PROJECT_TITLE, get_usage
 
 
 def check_print_projects(**kwargs):
     root = kwargs["root"]
-    expected = kwargs["expected"]
+    groups = print_groups(records=kwargs["records"])
+    expected = set(groups)
     sliced = kwargs.get("require_slices", False)
     indexes = [root / "output/main/plates.yaml"]
     indexes.extend(root / "parts" / identity / "plates.yaml" for identity in expected)
@@ -45,15 +47,45 @@ def check_print_projects(**kwargs):
                 check = checks[file]
                 if check["sha256"] != digest or len(check["plates"]) != len(volume["plates"]):
                     raise ValueError(f"Stale slice checks in {path}")
-                for result in check["plates"]:
-                    if result["warnings"] or not result["gcode_bytes"] or result["objects"] != 1:
-                        raise ValueError(f"Unverified plate in {path}")
-            for plate in volume["plates"]:
+            with ZipFile(path.parent / file) as archive:
+                config = ET.fromstring(archive.read("Metadata/model_settings.config"))
+                profile = json.loads(archive.read("Metadata/project_settings.config"))
+            objects = {}
+            for obj in config.findall("object"):
+                objects[obj.get("id")] = {
+                    "name": obj.find("metadata[@key='name']").get("value"),
+                    "filament": int(obj.find("metadata[@key='extruder']").get("value")),
+                }
+            for index, (plate, saved) in enumerate(zip(volume["plates"], config.findall("plate"), strict=True)):
                 identity = plate["part_id"]
                 listed.append(identity)
-                mesh = root / "parts" / identity / "3dpr.stl"
-                if plate["source_sha256"] != [sha256(mesh.read_bytes()).hexdigest()] or plate["printed_pieces"] != 1:
+                group = groups[identity]
+                sources = []
+                assignments = []
+                for member in group:
+                    piece, = member["oobb_details"]["printed_pieces"]
+                    sources.append(f"parts/{member['oomp_id']}/3dpr.stl")
+                    assignments.append({
+                        "name": piece["name"],
+                        "filament": piece["slot"],
+                    })
+                slots = sorted({item["filament"] for item in assignments})
+                if len(group) == 2 and (slots != [3] or profile["filament_colour"][2] != "#FEC600"):
+                    raise ValueError(f"Expected yellow in slot 3 for {identity}")
+                actual = []
+                for instance in saved.findall("model_instance/metadata[@key='object_id']"):
+                    actual.append(objects[instance.get("value")])
+                if actual != assignments or plate["objects"] != assignments or plate["printed_pieces"] != len(group):
+                    raise ValueError(f"Wrong objects or filament in {path} for {identity}")
+                if plate["source_stls"] != sources or plate["source_sha256"] != [
+                    sha256((root / source).read_bytes()).hexdigest() for source in sources
+                ]:
                     raise ValueError(f"Stale print mesh in {path}")
+                if sliced or checks:
+                    result = check["plates"][index]
+                    if (result["warnings"] or not result["gcode_bytes"] or result["objects"] != len(group)
+                            or result["filament_slots"] != slots or result["plate"] != plate["plate"]):
+                        raise ValueError(f"Unverified plate in {path}")
         ids = expected if path == indexes[0] else {path.parent.name}
         if sorted(listed) != sorted(ids):
             raise ValueError(f"Inconsistent catalogue in {path}")
@@ -94,16 +126,51 @@ def check_book(**kwargs):
                 raise ValueError(f"Missing part link in {folder}, page {index + 1}")
 
 
+def check_confirmat(**kwargs):
+    """Measure the printed bore and cone, then check seating against the retained full model."""
+    root = kwargs["root"]
+    record = kwargs["record"]
+    mesh = kwargs["mesh"]
+    example = kwargs["example"]
+    d = record["oobb_details"]
+    spec = record["references"]
+    slope = np.tan(np.radians(spec["countersink_angle_deg"] / 2))
+    low = d["body_depth"] - d["seat_depth"]
+    high = d["body_depth"] - d["seat_mouth_depth"]
+    if d["sleeve_depth"] or not 0 < low < high < d["body_depth"]:
+        raise ValueError(f"Check Confirmat base and seat depths in {record['oomp_id']}")
+    for z in (low / 2, (low + high) / 2, d["body_depth"] - 0.05):
+        section = mesh.section([0, 0, 1], [0, 0, z])
+        target = d["bore_radius"] + slope * np.clip(z - low, 0, high - low)
+        if section is None or len(section.discrete) != 2:
+            raise ValueError(f"Missing Confirmat seat section at {z:g} mm")
+        bore = min(section.discrete, key=lambda loop: np.ptp(loop[:, 0]))
+        if not np.allclose(np.linalg.norm(bore[:, :2], axis=1), target, atol=0.005):
+            raise ValueError(f"Incorrect Confirmat bore or cone at {z:g} mm")
+    source = root / "source_file/oomp_hardware_screw_version_5/parts" / example["hardware"]
+    # The full GLB uses metres, with Y along the screw axis from the tip.
+    vertices = trimesh.load_scene(source / "three_d_model/model_full.glb").to_mesh().vertices * 1000
+    radii = np.linalg.norm(vertices[:, [0, 2]], axis=1)
+    z = vertices[:, 1] - example["screw_length"] + d["body_depth"] - example["head_recess"]
+    gap = d["bore_radius"] + slope * np.clip(z - low, 0, high - low) - radii
+    if abs(gap[z >= 0].min()) > 0.005 or z.max() >= d["body_depth"] or max(radii[z < 0]) >= d["bore_radius"]:
+        raise ValueError(f"Check Confirmat head contact, cap clearance and shank in {record['oomp_id']}")
+
+
 def main(**kwargs):
     root = Path(kwargs.get("root", Path(__file__).resolve().parent))
     records = kwargs["records"]
+    examples = get_usage(records=records)
+    if ("m7", "confirmat") in examples:
+        with Image.open(root / "output/confirmat_m7/contact_sheet.png") as sheet:
+            sheet.verify()
     navigation = root / "navigation_oobb"
     expected_leaves = set()
     expected = {record["oomp_id"] for record in records}
     for directory in ("config/part_details", "parts", "parts_source"):
         if {f.parent.name for f in (root / directory).glob("*/working.yaml")} != expected:
             raise ValueError(f"Stale or missing definitions in {directory}")
-    check_print_projects(root=root, expected=expected, require_slices=kwargs.get("require_slices", False))
+    check_print_projects(root=root, records=records, require_slices=kwargs.get("require_slices", False))
     for record in records:
         folder = root / "parts" / record["oomp_id"]
         d = record["oobb_details"]
@@ -114,6 +181,8 @@ def main(**kwargs):
         leaf = navigation.joinpath(*(record[f"taxonomy_{n}"] for n in range(1, 10)))
         expected_leaves.add(leaf)
         mesh = trimesh.load_mesh(folder / "3dpr.stl")
+        if d["oobb_type"] == "adapter" and d["fastener_type"] == "confirmat":
+            check_confirmat(root=root, record=record, mesh=mesh, example=examples[d["size"], "confirmat"])
         if d["oobb_type"] == "adapter" and d["fastener_type"] == "nut":
             scad = (folder / "3dpr.scad").read_text()
             if d.get("overhang") is not True or scad.count("cube(") != 2:
@@ -156,11 +225,19 @@ def main(**kwargs):
             or not np.allclose(mesh.extents, [width, across_y, d["depth"]], atol=0.0001)
         ):
             raise ValueError(f"Incorrect dimensions or disconnected mesh in {folder}")
-        if (leaf / "3dpr.stl").read_bytes() != (folder / "3dpr.stl").read_bytes() or (
-            leaf / "oomp_id.txt"
-        ).read_text().strip() != folder.name:
+        if (leaf / "oomp_id.txt").read_text().strip() != folder.name:
             raise ValueError(f"Navigation leaf does not match {folder}")
-    if {f.parent for f in navigation.rglob("3dpr.stl")} != expected_leaves:
+        mesh_file = folder / "3dpr.stl"
+        if (leaf / "3dpr.stl").is_file():
+            if (leaf / "3dpr.stl").read_bytes() != mesh_file.read_bytes():
+                raise ValueError(f"Navigation mesh does not match {folder}")
+        else:
+            target = Path(os.path.relpath(mesh_file, leaf)).as_posix()
+            if f"]({target})" not in (leaf / "README.md").read_text(encoding="utf-8"):
+                raise ValueError(f"Missing canonical STL link in {leaf}")
+    if {f.parent for f in navigation.rglob("oomp_id.txt")} != expected_leaves or any(
+        path.parent not in expected_leaves for path in navigation.rglob("3dpr.stl")
+    ):
         raise ValueError("Unexpected printable leaf outside the current taxonomy")
     with ZipFile(root / "source_file/default.3mf") as template:
         settings = template.read("Metadata/project_settings.config")
@@ -181,7 +258,7 @@ def main(**kwargs):
             result, = check["plates"]
             if (check["sha256"] != digest or result["warnings"] or not result["gcode_bytes"]
                     or result["objects"] != plate["printed_pieces"]
-                    or result["filament_slots"] != ([3] if mini else [1])):
+                    or result["filament_slots"] != [3]):
                 raise ValueError(f"Stale kit slice report for {kit / file}")
         with ZipFile(kit / file) as archive:
             if archive.testzip() or archive.read("Metadata/project_settings.config") != settings:
@@ -198,6 +275,11 @@ def main(**kwargs):
                 count=len(selected) * copies,
                 filament_count=len(json.loads(settings)["filament_colour"]),
             )
+            if (json.loads(settings)["filament_colour"][2] != "#FEC600"
+                    or any(obj["filament"] != 3 for obj in plate["objects"])
+                    or any(obj.find("metadata[@key='extruder']").get("value") != "3"
+                           for obj in config.findall("object"))):
+                raise ValueError(f"Expected yellow slot 3 throughout {kit / file}")
             if len(config.findall("plate")) != 1:
                 raise ValueError(f"Incorrect plate count in {kit}")
             radii = {}
@@ -228,6 +310,8 @@ def main(**kwargs):
                 abs(page.rect.width - 841.89) > 1 or abs(page.rect.height - 595.28) > 1 for page in doc
             ):
                 raise ValueError(f"Invalid landscape A4 book in {kit}")
+            if ("m7", "confirmat") in examples and "M7 Confirmat" not in doc[8].get_text():
+                raise ValueError(f"Missing Confirmat reference in {kit}")
             if PROJECT_ID not in doc[0].get_text() or "Parts" not in doc[2].get_text() or "Capture an M6 bolt head" not in doc[6].get_text():
                 raise ValueError(f"Incorrect cover or missing bolt-head guide in {kit}")
     driven = root / "output/driven_caps/assembly"
@@ -252,8 +336,11 @@ def main(**kwargs):
             top = (directory / "README.md").read_text(encoding="utf-8").split("![", 1)[0]
             for name in ("assembly_instructions.html", "assembly_instructions.pdf", "parts.csv"):
                 path = project / "assembly" / name
-                if (f"({path.relative_to(root).as_posix()})" not in landing or
-                        f"({Path(os.path.relpath(path, directory)).as_posix()})" not in top):
+                target = path.relative_to(root).as_posix()
+                hosted = f"(https://oomlout.github.io/{PROJECT_ID}/{target})"
+                if (not path.is_file() or
+                        (f"({target})" not in landing and hosted not in landing) or
+                        (f"({Path(os.path.relpath(path, directory)).as_posix()})" not in top and hosted not in top)):
                     raise ValueError(f"Missing guide link to {path} from {directory}")
     for page in (*root.rglob("README.md"), *root.rglob("README_AI.md")):
         text = page.read_text(encoding="utf-8")

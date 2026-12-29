@@ -25,7 +25,7 @@ oobb_details:
     role: cap
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: yellow
     name: M3 hex nut cap - To flat
 id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat

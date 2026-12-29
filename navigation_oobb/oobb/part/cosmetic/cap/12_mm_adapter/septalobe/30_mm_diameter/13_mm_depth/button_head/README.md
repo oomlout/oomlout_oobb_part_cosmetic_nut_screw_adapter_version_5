@@ -22,7 +22,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Septalobe cap | 1 | Print one copy in the production orientation. |
+| 1 | Septalobe cap | 2 | Includes the M3 countersunk screw adapter - To flat. Both pieces use yellow PLA (slot 3). |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head/plates.yaml)
 

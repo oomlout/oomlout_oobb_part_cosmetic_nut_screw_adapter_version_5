@@ -15,7 +15,7 @@
 
 Outside diameter **12 mm** · overall height **4.5 mm**.
 
-[Print this adapter](3dpr.stl) · [Matching cap](../oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/) · [70-piece print set](../../output/basic_set_to_flat/working.3mf)
+[Print this adapter](3dpr.stl) · [Matching cap](../oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/) · [80-piece print set](../../output/basic_set_to_flat/working.3mf)
 
 ## Parts
 
@@ -31,7 +31,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | M3 hex nut adapter - To flat | 1 | Print one copy in the production orientation. |
+| 1 | M3 hex nut adapter - To flat | 2 | One adapter and one cap, both in yellow PLA (slot 3). |
 
 [Plate details (YAML)](plates.yaml)
 

@@ -22,7 +22,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Hex cap | 1 | Print one copy in the production orientation. |
+| 1 | Hex cap | 2 | Includes the M3 countersunk screw adapter - To flat. Both pieces use yellow PLA (slot 3). |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/plates.yaml)
 

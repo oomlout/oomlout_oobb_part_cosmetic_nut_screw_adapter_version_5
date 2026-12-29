@@ -6,7 +6,7 @@
 
 Outside diameter **14 mm** · overall height **3 mm**.
 
-[Print this cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_m6/3dpr.stl) · [Matching adapter](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_flat/) · [70-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
+[Print this cap](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_flat/3dpr.stl) · [Matching adapter](../../../../../../../../../../parts/oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_flat/) · [80-piece print set](../../../../../../../../../../output/basic_set_to_flat/working.3mf)
 
 ## Parts
 
@@ -22,7 +22,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | M5 × 10 mm countersunk fan screw cap - To flat | 1 | Print one copy in the production orientation. |
+| 1 | M5 × 10 mm countersunk fan screw cap - To flat | 2 | One adapter and one cap, both in yellow PLA (slot 3). |
 
 [Plate details (YAML)](../../../../../../../../../../parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_flat/plates.yaml)
 

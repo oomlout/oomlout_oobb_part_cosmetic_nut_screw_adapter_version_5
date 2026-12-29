@@ -75,7 +75,7 @@ Make-all renders the installation sequence from the production meshes with `work
 1. Edit `config/part_details/<oomp-id>/working.yaml`. Keep the taxonomy and IDs of existing parts stable. Record the source, uncertainty and units when changing a dimension.
 2. Run `python working_oomp_populate.py` to refresh the YAML records under `parts_source/` and `parts/`. Use the top-level dimension fields for CAD inputs. Explicit `oobb_details` values override matching fields.
 3. Install Python dependencies with `python -m pip install -r requirements.txt`. Put OpenSCAD and Blender on PATH. Run `python action_make_all.py` to regenerate CAD, renders, guides, 3MFs and navigation. `make_all.bat` starts the same build on Windows.
-4. Run `python working_3mf.py --slice` after the build to slice the catalogue, individual projects, both 70-piece basic sets and the 40-piece To M6 mini set in Bambu Studio. Check the hashes and warnings in the adjacent `plates.yaml` files.
+4. Run `python working_3mf.py --slice` after the build to slice the catalogue, individual projects, both 80-piece basic sets and the 40-piece To M6 mini set in Bambu Studio. Check the hashes and warnings in the adjacent `plates.yaml` files.
 5. Run `python working_validate.py` to verify the published geometry, individual pieces, archive hashes, Bambu slice reports and illustrated guides.
 6. Use `python action_generate_readmes.py` to refresh documentation for an existing build. Put handwritten notes outside the generated README markers.
 

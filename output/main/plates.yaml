@@ -1,10 +1,10 @@
 project: OOBB cosmetic nut and screw adapters
 source_paths_relative_to: repository root
 max_plates_per_file: 9
-total_plates: 35
+total_plates: 39
 files:
 - file: working.3mf
-  sha256: e2a55b3e28b81dc8725d9fec272b2df0dc3f66f37ad6ee0c0fd3f4edf5d48b99
+  sha256: 7367863ad6c0968bc842eb730375608220021ff3096637caf77d047a7fa0e5c8
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -12,253 +12,332 @@ files:
     name: 3.5 mm wood screw adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 958a0dca9ac0c60ff5c1a0d47a904a7a0bc2a74353452bdb91ad4a47d864869b
+    - 002bf0253b736c60e049ef5ff2725d7756832fc8b43c9f2fc978d228562be089
     objects:
     - name: 3.5 mm wood screw adapter - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: 3.5 mm wood screw cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 2
     catalogue_plate: 2
     part_id: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6
     name: 3.5 mm wood screw adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - ec8d2c318c6a79c0ce12e3e6ba37105e0efff615075ee35cd8ac8a88afb84126
+    - 002bf0253b736c60e049ef5ff2725d7756832fc8b43c9f2fc978d228562be089
     objects:
     - name: 3.5 mm wood screw adapter - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: 3.5 mm wood screw cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 3
     catalogue_plate: 3
     part_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat
     name: M3 countersunk screw adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 7332a8ab9c85116059ee63d58b6d392de444e8d2a9bd5c91b46f25d93a55984e
+    - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
     objects:
     - name: M3 countersunk screw adapter - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M3 countersunk screw cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 4
     catalogue_plate: 4
     part_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6
     name: M3 countersunk screw adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - 47c49ad20c9d99dfbbed05adbd6dc980f9c566eff43f09d43788dc70162b2b44
+    - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
     objects:
     - name: M3 countersunk screw adapter - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M3 countersunk screw cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 5
     catalogue_plate: 5
     part_id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat
     name: M3 hex nut adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 8f7d7d6370b30067d5df67cef68c177229e574e76cce6108d8c126490c323dbf
+    - e8daed6bb08c749046b48e4dd9d82d9f4d89d238786e1ff17c58bdcfe0aff492
     objects:
     - name: M3 hex nut adapter - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M3 hex nut cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 6
     catalogue_plate: 6
     part_id: oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6
     name: M3 hex nut adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - 09486be7464ea15fd37cf20c99d41d818bab7200c7ad52d75c4dfe9dd7c2e405
+    - e8daed6bb08c749046b48e4dd9d82d9f4d89d238786e1ff17c58bdcfe0aff492
     objects:
     - name: M3 hex nut adapter - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M3 hex nut cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 7
     catalogue_plate: 7
     part_id: oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat
     name: M6 hex nut adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 4aa1a51b0b18e45f1a908c2ca6b45705ed277d82f19d26faf7200804ac81b195
+    - af9b4d9d42a1f3281cee6b822277e66cfd4dcfada3bd3307ae1f0d29d9ad8884
     objects:
     - name: M6 hex nut adapter - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M6 hex nut cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 8
     catalogue_plate: 8
     part_id: oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_m6
     name: M6 hex nut adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - 4aa1a51b0b18e45f1a908c2ca6b45705ed277d82f19d26faf7200804ac81b195
+    - af9b4d9d42a1f3281cee6b822277e66cfd4dcfada3bd3307ae1f0d29d9ad8884
     objects:
     - name: M6 hex nut adapter - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M6 hex nut cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 9
     catalogue_plate: 9
     part_id: oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head
     name: Hex cap
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_12_mm_adapter_hex_30_mm_diameter_20_mm_depth_socket_head/3dpr.stl
     source_sha256:
+    - 7332a8ab9c85116059ee63d58b6d392de444e8d2a9bd5c91b46f25d93a55984e
     - 614216e00be0584b04b6e737ce4d2e7735d9bfde7139efa3ab9a3b9685a96472
     objects:
+    - name: M3 countersunk screw adapter - To flat
+      filament: 3
     - name: Hex cap
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: Includes the M3 countersunk screw adapter - To flat. Both pieces use yellow
+      PLA (slot 3).
 - file: working_2.3mf
-  sha256: c23bd3af1bb4a51a12291cb9e8dd82317b3c834bf49d1c82714628be6662dcdc
+  sha256: bbb354b768ccac86ffba5ccfccedcb3b235c0d968ddb71f6a4e460f10ce87581
   plates:
   - plate: 1
     catalogue_plate: 10
     part_id: oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head
     name: Phillips cap
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head/3dpr.stl
     source_sha256:
+    - 7332a8ab9c85116059ee63d58b6d392de444e8d2a9bd5c91b46f25d93a55984e
     - 9f667a81594c610d34c8c72cec768b3d36304bd7659c41f3e1b2dacc1225db57
     objects:
+    - name: M3 countersunk screw adapter - To flat
+      filament: 3
     - name: Phillips cap
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: Includes the M3 countersunk screw adapter - To flat. Both pieces use yellow
+      PLA (slot 3).
   - plate: 2
     catalogue_plate: 11
     part_id: oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head
     name: Septalobe cap
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_12_mm_adapter_septalobe_30_mm_diameter_13_mm_depth_button_head/3dpr.stl
     source_sha256:
+    - 7332a8ab9c85116059ee63d58b6d392de444e8d2a9bd5c91b46f25d93a55984e
     - ab55ffa0c7a79f22ccd7ef8991223c44190460c13a00980ae98de406b4d1a592
     objects:
+    - name: M3 countersunk screw adapter - To flat
+      filament: 3
     - name: Septalobe cap
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: Includes the M3 countersunk screw adapter - To flat. Both pieces use yellow
+      PLA (slot 3).
   - plate: 3
     catalogue_plate: 12
     part_id: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat
     name: 3.5 mm wood screw cap - To flat
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_4_2_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_flat/3dpr.stl
     source_sha256:
+    - 958a0dca9ac0c60ff5c1a0d47a904a7a0bc2a74353452bdb91ad4a47d864869b
     - 002bf0253b736c60e049ef5ff2725d7756832fc8b43c9f2fc978d228562be089
     objects:
+    - name: 3.5 mm wood screw adapter - To flat
+      filament: 3
     - name: 3.5 mm wood screw cap - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 4
     catalogue_plate: 13
     part_id: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6
     name: 3.5 mm wood screw cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - ec8d2c318c6a79c0ce12e3e6ba37105e0efff615075ee35cd8ac8a88afb84126
     - 002bf0253b736c60e049ef5ff2725d7756832fc8b43c9f2fc978d228562be089
     objects:
+    - name: 3.5 mm wood screw adapter - To M6
+      filament: 3
     - name: 3.5 mm wood screw cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 5
     catalogue_plate: 14
     part_id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat
     name: M3 countersunk screw cap - To flat
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_flat/3dpr.stl
     source_sha256:
+    - 7332a8ab9c85116059ee63d58b6d392de444e8d2a9bd5c91b46f25d93a55984e
     - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
     objects:
+    - name: M3 countersunk screw adapter - To flat
+      filament: 3
     - name: M3 countersunk screw cap - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 6
     catalogue_plate: 15
     part_id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6
     name: M3 countersunk screw cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - 47c49ad20c9d99dfbbed05adbd6dc980f9c566eff43f09d43788dc70162b2b44
     - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
     objects:
+    - name: M3 countersunk screw adapter - To M6
+      filament: 3
     - name: M3 countersunk screw cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 7
     catalogue_plate: 16
     part_id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat
     name: M3 hex nut cap - To flat
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_4_5_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_flat/3dpr.stl
     source_sha256:
+    - 8f7d7d6370b30067d5df67cef68c177229e574e76cce6108d8c126490c323dbf
     - e8daed6bb08c749046b48e4dd9d82d9f4d89d238786e1ff17c58bdcfe0aff492
     objects:
+    - name: M3 hex nut adapter - To flat
+      filament: 3
     - name: M3 hex nut cap - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 8
     catalogue_plate: 17
     part_id: oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_m6
     name: M3 hex nut cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_nut_12_mm_diameter_6_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m3_nut_14_mm_diameter_5_5_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - 09486be7464ea15fd37cf20c99d41d818bab7200c7ad52d75c4dfe9dd7c2e405
     - e8daed6bb08c749046b48e4dd9d82d9f4d89d238786e1ff17c58bdcfe0aff492
     objects:
+    - name: M3 hex nut adapter - To M6
+      filament: 3
     - name: M3 hex nut cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 9
     catalogue_plate: 18
     part_id: oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat
     name: M6 hex nut cap - To flat
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_flat/3dpr.stl
     source_sha256:
+    - 4aa1a51b0b18e45f1a908c2ca6b45705ed277d82f19d26faf7200804ac81b195
     - af9b4d9d42a1f3281cee6b822277e66cfd4dcfada3bd3307ae1f0d29d9ad8884
     objects:
+    - name: M6 hex nut adapter - To flat
+      filament: 3
     - name: M6 hex nut cap - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
 - file: working_3.3mf
-  sha256: 85393bb4c6092bf682ca79020d65a18183f1811216d92662c9c2c82692326dc6
+  sha256: f3048e63046cc9a0258f3908fb458d0064580931b9a785ced326c0ee788afdf5
   plates:
   - plate: 1
     catalogue_plate: 19
     part_id: oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_m6
     name: M6 hex nut cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m6_nut_12_mm_diameter_7_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m6_nut_14_mm_diameter_8_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - 4aa1a51b0b18e45f1a908c2ca6b45705ed277d82f19d26faf7200804ac81b195
     - af9b4d9d42a1f3281cee6b822277e66cfd4dcfada3bd3307ae1f0d29d9ad8884
     objects:
+    - name: M6 hex nut adapter - To M6
+      filament: 3
     - name: M6 hex nut cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 2
     catalogue_plate: 20
     part_id: oobb_part_cosmetic_driver_insert_m10_m6_bolt_19_6299_mm_diameter_12_mm_depth_hex_socket
@@ -317,54 +396,70 @@ files:
     name: M5 × 10 mm countersunk fan screw adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - a4ed67724c9e89a256e646d4f2ca3871571e979f0578e1a4f9251cbd465caad4
+    - f309c21ed390ea6dfbf5a0137e284f9f1fdfbfbdf7f7ac3fdfa494f0c8b9fbcf
     objects:
     - name: M5 × 10 mm countersunk fan screw adapter - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M5 × 10 mm countersunk fan screw cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 7
     catalogue_plate: 25
     part_id: oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_m6
     name: M5 × 10 mm countersunk fan screw adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - a4ed67724c9e89a256e646d4f2ca3871571e979f0578e1a4f9251cbd465caad4
+    - f309c21ed390ea6dfbf5a0137e284f9f1fdfbfbdf7f7ac3fdfa494f0c8b9fbcf
     objects:
     - name: M5 × 10 mm countersunk fan screw adapter - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: M5 × 10 mm countersunk fan screw cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 8
     catalogue_plate: 26
     part_id: oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_flat
     name: M5 × 10 mm countersunk fan screw cap - To flat
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_flat/3dpr.stl
     source_sha256:
+    - a4ed67724c9e89a256e646d4f2ca3871571e979f0578e1a4f9251cbd465caad4
     - f309c21ed390ea6dfbf5a0137e284f9f1fdfbfbdf7f7ac3fdfa494f0c8b9fbcf
     objects:
+    - name: M5 × 10 mm countersunk fan screw adapter - To flat
+      filament: 3
     - name: M5 × 10 mm countersunk fan screw cap - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 9
     catalogue_plate: 27
     part_id: oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_m6
     name: M5 × 10 mm countersunk fan screw cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - a4ed67724c9e89a256e646d4f2ca3871571e979f0578e1a4f9251cbd465caad4
     - f309c21ed390ea6dfbf5a0137e284f9f1fdfbfbdf7f7ac3fdfa494f0c8b9fbcf
     objects:
+    - name: M5 × 10 mm countersunk fan screw adapter - To M6
+      filament: 3
     - name: M5 × 10 mm countersunk fan screw cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
 - file: working_4.3mf
-  sha256: a7e51d3e24b090df579e835e6f55b1b59bdcba6a690325381d50e2e81cb54d1d
+  sha256: f316fbfc8cc8b78be68da4b284bba8125547acf8b24f22ac82e91070ffb85b4c
   plates:
   - plate: 1
     catalogue_plate: 28
@@ -372,104 +467,207 @@ files:
     name: 5 mm Screw-Tite 2 adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 9845c55a730e7605816f61ffa6611013ab0beb98832188c2127de317d9e95121
+    - 72f71a093ad98adeed5fb16b72beaaea28c6cf2c0b9cdb9b280403bb4006370e
     objects:
     - name: 5 mm Screw-Tite 2 adapter - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: 5 mm Screw-Tite 2 cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 2
     catalogue_plate: 29
     part_id: oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6
     name: 5 mm Screw-Tite 2 adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - 9845c55a730e7605816f61ffa6611013ab0beb98832188c2127de317d9e95121
+    - 72f71a093ad98adeed5fb16b72beaaea28c6cf2c0b9cdb9b280403bb4006370e
     objects:
     - name: 5 mm Screw-Tite 2 adapter - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: 5 mm Screw-Tite 2 cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 3
     catalogue_plate: 30
     part_id: oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_flat
     name: 6 mm Screw-Tite 2 adapter - To flat
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_flat/3dpr.stl
     source_sha256:
     - 899b4a8bb9bdbaa905554ac547e5a2632a33ba4454c7ff213d7630933c6acd1e
+    - e7e801593545b8f99fbe33a8f12c70fe1e66d4868f723cbc2774927978d3de06
     objects:
     - name: 6 mm Screw-Tite 2 adapter - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: 6 mm Screw-Tite 2 cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 4
     catalogue_plate: 31
     part_id: oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_m6
     name: 6 mm Screw-Tite 2 adapter - To M6
     source_stls:
     - parts/oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - 899b4a8bb9bdbaa905554ac547e5a2632a33ba4454c7ff213d7630933c6acd1e
+    - e7e801593545b8f99fbe33a8f12c70fe1e66d4868f723cbc2774927978d3de06
     objects:
     - name: 6 mm Screw-Tite 2 adapter - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    - name: 6 mm Screw-Tite 2 cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 5
     catalogue_plate: 32
     part_id: oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_flat
     name: 5 mm Screw-Tite 2 cap - To flat
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_flat/3dpr.stl
     source_sha256:
+    - 9845c55a730e7605816f61ffa6611013ab0beb98832188c2127de317d9e95121
     - 72f71a093ad98adeed5fb16b72beaaea28c6cf2c0b9cdb9b280403bb4006370e
     objects:
+    - name: 5 mm Screw-Tite 2 adapter - To flat
+      filament: 3
     - name: 5 mm Screw-Tite 2 cap - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 6
     catalogue_plate: 33
     part_id: oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6
     name: 5 mm Screw-Tite 2 cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - 9845c55a730e7605816f61ffa6611013ab0beb98832188c2127de317d9e95121
     - 72f71a093ad98adeed5fb16b72beaaea28c6cf2c0b9cdb9b280403bb4006370e
     objects:
+    - name: 5 mm Screw-Tite 2 adapter - To M6
+      filament: 3
     - name: 5 mm Screw-Tite 2 cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 7
     catalogue_plate: 34
     part_id: oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_flat
     name: 6 mm Screw-Tite 2 cap - To flat
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_flat/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_flat/3dpr.stl
     source_sha256:
+    - 899b4a8bb9bdbaa905554ac547e5a2632a33ba4454c7ff213d7630933c6acd1e
     - e7e801593545b8f99fbe33a8f12c70fe1e66d4868f723cbc2774927978d3de06
     objects:
+    - name: 6 mm Screw-Tite 2 adapter - To flat
+      filament: 3
     - name: 6 mm Screw-Tite 2 cap - To flat
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
   - plate: 8
     catalogue_plate: 35
     part_id: oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_m6
     name: 6 mm Screw-Tite 2 cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - 899b4a8bb9bdbaa905554ac547e5a2632a33ba4454c7ff213d7630933c6acd1e
     - e7e801593545b8f99fbe33a8f12c70fe1e66d4868f723cbc2774927978d3de06
     objects:
+    - name: 6 mm Screw-Tite 2 adapter - To M6
+      filament: 3
     - name: 6 mm Screw-Tite 2 cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+    name: M7 Confirmat adapter - To flat
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    - 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    objects:
+    - name: M7 Confirmat adapter - To flat
+      filament: 3
+    - name: M7 Confirmat cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
+- file: working_5.3mf
+  sha256: 6df692a953ccce25995edeb9f04d3034466f84bc46cad17a5b906b75d3631653
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_m6
+    name: M7 Confirmat adapter - To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    - 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    objects:
+    - name: M7 Confirmat adapter - To M6
+      filament: 3
+    - name: M7 Confirmat cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat
+    name: M7 Confirmat cap - To flat
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat/3dpr.stl
+    source_sha256:
+    - 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    - 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    objects:
+    - name: M7 Confirmat adapter - To flat
+      filament: 3
+    - name: M7 Confirmat cap - To flat
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_m6
+    name: M7 Confirmat cap - To M6
+    source_stls:
+    - parts/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_m6/3dpr.stl
+    source_sha256:
+    - 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    - 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    objects:
+    - name: M7 Confirmat adapter - To M6
+      filament: 3
+    - name: M7 Confirmat cap - To M6
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
 makerworld:
   design_type: Original
   model_name: OOBB cosmetic nut and screw adapters
@@ -480,6 +678,10 @@ makerworld:
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
     colour: '#000000'
+  - slot: 3
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#FEC600'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -504,8 +706,12 @@ makerworld:
     description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
       infill.
   - file: working_4.3mf
-    name: OOBB cosmetic nut and screw adapters · 28–35
-    description: Catalogue plates 28–35. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+    name: OOBB cosmetic nut and screw adapters · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB cosmetic nut and screw adapters · 37–39
+    description: Catalogue plates 37–39. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
       infill.
 format: oobb-print-projects-v1
 scope: catalogue
@@ -513,149 +719,149 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: e2a55b3e28b81dc8725d9fec272b2df0dc3f66f37ad6ee0c0fd3f4edf5d48b99
+  sha256: 7367863ad6c0968bc842eb730375608220021ff3096637caf77d047a7fa0e5c8
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 116369
+    - 3
+    gcode_bytes: 207383
     warnings: ''
   - plate: 2
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 135443
+    - 3
+    gcode_bytes: 226998
     warnings: ''
   - plate: 3
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 78776
+    - 3
+    gcode_bytes: 127774
     warnings: ''
   - plate: 4
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 113099
+    - 3
+    gcode_bytes: 162262
     warnings: ''
   - plate: 5
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 137504
+    - 3
+    gcode_bytes: 231187
     warnings: ''
   - plate: 6
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 155153
+    - 3
+    gcode_bytes: 248037
     warnings: ''
   - plate: 7
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 188742
+    - 3
+    gcode_bytes: 332071
     warnings: ''
   - plate: 8
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 188742
+    - 3
+    gcode_bytes: 332070
     warnings: ''
   - plate: 9
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 2374067
+    - 3
+    gcode_bytes: 2421609
     warnings: ''
 - file: working_2.3mf
-  sha256: c23bd3af1bb4a51a12291cb9e8dd82317b3c834bf49d1c82714628be6662dcdc
+  sha256: bbb354b768ccac86ffba5ccfccedcb3b235c0d968ddb71f6a4e460f10ce87581
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 349545
+    - 3
+    gcode_bytes: 389404
     warnings: ''
   - plate: 2
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 351868
+    - 3
+    gcode_bytes: 391737
     warnings: ''
   - plate: 3
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 141200
+    - 3
+    gcode_bytes: 207384
     warnings: ''
   - plate: 4
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 141198
+    - 3
+    gcode_bytes: 227001
     warnings: ''
   - plate: 5
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 97747
+    - 3
+    gcode_bytes: 127853
     warnings: ''
   - plate: 6
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 97747
+    - 3
+    gcode_bytes: 162467
     warnings: ''
   - plate: 7
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 143340
+    - 3
+    gcode_bytes: 231300
     warnings: ''
   - plate: 8
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 143340
+    - 3
+    gcode_bytes: 248037
     warnings: ''
   - plate: 9
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 194073
+    - 3
+    gcode_bytes: 332071
     warnings: ''
 - file: working_3.3mf
-  sha256: 85393bb4c6092bf682ca79020d65a18183f1811216d92662c9c2c82692326dc6
+  sha256: f3048e63046cc9a0258f3908fb458d0064580931b9a785ced326c0ee788afdf5
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 194070
+    - 3
+    gcode_bytes: 331689
     warnings: ''
   - plate: 2
     objects: 1
@@ -686,90 +892,122 @@ slice_validation:
     gcode_bytes: 955638
     warnings: ''
   - plate: 6
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 82235
+    - 3
+    gcode_bytes: 128098
     warnings: ''
   - plate: 7
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 82235
+    - 3
+    gcode_bytes: 128177
     warnings: ''
   - plate: 8
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 94906
+    - 3
+    gcode_bytes: 128229
     warnings: ''
   - plate: 9
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 94906
+    - 3
+    gcode_bytes: 128228
     warnings: ''
 - file: working_4.3mf
-  sha256: a7e51d3e24b090df579e835e6f55b1b59bdcba6a690325381d50e2e81cb54d1d
+  sha256: f316fbfc8cc8b78be68da4b284bba8125547acf8b24f22ac82e91070ffb85b4c
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 108139
+    - 3
+    gcode_bytes: 195820
     warnings: ''
   - plate: 2
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 108139
+    - 3
+    gcode_bytes: 195821
     warnings: ''
   - plate: 3
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 119885
+    - 3
+    gcode_bytes: 223540
     warnings: ''
   - plate: 4
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 119888
+    - 3
+    gcode_bytes: 223544
     warnings: ''
   - plate: 5
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 137837
+    - 3
+    gcode_bytes: 195949
     warnings: ''
   - plate: 6
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 137837
+    - 3
+    gcode_bytes: 196051
     warnings: ''
   - plate: 7
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 154196
+    - 3
+    gcode_bytes: 223814
     warnings: ''
   - plate: 8
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 154196
+    - 3
+    gcode_bytes: 223812
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 3
+    gcode_bytes: 140815
+    warnings: ''
+- file: working_5.3mf
+  sha256: 6df692a953ccce25995edeb9f04d3034466f84bc46cad17a5b906b75d3631653
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 3
+    gcode_bytes: 140647
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 3
+    gcode_bytes: 140648
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 3
+    gcode_bytes: 140654
     warnings: ''

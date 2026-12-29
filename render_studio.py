@@ -97,8 +97,25 @@ def place(identity, finish, x=0, z=0, flip=False, turn=0):
     objects.append(obj)
 
 
-def render(path, eye=(0.52, -1.15, 0.82), wide=False, portrait=False):
-    if job.get("driven_only") and path.parent != root / "output/driven_caps/assembly":
+def clearance_plate(**kwargs):
+    """Drill the centre hole in a copy of the actual 3 × 3 plate."""
+    radius = kwargs.get("radius", 3.7)
+    place("plate", plate_material, z=-3, turn=math.pi / 2)
+    plate = objects[-1]
+    plate.data = plate.data.copy()
+    bpy.ops.mesh.primitive_cylinder_add(vertices=100, radius=radius, depth=6, location=(0, 0, -1.5))
+    tool = bpy.context.object
+    cut = plate.modifiers.new(name="Confirmat clearance", type="BOOLEAN")
+    cut.operation = "DIFFERENCE"
+    cut.object = tool
+    bpy.context.view_layer.objects.active = plate
+    bpy.ops.object.modifier_apply(modifier=cut.name)
+    bpy.data.objects.remove(tool, do_unlink=True)
+
+
+def render(path, eye=(0.52, -1.15, 0.82), wide=False, portrait=False, detail_width=None):
+    if ((job.get("driven_only") and path.parent != root / "output/driven_caps/assembly")
+            or (job.get("targets") and str(path) not in job["targets"])):
         for obj in objects:
             bpy.data.objects.remove(obj, do_unlink=True)
         objects.clear()
@@ -115,6 +132,9 @@ def render(path, eye=(0.52, -1.15, 0.82), wide=False, portrait=False):
     camera.location = rotation @ ((lo + hi) / 2) + Vector(eye).normalized() * 180
     # Blender fits the longer sensor axis. Account for that axis in portrait views.
     camera.data.ortho_scale = max(hi.x - lo.x, (hi.y - lo.y) * ratio) / min(1, ratio) * 1.10
+    if detail_width:
+        camera.location = Vector((0, 0, 1.5)) + Vector(eye).normalized() * 180
+        camera.data.ortho_scale = detail_width
     scene.render.resolution_x = 1080 if wide else 880
     scene.render.resolution_y = round(scene.render.resolution_x / ratio)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -145,7 +165,7 @@ def joint(part, cap, x=0, stage=5, spread=False):
     h = d["body_depth"]
     example = part["example"]
     nut = d["fastener_type"] == "nut"
-    is_wood = d["fastener_type"] == "screw_wood"
+    is_wood = d["fastener_type"] in ("screw_wood", "confirmat")
     if stage >= 2:
         adapter(part, x, 16 if spread else (9 if stage == 2 else 0))
     if stage >= 3:
@@ -156,6 +176,8 @@ def joint(part, cap, x=0, stage=5, spread=False):
             screw_length = example.get("screw_length", 16 if is_wood else 10)
             recess = example.get("head_recess", 2.17 if is_wood else 0.84)
             finish = black_oxide if example.get("finish") == "black_oxide" else (gold if is_wood else silver)
+            if example.get("finish") == "zinc":
+                finish = silver
             spread_lift = screw_length + 29 if screw_length > 16 else 39
             lift = spread_lift if spread else 0
             place(example["hardware"], finish, x, h - recess - screw_length + lift)
@@ -167,6 +189,9 @@ def joint(part, cap, x=0, stage=5, spread=False):
         bpy.ops.mesh.primitive_cube_add(size=1, location=(x, 0, -24 if spread else -11))
         block = bpy.context.object
         block.dimensions = (33, 24, 16)
+        if d["fastener_type"] == "confirmat" and not spread:
+            block.dimensions = (55, 55, 52)
+            block.location.z = -29
         block.data.materials.append(wood)
         objects.append(block)
     if stage >= 4:
@@ -193,7 +218,15 @@ for part in job["parts"]:
         continue
     cap = next(p for p in job["parts"] if p["details"]["oobb_type"] == "cap" and
                all(p["details"][k] == d[k] for k in ("size", "mounting", "fastener_type")))
-    place("plate", plate_material, z=-3, turn=math.pi / 2)
+    if d["fastener_type"] == "confirmat":
+        if d["mounting"] == "to_flat":
+            for stage, label in ((3, "seated"), (5, "capped")):
+                clearance_plate(radius=d["bore_radius"])
+                joint(part, cap, stage=stage)
+                render(folder / f"{label}.png", eye=(0.4, -1, 1.12), wide=True, detail_width=32)
+        clearance_plate(radius=d["bore_radius"])
+    else:
+        place("plate", plate_material, z=-3, turn=math.pi / 2)
     joint(part, cap, spread=True)
     render(folder / "installation.png", eye=(0.26, -1.4, 0.43), portrait=True)
     if d["size"] == "m6" and d["fastener_type"] == "nut":
@@ -231,7 +264,7 @@ for part in job["parts"]:
 
 for identity in meshes:
     if identity.startswith("hardware_") or identity == "plate":
-        finish = plate_material if identity == "plate" else (gold if "_wood_" in identity else silver)
+        finish = plate_material if identity == "plate" else (gold if "_wood_" in identity and "_confirmat_" not in identity else silver)
         if identity.startswith("hardware_computer_screw_") and "_black_" in identity:
             finish = black_oxide
         place(identity, finish, turn=math.pi / 2 if identity == "plate" else 0)

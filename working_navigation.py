@@ -90,6 +90,10 @@ def write_part_readme(**kwargs):
         "",
     ]
     if folder != canonical:
+        if not (folder / "3dpr.stl").is_file():
+            # Documentation-only checkouts keep the STL in the canonical folder.
+            target = link(folder, canonical / "3dpr.stl")
+            lines = [line.replace("](3dpr.stl)", f"]({target})") for line in lines]
         write_page(folder / "README.md", lines)
         return
     identity = record["oomp_id"]
@@ -120,12 +124,19 @@ def write_part_readme(**kwargs):
         ])
     if "references" in record:
         evidence = record["references"]
-        tech.extend([
-            "", "## Fit evidence", "",
-            f"The design uses a {evidence['head_diameter_max_mm']:g} mm maximum head diameter. {evidence['geometry']}",
-            "",
-            f"[Screwfix example]({evidence['retailer']}) · [Tite-Fix dimensions]({evidence['manufacturer']})",
-        ])
+        tech.extend(["", "## Fit evidence", ""])
+        if "hardware" in evidence:
+            tech.extend([
+                evidence["geometry"],
+                "",
+                f"[OOMP model parameters]({hardware_link(evidence['hardware'])}/three_d_model/parameters.json)",
+            ])
+        else:
+            tech.extend([
+                f"The design uses a {evidence['head_diameter_max_mm']:g} mm maximum head diameter. {evidence['geometry']}",
+                "",
+                f"[Screwfix example]({evidence['retailer']}) · [Tite-Fix dimensions]({evidence['manufacturer']})",
+            ])
     write_generated_readme(folder / "README_AI.md", tech)
 
 
@@ -145,6 +156,7 @@ def taxonomy_label(segment):
         "m3_5": "M3.5",
         "m5": "M5",
         "m6": "M6",
+        "m7": "M7",
         "m10": "M10",
         "12_mm_adapter": "12 mm adapter",
         "m6_bolt": "M6 bolt",
@@ -172,6 +184,9 @@ def basic_cap_gallery(**kwargs):
         "",
         "Choose the fastener and mounting style. Select the black adapter or yellow cap to open its print files. "
         "Cap sizes show outside diameter × height.",
+        "",
+        "Open either part’s 3MF to print one matching pair. Both pieces use yellow PLA in slot 3 and can be "
+        "recoloured separately in Bambu Studio. Download the STL for a single piece.",
         "",
         "| Fastener | " + " | ".join(spec["title"] for spec in mountings.values()) + " |",
         "| --- |" + " :---: |" * len(mountings),
@@ -253,6 +268,9 @@ def driven_catalogue(**kwargs):
         "1. Fit the adapter and tighten its fastener. Check the fastener clears the cap cavity.",
         "2. Press the cap over the adapter. Seat the matching bit in the recess. Turn it by hand while pressing or pulling on the cap.",
         "3. To add a stud, feed an M6 hex-head bolt through the insert from the pocket side. Push the loaded insert into the driver with the bolt head toward the socket floor and the threads facing out.",
+        "",
+        "Each driven cap 3MF includes the flat M3 countersunk adapter from the worked example. Both pieces use yellow PLA in slot 3. "
+        "The matching drivers and bolt insert have separate print files.",
         "",
         "The [worked example](assembly/assembly_instructions.pdf) uses the hex pair on a flat M3 countersunk adapter. "
         "The 30 mm cap covers neighbouring grid holes. Check the clearance before pressing it into place. "
@@ -350,7 +368,7 @@ def main(**kwargs):
             shutil.copyfile(canonical / "3dpr.stl", leaf / "3dpr.stl")
             if not cmp(canonical / "3dpr.stl", leaf / "3dpr.stl", shallow=False):
                 raise OSError(f"Navigation STL differs for {record['oomp_id']}")
-            write_page(leaf / "oomp_id.txt", [record["oomp_id"]])
+        write_page(leaf / "oomp_id.txt", [record["oomp_id"]])
         if driven.get((d.get("drive"), kind)) == record:
             for folder in (canonical, leaf):
                 driven_part_page(root=root, folder=folder, canonical=canonical, record=record, parts=driven)
@@ -391,6 +409,13 @@ def main(**kwargs):
             lines.extend(["## Assembly", ""])
             steps = assembly_steps(details=adapter["oobb_details"], example=example)
             lines.extend(f"{i}. {step}" for i, step in enumerate(steps, 1))
+            if d["fastener_type"] == "confirmat":
+                lines.extend([
+                    "",
+                    "The 40, 50 and 70 mm OOMP M7 Confirmat screws share this 120° seat. The illustration uses the 50 mm screw.",
+                    "",
+                    f"[View the M7 contact sheet]({ref(root / 'output/confirmat_m7/contact_sheet.png')})",
+                ])
             if "fit_note" in example:
                 lines.extend(["", example["fit_note"]])
             if "retailer" in example:
@@ -459,7 +484,7 @@ def main(**kwargs):
         "## Choose a print set",
         "",
         f"Each editable Bambu Studio project contains {copies} adapters and {copies} matching caps for each of the {len(examples)} fastener styles. "
-        "Both use the default P1S 0.4 mm profile and black filament in slot 1. The illustrations use colour to distinguish the parts.",
+        "Both use the default P1S 0.4 mm profile and yellow PLA in slot 3. The illustrations use colour to distinguish the parts.",
         "",
         "| Mounting | When to use it | Files |",
         "| --- | --- | --- |",
@@ -488,7 +513,7 @@ def main(**kwargs):
             f"[Open the {kit_count}-piece P1S project](working.3mf) · [Assembly booklet (PDF)](assembly/assembly_instructions.pdf) · "
             f"[Open assembly viewer]({viewer_url(mounting)})",
             "",
-            f"The plate contains {copies} adapters and {copies} caps for each row below. To recolour one piece in Bambu Studio, open **Prepare → Objects**, select its numbered copy and choose a slot in the filament column. "
+            f"The plate contains {copies} adapters and {copies} caps for each row below, all assigned to yellow PLA in slot 3. To recolour one piece in Bambu Studio, open **Prepare → Objects**, select its numbered copy and choose a slot in the filament column. "
             "Flanges are 12 mm across and caps are 14 mm across for most rows. The 6 mm Screw-Tite pair measures 14 mm and 16 mm. "
             "Adapter height includes any locating sleeve. Cap height includes the 1 mm roof.",
             "",
@@ -553,6 +578,8 @@ def main(**kwargs):
                         "",
                     ]
                 )
+                if fastener == "confirmat":
+                    lines.extend([example["fit_note"], "", "[M7 contact sheet](../confirmat_m7/contact_sheet.png)", ""])
                 if "bolt_head_seat" in example:
                     lines.extend([
                         "#### Capturing the bolt head", "", example["bolt_head_seat"], "",
@@ -589,6 +616,13 @@ def main(**kwargs):
         examples=examples,
         mountings=mountings,
     ))
+    if ("m7", "confirmat") in examples:
+        root_lines.extend([
+            "**M7 Confirmat** · [Contact sheet](output/confirmat_m7/contact_sheet.png) · "
+            "The 40, 50 and 70 mm OOMP models share a 10 mm head. Both sets include the same flat pair. "
+            "Use a 7.4 mm clearance hole in the plate, including for the To M6 set.",
+            "",
+        ])
     fan_screw = ("m5", "self_tapping_countersunk")
     if fan_screw in examples:
         root_lines.extend([
@@ -614,6 +648,8 @@ def main(**kwargs):
     if driven:
         root_lines.extend([
             "### Driven caps",
+            "",
+            "Each driven cap 3MF includes a flat M3 countersunk adapter. Both pieces use yellow PLA in slot 3.",
             "",
             "These 30 mm caps fit adapters with a 12 mm flange. Use the dedicated 16 mm cap for the 6 mm Screw-Tite adapter. Each driven cap has a matching 50 mm driver.",
             "",

@@ -26,7 +26,7 @@ oobb_details:
     role: cap
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: yellow
     name: M3 countersunk screw cap - To M6
 id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6

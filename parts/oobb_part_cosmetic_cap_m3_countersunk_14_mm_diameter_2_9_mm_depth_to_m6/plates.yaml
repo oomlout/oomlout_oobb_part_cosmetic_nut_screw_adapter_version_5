@@ -4,29 +4,33 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: da4cd78d153f3c4314a5658b54dc1a877aad327dec4931bda3cb54cf68316c50
+  sha256: 36bd667aa93ad5a65217ab8369293012e5d5b87e92185a9d7e585a930cbaacd2
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6
     name: M3 countersunk screw cap - To M6
     source_stls:
+    - parts/oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m3_countersunk_14_mm_diameter_2_9_mm_depth_to_m6/3dpr.stl
     source_sha256:
+    - 47c49ad20c9d99dfbbed05adbd6dc980f9c566eff43f09d43788dc70162b2b44
     - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
     objects:
+    - name: M3 countersunk screw adapter - To M6
+      filament: 3
     - name: M3 countersunk screw cap - To M6
-      filament: 1
-    printed_pieces: 1
-    notes: Print one copy in the production orientation.
+      filament: 3
+    printed_pieces: 2
+    notes: One adapter and one cap, both in yellow PLA (slot 3).
 print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
   filaments:
-  - slot: 1
+  - slot: 3
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-    colour: '#000000'
+    colour: '#FEC600'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -42,13 +46,13 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: da4cd78d153f3c4314a5658b54dc1a877aad327dec4931bda3cb54cf68316c50
+  sha256: 36bd667aa93ad5a65217ab8369293012e5d5b87e92185a9d7e585a930cbaacd2
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 1
+    objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 97747
+    - 3
+    gcode_bytes: 162262
     warnings: ''

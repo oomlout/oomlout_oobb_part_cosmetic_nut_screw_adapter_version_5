@@ -46,5 +46,5 @@ printed_pieces:
     role: adapter
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: black

@@ -16,6 +16,7 @@ from working_oomp_populate import get_usage
 
 def main(**kwargs):
     kwargs.setdefault("driven_only", False)
+    kwargs.setdefault("render_filter", "")
     root = Path(kwargs.get("root", Path(__file__).resolve().parent))
     records = kwargs["records"]
     blender = kwargs.get("blender") or shutil.which("blender")
@@ -36,6 +37,8 @@ def main(**kwargs):
         expected.append(folder / "studio.png")
         if record["taxonomy_4"] == "adapter":
             expected.append(folder / "installation.png")
+            if record["taxonomy_6"] == "confirmat" and record["taxonomy_9"] == "to_flat":
+                expected.extend(folder / name for name in ("seated.png", "capped.png"))
             if record["taxonomy_5"] == "m6" and record["taxonomy_6"] == "nut":
                 expected.append(folder / "bolt_head.png")
     for mounting in ("to_flat", "to_m6"):
@@ -48,6 +51,10 @@ def main(**kwargs):
     if kwargs["driven_only"]:
         expected = []
     expected.extend(guide / name for name in ("step_1.png", "step_2.png", "step_3.png", "step_4.png", "finished.png"))
+    if kwargs["render_filter"]:
+        expected = [file for file in expected if kwargs["render_filter"] in file.relative_to(root).as_posix()]
+        if not expected:
+            raise ValueError("No studio views match the render filter.")
     digest = hashlib.sha256()
     for file in [Path(__file__), script, root / "working_oomp_populate.py", plate, *hardware_files, *map(Path, assets.values())]:
         if file.suffix == ".py":
@@ -100,6 +107,7 @@ def main(**kwargs):
             tasks.append(task)
         job = {
             "driven_only": kwargs["driven_only"],
+            "targets": [str(file) for file in expected] if kwargs["render_filter"] else [],
             "root": str(root),
             "assets": assets,
             "parts": tasks,
@@ -108,5 +116,5 @@ def main(**kwargs):
         manifest.write_text(json.dumps(job), encoding="utf-8")
         subprocess.run([blender, "-b", "--python-exit-code", "1", "-P", str(script), "--", str(manifest)], check=True)
     check_images()
-    if not kwargs["driven_only"]:
+    if not kwargs["driven_only"] and not kwargs["render_filter"]:
         stamp.write_text(key + "\n")

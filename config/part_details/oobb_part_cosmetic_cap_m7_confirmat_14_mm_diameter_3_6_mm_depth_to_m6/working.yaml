@@ -1,0 +1,38 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: cap
+taxonomy_5: m7
+taxonomy_6: confirmat
+taxonomy_7: 14_mm_diameter
+taxonomy_8: 3_6_mm_depth
+taxonomy_9: to_m6
+size: m7
+fastener_type: confirmat
+mounting: to_m6
+oobb_type: cap
+diameter: 14
+depth: 3.6
+wall_thickness: 1
+roof_thickness: 1
+fit_taper: 0.075
+catalogue_order: 3
+basic_set_order: 15
+title: M7 Confirmat cap - To M6
+references:
+  hardware: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
+  lengths_mm: [40, 50, 70]
+  thread_diameter_mm: 7
+  head_diameter_mm: 10
+  head_rim_mm: 0.6
+  countersink_angle_deg: 120
+  geometry: The OOMP M7 Confirmat models share a 120 degree seat and a 0.6 mm rim.
+    The 7.4 mm bore and 10.4 mm mouth allow 0.2 mm radial clearance.
+    The seated head sits about 0.32 mm below the roof. Physical fit is untested.
+printed_pieces:
+  - index: 1
+    role: cap
+    source: 3dpr
+    plate: 1
+    slot: 3
+    color: yellow

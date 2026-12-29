@@ -32,7 +32,7 @@ oobb_details:
     role: cap
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: yellow
     name: 6 mm Screw-Tite 2 cap - To flat
 id: oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_flat

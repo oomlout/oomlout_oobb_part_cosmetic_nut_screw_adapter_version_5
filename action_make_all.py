@@ -8,6 +8,7 @@ import working_oomp
 import working_oomp_populate
 import working_scad
 import working_render
+import working_contact_sheet
 import working_printed_pieces
 import working_manual
 import working_validate
@@ -21,6 +22,7 @@ def main(**kwargs):
     working_scad.main(records=records, **kwargs)
     working_basic_set.publish(records=records, **kwargs)
     working_render.main(records=records, **kwargs)
+    working_contact_sheet.main(records=records, **kwargs)
     working_printed_pieces.main(**kwargs)
     working_manual.main(records=records, **kwargs)
     import working_3mf

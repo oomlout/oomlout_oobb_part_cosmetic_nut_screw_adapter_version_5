@@ -11,9 +11,9 @@ A 5.75 mm locating sleeve enters an M6 clearance hole on the M3 countersunk, M3 
 
 Left: M3 countersunk screw with a second black adapter holding the M3 nut behind the plate. Right: M6 nut seated in its adapter, with the bolt entering from below.
 
-[Open the 70-piece P1S project](working.3mf) · [Assembly booklet (PDF)](assembly/assembly_instructions.pdf) · [Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html)
+[Open the 80-piece P1S project](working.3mf) · [Assembly booklet (PDF)](assembly/assembly_instructions.pdf) · [Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/output/basic_set_to_m6/assembly/assembly_instructions.html)
 
-The plate contains 5 adapters and 5 caps for each row below. To recolour one piece in Bambu Studio, open **Prepare → Objects**, select its numbered copy and choose a slot in the filament column. Flanges are 12 mm across and caps are 14 mm across for most rows. The 6 mm Screw-Tite pair measures 14 mm and 16 mm. Adapter height includes any locating sleeve. Cap height includes the 1 mm roof.
+The plate contains 5 adapters and 5 caps for each row below, all assigned to yellow PLA in slot 3. To recolour one piece in Bambu Studio, open **Prepare → Objects**, select its numbered copy and choose a slot in the filament column. Flanges are 12 mm across and caps are 14 mm across for most rows. The 6 mm Screw-Tite pair measures 14 mm and 16 mm. Adapter height includes any locating sleeve. Cap height includes the 1 mm roof.
 
 | Fastener | Adapter height | Cap height |
 | --- | ---: | ---: |
@@ -24,6 +24,7 @@ The plate contains 5 adapters and 5 caps for each row below. To recolour one pie
 | M5 × 10 mm countersunk fan screw | [2 mm](../../parts/oobb_part_cosmetic_adapter_m5_self_tapping_countersunk_12_mm_diameter_2_mm_depth_to_m6/) | [3 mm](../../parts/oobb_part_cosmetic_cap_m5_self_tapping_countersunk_14_mm_diameter_3_mm_depth_to_m6/) |
 | 5 mm Screw-Tite 2 | [4.1 mm](../../parts/oobb_part_cosmetic_adapter_m5_screw_wood_12_mm_diameter_4_1_mm_depth_to_m6/) | [5.1 mm](../../parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6/) |
 | 6 mm Screw-Tite 2 | [4.8 mm](../../parts/oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_m6/) | [5.8 mm](../../parts/oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_m6/) |
+| M7 Confirmat | [2.6 mm](../../parts/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_m6/) | [3.6 mm](../../parts/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_m6/) |
 
 The [40-piece mini set](working_mini.3mf) uses yellow PLA in slot 3. It includes the M3 countersunk, M3 nut, M6 nut and M3.5 wood screw pairs.
 
@@ -94,6 +95,16 @@ Align the plate over the timber. Pass the Screw-Tite 2 screw through the adapter
 Align the plate over the timber. Pass the Screw-Tite 2 screw through the adapter and drive it into the timber. Check that the seated head clears the cap.
 
 [![6 mm Screw-Tite 2 installation](../../parts/oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_m6/installation.png)](../../parts/oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_m6/)
+
+### M7 Confirmat
+
+Pre-drill the board joint. Centre the adapter on a 7.4 mm clearance hole in the plate. Seat the screw with a 4 mm hex key.
+
+[![M7 Confirmat installation](../../parts/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_m6/installation.png)](../../parts/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_m6/)
+
+Both versions have a flat base. A standard M6 hole is too small. Check the 7 mm shank and 10 mm head against your first print.
+
+[M7 contact sheet](../confirmat_m7/contact_sheet.png)
 
 ## Print and fit
 

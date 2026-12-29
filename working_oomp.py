@@ -11,7 +11,7 @@ def main(**kwargs):
     root = Path(kwargs.get("root", Path(__file__).parent))
     options = kwargs["options"]
 
-    metadata_keys = ("title", "usage", "references", "basic_set_order", "mini_set_order")
+    metadata_keys = ("title", "usage", "references", "basic_set_order", "mini_set_order", "print_adapter_id")
     ddict_records = []
     for option in options:
         taxonomy = {key: option[key] for key in TAXONOMY}

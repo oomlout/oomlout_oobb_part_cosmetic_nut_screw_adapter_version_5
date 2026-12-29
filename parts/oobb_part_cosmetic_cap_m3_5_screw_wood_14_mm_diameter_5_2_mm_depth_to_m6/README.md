@@ -15,7 +15,7 @@
 
 Outside diameter **14 mm** · overall height **5.2 mm**.
 
-[Print this cap](3dpr.stl) · [Matching adapter](../oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6/) · [70-piece print set](../../output/basic_set_to_m6/working.3mf)
+[Print this cap](3dpr.stl) · [Matching adapter](../oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6/) · [80-piece print set](../../output/basic_set_to_m6/working.3mf)
 
 ## Parts
 
@@ -31,7 +31,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | 3.5 mm wood screw cap - To M6 | 1 | Print one copy in the production orientation. |
+| 1 | 3.5 mm wood screw cap - To M6 | 2 | One adapter and one cap, both in yellow PLA (slot 3). |
 
 [Plate details (YAML)](plates.yaml)
 

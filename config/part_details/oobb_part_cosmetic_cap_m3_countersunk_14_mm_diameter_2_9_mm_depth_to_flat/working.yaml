@@ -23,5 +23,5 @@ printed_pieces:
     role: cap
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: yellow

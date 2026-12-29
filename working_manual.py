@@ -30,7 +30,7 @@ def source_catalogue(**kwargs):
         "# Source models",
         "",
         "The illustrations use the full-detail GLBs from the OOMP screw and bolt catalogues, including the modelled threads and drive recesses. "
-        "The mounting plate is the production 3 × 3 × 3 mm-depth OOBB plate. The wood-screw view includes an illustrative timber block.",
+        "The mounting plate is the production 3 × 3 × 3 mm-depth OOBB plate. Wood screw views include an illustrative timber block. The M7 Confirmat views show the centre hole enlarged to 7.4 mm on a copy of the plate.",
         "",
         "| Catalogue record | Retained source | SHA-256 |",
         "| --- | --- | --- |",
@@ -208,7 +208,7 @@ def book(**kwargs):
         ),
         (
             "Read the illustrations",
-            "Teal identifies the 3 × 3 plate, black the adapter and yellow the cap. The basic set uses black filament. Metal threads and drive recesses come from full-detail OOMP hardware models.",
+            "Teal identifies the 3 × 3 plate, black the adapter and yellow the cap. Both printed pieces use yellow PLA in slot 3. Metal threads and drive recesses come from full-detail OOMP hardware models.",
         ),
     ]:
         type_line(heading, 32, y, "Helvetica-Bold", 17)
@@ -285,17 +285,19 @@ def book(**kwargs):
     )
     c.showPage()
 
-    header("Screw-Tite 2 wood screws", 9)
-    for i, size in enumerate(("m5", "m6")):
-        x = 29 + i * (width - 48) / 2
-        w = (width - 74) / 2
-        example = examples[size, "screw_wood"]
+    header("Wood screws and Confirmat connectors", 9)
+    seats = (("m5", "screw_wood"), ("m6", "screw_wood"), ("m7", "confirmat"))
+    for i, (size, fastener) in enumerate(seats):
+        x = 29 + i * (width - 38) / len(seats)
+        w = (width - 38) / len(seats) - 20
+        example = examples[size, fastener]
         type_line(example["label"], x, height - 94, "Helvetica-Bold", 18)
-        image(folders[size, "screw_wood", "adapter"] / "installation.png", x, 163, w, height - 274)
-        y = paragraph(example["seat"], x, 141, w, 11, 14)
+        image(folders[size, fastener, "adapter"] / "installation.png", x, 182, w, height - 294)
+        y = paragraph(example["seat"], x, 163, w, 11, 14)
         paragraph(example["fit_note"], x, y - 5, w, 10, 12)
-        type_line("Screwfix example", x, 42, "Helvetica", 11)
-        c.linkURL(example["retailer"], (x, 39, x + 105, 56))
+        caption = "Screwfix example" if "retailer" in example else "OOMP M7 x 50 mm model"
+        type_line(caption, x, 35, "Helvetica-Bold", 10)
+        c.linkURL(example.get("retailer") or hardware_link(example["hardware"]), (x, 32, x + 140, 46))
     c.showPage()
 
     header("Parts", 3)
@@ -320,7 +322,7 @@ def book(**kwargs):
     # workshop sheets, retaining the specialised fastener reference pages.
     plan = page_plan(step_count=len(steps))
     # The four fastener reference pages fill one additional booklet signature.
-    for i, title_page in enumerate(("Hex nut seats", "M6 bolt head", "Countersunk seats", "Screw-Tite 2 wood screws")):
+    for i, title_page in enumerate(("Hex nut seats", "M6 bolt head", "Countersunk seats", "Wood screws and Confirmat connectors")):
         plan.insert(5 + i, {
             "kind": "details",
             "title": title_page,

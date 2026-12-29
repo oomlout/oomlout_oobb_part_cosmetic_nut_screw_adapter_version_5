@@ -27,10 +27,11 @@ fit_taper: 0.075
 grip_height: 1.25
 grip_interference: 0.05
 title: Hex cap
+print_adapter_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat
 printed_pieces:
   - index: 1
     role: cap
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: yellow

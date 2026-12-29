@@ -3,7 +3,7 @@ mounting: to_m6
 source_paths_relative_to: repository root
 files:
 - file: working.3mf
-  sha256: 5ad6e1099759815dc72b420d150fd18f9f568e8110a4e319ae9707fcd0b11ca1
+  sha256: 10338cab3cca6a0396aceaee64e92507c00bde1bd3e3b3a1508dcc63f623651d
   plates:
   - plate: 1
     name: Basic set - to m6
@@ -22,6 +22,8 @@ files:
     - parts/oobb_part_cosmetic_cap_m5_screw_wood_14_mm_diameter_5_1_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_m6/3dpr.stl
     - parts/oobb_part_cosmetic_cap_m6_screw_wood_16_mm_diameter_5_8_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_m6/3dpr.stl
+    - parts/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_m6/3dpr.stl
     source_sha256:
     - 47c49ad20c9d99dfbbed05adbd6dc980f9c566eff43f09d43788dc70162b2b44
     - b0a9aaeb8061211c2959e610db5168e8b2d5fbb237208958d63faf221e374929
@@ -37,148 +39,170 @@ files:
     - 72f71a093ad98adeed5fb16b72beaaea28c6cf2c0b9cdb9b280403bb4006370e
     - 899b4a8bb9bdbaa905554ac547e5a2632a33ba4454c7ff213d7630933c6acd1e
     - e7e801593545b8f99fbe33a8f12c70fe1e66d4868f723cbc2774927978d3de06
-    printed_pieces: 70
+    - 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    - 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    printed_pieces: 80
     objects:
     - name: M3 countersunk adapter (1 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk adapter (2 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk adapter (3 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk adapter (4 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk adapter (5 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk cap (1 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk cap (2 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk cap (3 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk cap (4 of 5)
-      filament: 1
+      filament: 3
     - name: M3 countersunk cap (5 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut adapter (1 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut adapter (2 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut adapter (3 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut adapter (4 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut adapter (5 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut cap (1 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut cap (2 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut cap (3 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut cap (4 of 5)
-      filament: 1
+      filament: 3
     - name: M3 nut cap (5 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut adapter (1 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut adapter (2 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut adapter (3 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut adapter (4 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut adapter (5 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut cap (1 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut cap (2 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut cap (3 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut cap (4 of 5)
-      filament: 1
+      filament: 3
     - name: M6 nut cap (5 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw adapter (1 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw adapter (2 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw adapter (3 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw adapter (4 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw adapter (5 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw cap (1 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw cap (2 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw cap (3 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw cap (4 of 5)
-      filament: 1
+      filament: 3
     - name: M3.5 wood screw cap (5 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk adapter (1 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk adapter (2 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk adapter (3 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk adapter (4 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk adapter (5 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk cap (1 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk cap (2 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk cap (3 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk cap (4 of 5)
-      filament: 1
+      filament: 3
     - name: M5 self tapping countersunk cap (5 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw adapter (1 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw adapter (2 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw adapter (3 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw adapter (4 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw adapter (5 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw cap (1 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw cap (2 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw cap (3 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw cap (4 of 5)
-      filament: 1
+      filament: 3
     - name: M5 wood screw cap (5 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw adapter (1 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw adapter (2 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw adapter (3 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw adapter (4 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw adapter (5 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw cap (1 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw cap (2 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw cap (3 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw cap (4 of 5)
-      filament: 1
+      filament: 3
     - name: M6 wood screw cap (5 of 5)
-      filament: 1
+      filament: 3
+    - name: M7 confirmat adapter (1 of 5)
+      filament: 3
+    - name: M7 confirmat adapter (2 of 5)
+      filament: 3
+    - name: M7 confirmat adapter (3 of 5)
+      filament: 3
+    - name: M7 confirmat adapter (4 of 5)
+      filament: 3
+    - name: M7 confirmat adapter (5 of 5)
+      filament: 3
+    - name: M7 confirmat cap (1 of 5)
+      filament: 3
+    - name: M7 confirmat cap (2 of 5)
+      filament: 3
+    - name: M7 confirmat cap (3 of 5)
+      filament: 3
+    - name: M7 confirmat cap (4 of 5)
+      filament: 3
+    - name: M7 confirmat cap (5 of 5)
+      filament: 3
 - file: working_mini.3mf
   sha256: a1fdff2d5e220d7f8f76ada09acc6386ed95ac0e6026ee38a057faf05c5c1f6e
   plates:
@@ -286,15 +310,15 @@ files:
       filament: 3
 slice_validation:
 - file: working.3mf
-  sha256: 5ad6e1099759815dc72b420d150fd18f9f568e8110a4e319ae9707fcd0b11ca1
+  sha256: 10338cab3cca6a0396aceaee64e92507c00bde1bd3e3b3a1508dcc63f623651d
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 70
+    objects: 80
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 5116868
+    - 3
+    gcode_bytes: 5500827
     warnings: ''
 - file: working_mini.3mf
   sha256: a1fdff2d5e220d7f8f76ada09acc6386ed95ac0e6026ee38a057faf05c5c1f6e

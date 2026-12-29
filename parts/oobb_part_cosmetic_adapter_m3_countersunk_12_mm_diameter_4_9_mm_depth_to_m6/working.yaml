@@ -30,7 +30,7 @@ oobb_details:
     role: adapter
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: black
     name: M3 countersunk screw adapter - To M6
 id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_4_9_mm_depth_to_m6

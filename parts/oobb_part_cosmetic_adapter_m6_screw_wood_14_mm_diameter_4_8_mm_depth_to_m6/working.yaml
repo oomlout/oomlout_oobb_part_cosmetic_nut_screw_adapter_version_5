@@ -36,7 +36,7 @@ oobb_details:
     role: adapter
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: black
     name: 6 mm Screw-Tite 2 adapter - To M6
 id: oobb_part_cosmetic_adapter_m6_screw_wood_14_mm_diameter_4_8_mm_depth_to_m6

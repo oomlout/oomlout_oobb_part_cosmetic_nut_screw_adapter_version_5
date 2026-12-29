@@ -1,0 +1,62 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: cosmetic
+taxonomy_4: adapter
+taxonomy_5: m7
+taxonomy_6: confirmat
+taxonomy_7: 12_mm_diameter
+taxonomy_8: 2_6_mm_depth
+taxonomy_9: to_flat
+oomp_id: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+title: M7 Confirmat adapter - To flat
+usage:
+  label: M7 Confirmat
+  hardware: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
+  screw_length: 50
+  head_recess: 0.31547
+  finish: zinc
+  seat: Pre-drill the board joint. Centre the adapter on a 7.4 mm clearance hole in
+    the plate. Seat the screw with a 4 mm hex key.
+  fit_note: Both versions have a flat base. A standard M6 hole is too small. Check
+    the 7 mm shank and 10 mm head against your first print.
+references:
+  hardware: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
+  lengths_mm:
+  - 40
+  - 50
+  - 70
+  thread_diameter_mm: 7
+  head_diameter_mm: 10
+  head_rim_mm: 0.6
+  countersink_angle_deg: 120
+  geometry: The OOMP M7 Confirmat models share a 120 degree seat and a 0.6 mm rim.
+    The 7.4 mm bore and 10.4 mm mouth allow 0.2 mm radial clearance. The seated head
+    sits about 0.32 mm below the roof. Physical fit is untested.
+basic_set_order: 14
+oobb_details:
+  size: m7
+  fastener_type: confirmat
+  mounting: to_flat
+  oobb_type: adapter
+  diameter: 12
+  depth: 2.6
+  bore_radius: 3.7
+  seat_radius: 5.2
+  seat_depth: 1.6660254
+  seat_mouth_depth: 0.8
+  body_depth: 2.6
+  sleeve_depth: 0
+  catalogue_order: 3
+  printed_pieces:
+  - index: 1
+    role: adapter
+    source: 3dpr
+    plate: 1
+    slot: 3
+    color: black
+    name: M7 Confirmat adapter - To flat
+id: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+md5: 852623638f2e6f76734cf8f028a8006a
+md5_6: '852623'
+md5_6_alpha: 5712bq
+bip_39_4_word_underscore: lunch_country_suggest_bundle

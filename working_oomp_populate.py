@@ -59,7 +59,9 @@ def assembly_steps(**kwargs):
     example = kwargs["example"]
     steps = []
     steps.append("Choose the adapter and cap for the same fastener. Check the screw length against the plate, adapter and available thread or backing.")
-    if details["sleeve_depth"]:
+    if details["fastener_type"] == "confirmat":
+        steps.append("Use a plate with clearance for the 7 mm thread. Both mountings centre by hand and have no sleeve.")
+    elif details["sleeve_depth"]:
         steps.append(f"Insert the {details['sleeve_diameter']:g} mm locating sleeve into the clearance hole until the flange touches the plate.")
     elif details["mounting"] == "to_m6":
         if details["fastener_type"] == "nut":

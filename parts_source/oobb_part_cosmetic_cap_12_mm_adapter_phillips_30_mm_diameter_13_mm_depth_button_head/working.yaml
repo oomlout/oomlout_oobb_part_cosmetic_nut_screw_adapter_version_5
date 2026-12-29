@@ -9,6 +9,7 @@ taxonomy_8: 13_mm_depth
 taxonomy_9: button_head
 oomp_id: oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head
 title: Phillips cap
+print_adapter_id: oobb_part_cosmetic_adapter_m3_countersunk_12_mm_diameter_1_9_mm_depth_to_flat
 oobb_details:
   drive: phillips
   drive_label: Phillips
@@ -33,7 +34,7 @@ oobb_details:
     role: cap
     source: 3dpr
     plate: 1
-    slot: 1
+    slot: 3
     color: yellow
     name: Phillips cap
 id: oobb_part_cosmetic_cap_12_mm_adapter_phillips_30_mm_diameter_13_mm_depth_button_head

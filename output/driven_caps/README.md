@@ -23,6 +23,8 @@ Each driver is 50 mm tall, including the tip. Its hex body measures 30 mm across
 2. Press the cap over the adapter. Seat the matching bit in the recess. Turn it by hand while pressing or pulling on the cap.
 3. To add a stud, feed an M6 hex-head bolt through the insert from the pocket side. Push the loaded insert into the driver with the bolt head toward the socket floor and the threads facing out.
 
+Each driven cap 3MF includes the flat M3 countersunk adapter from the worked example. Both pieces use yellow PLA in slot 3. The matching drivers and bolt insert have separate print files.
+
 The [worked example](assembly/assembly_instructions.pdf) uses the hex pair on a flat M3 countersunk adapter. The 30 mm cap covers neighbouring grid holes. Check the clearance before pressing it into place. The larger 14 mm flange on the 6 mm wood-screw adapter takes its own cap.
 
 ![Exploded hex driver, M6 hex-head bolt, insert, fluted cap and adapter on an OOBB plate](exploded.png)
